@@ -1,0 +1,33 @@
+[project]
+name = "ais-campaign-content-gen"
+version = "0.1.0"
+description = "AIS campaign comm-plan and creative generation (Databricks App + batch job)"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.7",
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "python-multipart>=0.0.9",
+    "databricks-sdk>=0.60",
+    "openai>=1.40",
+    "openpyxl>=3.1",
+    "pillow>=10.0",
+    "mcp>=2.3",
+    "psycopg[binary]>=3.2",
+    "psycopg-pool>=3.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "openpyxl",
+    "httpx",
+    "databricks-mcp>=0.9",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["app"]
+testpaths = ["tests"]

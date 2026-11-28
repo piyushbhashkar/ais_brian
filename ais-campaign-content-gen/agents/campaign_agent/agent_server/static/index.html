@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIS Campaign Agent</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 860px; margin: 2rem auto; padding: 0 1rem; color: #1b1b1b; }
+  #log { display: flex; flex-direction: column; gap: .75rem; margin-bottom: 1rem; }
+  .msg { padding: .6rem .8rem; border-radius: 6px; white-space: pre-wrap; line-height: 1.4; }
+  .user { background: #eef3ff; align-self: flex-end; max-width: 80%; }
+  .agent { background: #f5f5f5; }
+  .tool { font-family: ui-monospace, monospace; font-size: .8rem; color: #555; background: #fafafa; border-left: 3px solid #ccc; }
+  form { display: flex; gap: .5rem; }
+  textarea { flex: 1; min-height: 3rem; font: inherit; padding: .5rem; }
+  button { padding: 0 1rem; }
+  .note { color: #666; font-size: .85rem; }
+</style>
+</head>
+<body>
+<h1>AIS Campaign Agent</h1>
+<p class="note">Plans a campaign from Unity Catalog analytics and builds it in Campaign Studio. A person approves every
+campaign in Campaign Studio; the agent cannot. A plan run can take several minutes.</p>
+<div id="log"></div>
+<form id="f">
+  <textarea id="q" placeholder="Design a 5G upsell campaign for Bangkok metro"></textarea>
+  <button id="send">Send</button>
+</form>
+<script>
+const history = [];
+let created = [];
+const log = document.getElementById("log");
+function add(cls, text) {
+  const d = document.createElement("div");
+  d.className = "msg " + cls;
+  d.textContent = text;
+  log.appendChild(d);
+  d.scrollIntoView();
+  return d;
+}
+document.getElementById("f").onsubmit = async (e) => {
+  e.preventDefault();
+  const q = document.getElementById("q");
+  const text = q.value.trim();
+  if (!text) return;
+  q.value = "";
+  add("user", text);
+  history.push({ role: "user", content: text });
+  document.getElementById("send").disabled = true;
+  const waiting = add("tool", "working...");
+  try {
+    const r = await fetch("/invocations", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ input: history, stream: true, custom_inputs: { created_brief_ids: created } }),
+    });
+    const reader = r.body.getReader();
+    const dec = new TextDecoder();
+    let buf = "";
+    for (;;) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      buf += dec.decode(value, { stream: true });
+      const parts = buf.split("\n\n");
+      buf = parts.pop();
+      for (const p of parts) {
+        const line = p.replace(/^data: /, "");
+        if (line === "[DONE]") continue;
+        const ev = JSON.parse(line);
+        if (ev.error) { add("agent", "Error: " + ev.error); continue; }
+        if (ev.custom_outputs && ev.custom_outputs.created_brief_ids) created = ev.custom_outputs.created_brief_ids;
+        const it = ev.item;
+        if (!it) continue;
+        if (it.type === "function_call") add("tool", "-> " + it.name + " " + it.arguments);
+        else if (it.type === "function_call_output") add("tool", "<- " + String(it.output).slice(0, 400));
+        else if (it.type === "message") {
+          const t = it.content.map((c) => c.text || "").join("");
+          if (t) { add("agent", t); history.push({ role: "assistant", content: t }); }
+        }
+      }
+    }
+  } catch (err) {
+    add("agent", "Error: " + err);
+  } finally {
+    waiting.remove();
+    document.getElementById("send").disabled = false;
+  }
+};
+</script>
+</body>
+</html>

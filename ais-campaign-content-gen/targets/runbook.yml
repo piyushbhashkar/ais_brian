@@ -1,0 +1,14 @@
+# A fresh deployment next to the production copy, used to prove RUNBOOK.md end to end. It shares only the catalog
+# and the SQL warehouse with dev; every schema, app, job, pipeline, experiment and the Lakebase project are its own.
+targets:
+  runbook:
+    mode: development
+    workspace:
+      host: https://fevm-ais-nbo-demo.cloud.databricks.com
+    variables:
+      catalog: ais_nbo_demo_catalog
+      schema: campaign_studio_runbook
+      warehouse_id: cd0a61e991771eba
+      app_name: ais-cs-runbook
+      agent_app_name: ais-cs-agent-runbook
+      lakebase_project: ais-cs-runbook-db

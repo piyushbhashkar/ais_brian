@@ -1,0 +1,20 @@
+resources:
+  pipelines:
+    offer_catalog:
+      name: ais_offer_catalog_pipeline_${var.name_suffix}
+      catalog: ${var.catalog}
+      schema: ${var.schema}
+      serverless: true
+      channel: CURRENT
+      photon: true
+      continuous: false
+      root_path: ../pipelines
+      libraries:
+        - glob:
+            include: ../pipelines/transformations/**
+      configuration:
+        offer_drops_path: /Volumes/${var.catalog}/${var.schema}/assets/offer_drops/
+        campaign_results_path: /Volumes/${var.catalog}/${var.schema}/assets/campaign_results/
+      permissions:
+        - service_principal_name: ${resources.apps.campaign_studio.service_principal_client_id}
+          level: CAN_RUN

@@ -1,0 +1,12 @@
+{"brief": "postpaid-seg3-399", "judge": "databricks-gpt-6-1-sol", "ours_mean": 7.59, "ours_min": 6.2, "n": 12, "golden_mean": 7.93, "golden_min": 6.8}
+{"brief": "prepaid-seg1-220", "judge": "databricks-gpt-6-1-sol", "ours_mean": 7.82, "ours_min": 6.7, "n": 13, "golden_mean": 7.52, "golden_min": 4.8}
+{"brief": "postpaid-seg2-fixxy499", "judge": "databricks-gpt-6-1-sol", "ours_mean": 7.88, "ours_min": 6.4, "n": 12, "golden_mean": 7.83, "golden_min": 6.8}
+{"brief": "postpaid-seg3-399-rerun-20261123", "judge": "databricks-gpt-6-1-sol", "ours_mean": 8.14, "ours_min": 6.5, "n": 12}
+{"brief": "prepaid-seg1-220-rerun-20261123", "judge": "databricks-gpt-6-1-sol", "ours_mean": 7.92, "ours_min": 5.8, "n": 13}
+{"brief": "postpaid-seg2-fixxy499-rerun-20261123", "judge": "databricks-gpt-6-1-sol", "ours_mean": 7.67, "ours_min": 6.6, "n": 12}
+{"brief": "postpaid-seg3-399", "judge": "databricks-gemini-3-8-flash", "ours_mean": 9.27, "ours_min": 9.0, "n": 12, "golden_mean": 9.15, "golden_min": 8.6}
+{"brief": "prepaid-seg1-220", "judge": "databricks-gemini-3-8-flash", "ours_mean": 9.05, "ours_min": 8.8, "n": 13, "golden_mean": 8.56, "golden_min": 4.0}
+{"brief": "postpaid-seg2-fixxy499", "judge": "databricks-gemini-3-8-flash", "ours_mean": 9.03, "ours_min": 8.7, "n": 12, "golden_mean": 8.78, "golden_min": 7.5}
+{"brief": "postpaid-seg3-399-rerun-20261123", "judge": "databricks-gemini-3-8-flash", "ours_mean": 9.12, "ours_min": 8.7, "n": 12}
+{"brief": "prepaid-seg1-220-rerun-20261123", "judge": "databricks-gemini-3-8-flash", "ours_mean": 9.12, "ours_min": 8.7, "n": 13}
+{"brief": "postpaid-seg2-fixxy499-rerun-20261123", "judge": "databricks-gemini-3-8-flash", "ours_mean": 9.09, "ours_min": 8.8, "n": 12}

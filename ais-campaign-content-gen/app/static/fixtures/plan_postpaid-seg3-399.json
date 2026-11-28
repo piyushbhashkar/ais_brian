@@ -1,0 +1,1385 @@
+{
+ "brief_id": "postpaid-seg3-399",
+ "messages": [
+  {
+   "message_id": "SMS-S1",
+   "channel": "SMS",
+   "stage_key": "S1",
+   "send_offset": "D1",
+   "tone": "Gift-led offer",
+   "header_th": null,
+   "body_th": "มือถือของคุณพร้อมใช้ 5G แล้ว พิเศษเฉพาะคุณ! รับฟรีเน็ตความเร็วสูง 3GB นาน 30 วัน เมื่อสมัครแพ็กเกจ 5G 399 บ./เดือน (ไม่รวม VAT) รับเน็ต 5G เต็มสปีด 20GB จากนั้นเล่นเน็ตต่อเนื่องไม่อั้นที่ 1Mbps พร้อมโทรทุกเครือข่าย 100 นาที ไม่ต้องเปลี่ยนซิม ทั้งเน็ตฟรีและแพ็กเกจใหม่เริ่มพร้อมกันรอบบิลถัดไป สมัครเลย กด *788*1061# รับสิทธิ์ภายใน 9 ต.ค. 2569",
+   "header_en": null,
+   "body_en": "Your phone is ready for 5G. Enjoy an exclusive offer just for you: 3GB of FREE high-speed data for 30 days when you move up to 5G at THB 399/month (excl. VAT), with 20GB at 5G max speed, then unlimited at 1Mbps, plus 100 mins for all networks. No SIM change needed. Free data and your new plan start together next billing cycle. Sign up today: Dial *788*1061# by 9 Oct 2026."
+  },
+  {
+   "message_id": "PNS-S1",
+   "channel": "PNS",
+   "stage_key": "S1",
+   "send_offset": "D1",
+   "tone": "Gift-led offer",
+   "header_th": "สัมผัสประสบการณ์ที่ดียิ่งขึ้นกับ 5G รับฟรีเน็ต 3GB",
+   "body_th": "พิเศษเฉพาะคุณ! รับฟรีเน็ตความเร็วสูง 3GB นาน 30 วัน เมื่ออัปเกรดเป็นแพ็กเกจ 5G 399 บ./เดือน (ไม่รวม VAT) รับเน็ต 5G เต็มสปีด 20GB จากนั้นเล่นเน็ตต่อเนื่องไม่อั้นที่ 1Mbps พร้อมโทรทุกเครือข่าย 100 นาที ไม่ต้องเปลี่ยนซิม ทั้งเน็ตฟรีและแพ็กเกจใหม่เริ่มพร้อมกันรอบบิลถัดไป รับสิทธิ์ภายใน 9 ต.ค. 2569 สมัครเลย กดเพื่อรับสิทธิ์",
+   "header_en": "Step into a better experience with 5G: FREE 3GB",
+   "body_en": "Exclusively for you! Enjoy 3GB of FREE high-speed data for 30 days when you move up to 5G at THB 399/month (excl. VAT): 20GB at 5G max speed, then unlimited at 1Mbps, plus 100 mins for all networks. No SIM change needed. Your free data and new plan both start next billing cycle. Offer ends 9 Oct 2026. Sign up today. Tap to claim."
+  },
+  {
+   "message_id": "MMS-S2",
+   "channel": "MMS",
+   "stage_key": "S2",
+   "send_offset": "D1+5",
+   "tone": "Playful prompt",
+   "header_th": "แค่กดรับสิทธิ์ ก็ไป 5G ได้เลย",
+   "body_th": "กดครั้งเดียวจบ ไม่ต้องเปลี่ยนซิม พร้อมรับฟรีเน็ตความเร็วสูง 3GB นาน 30 วัน เมื่ออัปเกรดเป็นแพ็กเกจ 5G 399 บ./เดือน (ไม่รวม VAT) รับเน็ต 5G เต็มสปีด 20GB จากนั้นเล่นเน็ตต่อเนื่องไม่อั้นที่ 1Mbps โทรทุกเครือข่าย 100 นาที ทั้งเน็ตฟรีและแพ็กเกจใหม่เริ่มพร้อมกันรอบบิลถัดไป สมัครเลย กด *788*1061# รับสิทธิ์ภายใน 9 ต.ค. 2569",
+   "header_en": "One dial. That is the whole story.",
+   "body_en": "Your exclusive 5G upgrade takes a single dial. No SIM change needed. Enjoy 3GB of FREE high-speed data for 30 days, then 5G at THB 399/month (excl. VAT): 20GB at 5G max speed, then unlimited at 1Mbps, plus 100 mins for all networks. Free data and your new plan start together next billing cycle. Sign up today: Dial *788*1061# by 9 Oct 2026."
+  },
+  {
+   "message_id": "PNS-S2",
+   "channel": "PNS",
+   "stage_key": "S2",
+   "send_offset": "D1+5",
+   "tone": "Playful prompt",
+   "header_th": "เปลี่ยนเป็น 5G ง่ายนิดเดียว แค่แตะเดียวก็พร้อมใช้",
+   "body_th": "ไม่ต้องเปลี่ยนซิม ไม่ต้องไปศูนย์ฯ แค่แตะ ก็รับฟรีเน็ตความเร็วสูง 3GB นาน 30 วัน กับแพ็กเกจ 5G 399 บ./เดือน (ไม่รวม VAT) ที่ให้คุณเล่นเน็ต 5G เต็มสปีด 20GB จากนั้นเล่นเน็ตต่อเนื่องไม่อั้นที่ 1Mbps และโทรทุกเครือข่าย 100 นาที ทั้งเน็ตฟรีและแพ็กเกจใหม่เริ่มพร้อมกันรอบบิลถัดไป รับสิทธิ์ภายใน 9 ต.ค. 2569 ลองเลย กดเพื่อรับสิทธิ์",
+   "header_en": "Your 5G plan is one tap away. Yes, that easy.",
+   "body_en": "No SIM change needed, no store visit, just one tap. Get 3GB of FREE high-speed data for 30 days with 5G at THB 399/month (excl. VAT): 20GB at 5G max speed, then unlimited at 1Mbps, plus 100 mins for all networks. Your free data and new plan both start next billing cycle. Offer ends 9 Oct 2026. Give it a go. Tap to claim."
+  },
+  {
+   "message_id": "MMS-S3",
+   "channel": "MMS",
+   "stage_key": "S3",
+   "send_offset": "D1+10",
+   "tone": "Gift-led value",
+   "header_th": "ฟรีเน็ต 3GB รอคุณอยู่",
+   "body_th": "สิทธิพิเศษที่เตรียมไว้ให้คุณ รับฟรีเน็ตความเร็วสูง 3GB นาน 30 วัน และเพิ่มเพียง 100 บ. (ไม่รวม VAT) ก็อัปเกรดเป็นแพ็กเกจ 5G 399 บ./เดือน (ไม่รวม VAT) รับเน็ต 5G เต็มสปีด 20GB จากนั้นเล่นเน็ตต่อเนื่องไม่อั้นที่ 1Mbps โทรทุกเครือข่าย 100 นาที ทั้งเน็ตฟรีและแพ็กเกจใหม่เริ่มพร้อมกันรอบบิลถัดไป กด *788*1061# รับสิทธิ์ภายใน 9 ต.ค. 2569",
+   "header_en": "Your FREE 3GB is waiting",
+   "body_en": "Set aside just for you: 3GB of FREE high-speed data for 30 days. For just THB 100 more (excl. VAT), move up to 5G at THB 399/month (excl. VAT) with 20GB at 5G max speed, then unlimited at 1Mbps, and 100 mins for all networks. Free data and your new plan start together next billing cycle. Dial *788*1061# by 9 Oct 2026."
+  },
+  {
+   "message_id": "PNS-S3",
+   "channel": "PNS",
+   "stage_key": "S3",
+   "send_offset": "D1+10",
+   "tone": "Gift-led value",
+   "header_th": "ดูให้สุด! ฟรีเน็ต 3GB สิทธิพิเศษสำหรับคุณ",
+   "body_th": "รับฟรีเน็ตความเร็วสูง 3GB นาน 30 วัน แล้วเพิ่มเพียง 100 บ. (ไม่รวม VAT) จากแพ็กเกจปัจจุบัน 299 บ./เดือน (ไม่รวม VAT) ก็อัปเกรดเป็นแพ็กเกจ 5G 399 บ./เดือน (ไม่รวม VAT) ได้เน็ต 5G เต็มสปีด 20GB จากนั้นเล่นเน็ตต่อเนื่องไม่อั้นที่ 1Mbps และโทรทุกเครือข่าย 100 นาที ทั้งเน็ตฟรีและแพ็กเกจใหม่เริ่มพร้อมกันรอบบิลถัดไป รับสิทธิ์ภายใน 9 ต.ค. 2569 สมัครวันนี้ กดเพื่อรับสิทธิ์",
+   "header_en": "Binge FREE 3GB! Your exclusive 5G upgrade",
+   "body_en": "Enjoy 3GB of FREE high-speed data for 30 days, then move up for just THB 100 more (excl. VAT) from your current THB 299/month (excl. VAT). Your new 5G plan at THB 399/month (excl. VAT) gives you 20GB at 5G max speed, then unlimited at 1Mbps, plus 100 mins for all networks. Your free data and new plan both start next billing cycle. Offer ends 9 Oct 2026. Upgrade today. Tap to claim."
+  },
+  {
+   "message_id": "SMS-S4",
+   "channel": "SMS",
+   "stage_key": "S4",
+   "send_offset": "D1+15",
+   "tone": "Playful imagery",
+   "header_th": null,
+   "body_th": "สัมผัส 5G เร็วแค่พริบตา ซีรีส์ตอนต่อไปเล่นต่อได้ลื่น ๆ ไม่ต้องรอโหลด นี่แหละความเร็ว 5G ที่เตรียมไว้ให้คุณ รับฟรีเน็ตความเร็วสูง 3GB นาน 30 วัน เพิ่มเพียง 100 บ. (ไม่รวม VAT) ใช้แพ็กเกจ 5G 399 บ./เดือน (ไม่รวม VAT) เน็ต 5G เต็มสปีด 20GB จากนั้นเล่นเน็ตต่อเนื่องไม่อั้นที่ 1Mbps โทรทุกเครือข่าย 100 นาที ทั้งเน็ตฟรีและแพ็กเกจใหม่เริ่มพร้อมกันรอบบิลถัดไป กด *788*1061# รับสิทธิ์ภายใน 9 ต.ค. 2569",
+   "header_en": null,
+   "body_en": "Imagine your next download finishing before you can blink, and the next episode already playing. That is the 5G speed set aside just for you. Get 3GB of FREE high-speed data for 30 days, then for just THB 100 more (excl. VAT) enjoy 5G at THB 399/month (excl. VAT): 20GB at 5G max speed, then unlimited at 1Mbps, plus 100 mins for all networks. Free data and your new plan start together next billing cycle. Dial *788*1061# by 9 Oct 2026."
+  },
+  {
+   "message_id": "PNS-S4",
+   "channel": "PNS",
+   "stage_key": "S4",
+   "send_offset": "D1+15",
+   "tone": "Playful imagery",
+   "header_th": "5G พร้อม ซีรีส์พร้อม! ตอนต่อไปเล่นต่อไม่มีสะดุด",
+   "body_th": "กดดูตอนใหม่ก็เล่นต่อได้ลื่น ๆ นี่แหละชีวิตบน 5G ที่เราเตรียมไว้ให้คุณ รับฟรีเน็ตความเร็วสูง 3GB นาน 30 วัน และเพิ่มเพียง 100 บ. (ไม่รวม VAT) อัปเกรดเป็นแพ็กเกจ 5G 399 บ./เดือน (ไม่รวม VAT) เน็ต 5G เต็มสปีด 20GB จากนั้นเล่นเน็ตต่อเนื่องไม่อั้นที่ 1Mbps โทรทุกเครือข่าย 100 นาที ทั้งเน็ตฟรีและแพ็กเกจใหม่เริ่มพร้อมกันรอบบิลถัดไป รับสิทธิ์ภายใน 9 ต.ค. 2569 กดเพื่อรับสิทธิ์",
+   "header_en": "5G ready. Your next binge, just for you!",
+   "body_en": "The next episode starts playing while the credits still roll. That is life on 5G. Get 3GB of FREE high-speed data for 30 days, and for just THB 100 more (excl. VAT) move up to 5G at THB 399/month (excl. VAT): 20GB at 5G max speed, then unlimited at 1Mbps, plus 100 mins for all networks. Your free data and new plan both start next billing cycle. Offer ends 9 Oct 2026. Tap to claim."
+  },
+  {
+   "message_id": "MMS-S5",
+   "channel": "MMS",
+   "stage_key": "S5",
+   "send_offset": "D1+20",
+   "tone": "Urgency - days left",
+   "header_th": "สิทธิพิเศษ 5G สำหรับคุณสิ้นสุด 9 ต.ค. 2569",
+   "body_th": "เวลาเหลือไม่มากแล้ว ฟรีเน็ตความเร็วสูง 3GB นาน 30 วัน ยังรออยู่ เมื่ออัปเกรดเป็นแพ็กเกจ 5G 399 บ./เดือน (ไม่รวม VAT) รับเน็ต 5G เต็มสปีด 20GB จากนั้นเล่นเน็ตต่อเนื่องไม่อั้นที่ 1Mbps โทรทุกเครือข่าย 100 นาที ทั้งเน็ตฟรีและแพ็กเกจใหม่เริ่มพร้อมกันรอบบิลถัดไป อย่าพลาด รีบกด *788*1061# ก่อนหมดเขต",
+   "header_en": "Your exclusive 5G offer ends 9 Oct 2026",
+   "body_en": "Time is running short. Your 3GB of FREE high-speed data for 30 days is still waiting when you move up to 5G at THB 399/month (excl. VAT): 20GB at 5G max speed, then unlimited at 1Mbps, plus 100 mins for all networks. Free data and your new plan start together next billing cycle. Don't miss out. Hurry, dial *788*1061# before the offer ends."
+  },
+  {
+   "message_id": "PNS-S5",
+   "channel": "PNS",
+   "stage_key": "S5",
+   "send_offset": "D1+20",
+   "tone": "Urgency - days left",
+   "header_th": "พร้อมสัมผัส 5G หรือยัง? สิทธิ์ของคุณหมดเขต 9 ต.ค. 2569",
+   "body_th": "เหลือเวลาอีกไม่กี่วัน รีบรับสิทธิ์ก่อนหมดเขต ฟรีเน็ตความเร็วสูง 3GB นาน 30 วัน ยังรอคุณอยู่ เมื่ออัปเกรดเป็นแพ็กเกจ 5G 399 บ./เดือน (ไม่รวม VAT) รับเน็ต 5G เต็มสปีด 20GB จากนั้นเล่นเน็ตต่อเนื่องไม่อั้นที่ 1Mbps และโทรทุกเครือข่าย 100 นาที ทั้งเน็ตฟรีและแพ็กเกจใหม่เริ่มพร้อมกันรอบบิลถัดไป อย่าพลาด กดเพื่อรับสิทธิ์",
+   "header_en": "Ready to feel 5G? Your offer ends 9 Oct 2026",
+   "body_en": "Only a few days left to claim your exclusive offer. Your 3GB of FREE high-speed data for 30 days is still waiting when you move up to 5G at THB 399/month (excl. VAT): 20GB at 5G max speed, then unlimited at 1Mbps, plus 100 mins for all networks. Your free data and new plan both start next billing cycle. Hurry, don't miss out. Tap to claim."
+  },
+  {
+   "message_id": "MMS-S6",
+   "channel": "MMS",
+   "stage_key": "S6",
+   "send_offset": "D1+25",
+   "tone": "Urgency - final call",
+   "header_th": "แจ้งเตือนครั้งสุดท้าย สิทธิพิเศษ 5G ใกล้หมดแล้ว",
+   "body_th": "สิทธิ์ที่เก็บไว้ให้คุณกำลังจะปิดลง รับฟรีเน็ตความเร็วสูง 3GB นาน 30 วัน กับแพ็กเกจ 5G 399 บ./เดือน (ไม่รวม VAT) เน็ต 5G เต็มสปีด 20GB จากนั้นเล่นเน็ตต่อเนื่องไม่อั้นที่ 1Mbps โทรทุกเครือข่าย 100 นาที ทั้งเน็ตฟรีและแพ็กเกจใหม่เริ่มพร้อมกันรอบบิลถัดไป โอกาสสุดท้าย! กด *788*1061# ขอบคุณที่ไว้วางใจ AIS",
+   "header_en": "Last reminder: your 5G offer is closing",
+   "body_en": "The offer we saved for you is about to close. Get 3GB of FREE high-speed data for 30 days with 5G at THB 399/month (excl. VAT): 20GB at 5G max speed, then unlimited at 1Mbps, and 100 mins for all networks. Free data and your new plan start together next billing cycle. Last chance! Dial *788*1061#. Thank you for being with AIS."
+  },
+  {
+   "message_id": "PNS-S6",
+   "channel": "PNS",
+   "stage_key": "S6",
+   "send_offset": "D1+25",
+   "tone": "Urgency - final call",
+   "header_th": "ยังทันนะ! สิทธิพิเศษ 5G ของคุณใกล้ปิดแล้ว",
+   "body_th": "นี่คือการแจ้งเตือนครั้งสุดท้าย รับฟรีเน็ตความเร็วสูง 3GB นาน 30 วัน กับแพ็กเกจ 5G 399 บ./เดือน (ไม่รวม VAT) เน็ต 5G เต็มสปีด 20GB จากนั้นเล่นเน็ตต่อเนื่องไม่อั้นที่ 1Mbps โทรทุกเครือข่าย 100 นาที ทั้งเน็ตฟรีและแพ็กเกจใหม่เริ่มพร้อมกันรอบบิลถัดไป โอกาสสุดท้าย! กดเพื่อรับสิทธิ์ ขอบคุณที่ไว้วางใจ AIS",
+   "header_en": "Still time! Your exclusive 5G offer closes soon",
+   "body_en": "This is your final reminder. 3GB of FREE high-speed data for 30 days with 5G at THB 399/month (excl. VAT): 20GB at 5G max speed, then unlimited at 1Mbps, plus 100 mins for all networks. Your free data and new plan both start next billing cycle. Last chance! Tap to claim. Thank you for being with AIS."
+  }
+ ],
+ "reports": {
+  "SMS-S1": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('เพิ่มเพียง 100 บ.'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "SMS",
+     "message": "341 chars, UCS-2, 6 segment(s) (70/67 per segment).",
+     "field": "body",
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('just THB 100 more'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "SMS",
+     "message": "374 chars, GSM-7, 3 segment(s) (160/153 per segment).",
+     "field": "body",
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.2,
+   "judge_notes": ""
+  },
+  "PNS-S1": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('เพิ่มเพียง 100 บ.'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('just THB 100 more'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.4,
+   "judge_notes": ""
+  },
+  "MMS-S2": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "warning",
+     "rule": "R1",
+     "message": "Open with a personalised/exclusive hook such as 'พิเศษเฉพาะคุณ' near the start.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('เพิ่มเพียง 100 บ.'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('just THB 100 more'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.0,
+   "judge_notes": ""
+  },
+  "PNS-S2": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "warning",
+     "rule": "R1",
+     "message": "Open with a personalised/exclusive hook such as 'พิเศษเฉพาะคุณ' near the start.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('เพิ่มเพียง 100 บ.'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "warning",
+     "rule": "R1",
+     "message": "Open with a personalised/exclusive hook such as 'Exclusively for you' near the start.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('just THB 100 more'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.3,
+   "judge_notes": ""
+  },
+  "MMS-S5": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('เพิ่มเพียง 100 บ.'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('just THB 100 more'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.3,
+   "judge_notes": ""
+  },
+  "PNS-S5": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "warning",
+     "rule": "R1",
+     "message": "Open with a personalised/exclusive hook such as 'พิเศษเฉพาะคุณ' near the start.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('เพิ่มเพียง 100 บ.'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('just THB 100 more'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.3,
+   "judge_notes": ""
+  },
+  "MMS-S6": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('เพิ่มเพียง 100 บ.'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('just THB 100 more'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.1,
+   "judge_notes": ""
+  },
+  "PNS-S6": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('เพิ่มเพียง 100 บ.'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('just THB 100 more'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.2,
+   "judge_notes": ""
+  },
+  "MMS-S3": {
+   "passed": true,
+   "issues": [],
+   "judge_score": 9.1,
+   "judge_notes": ""
+  },
+  "PNS-S3": {
+   "passed": true,
+   "issues": [],
+   "judge_score": 9.4,
+   "judge_notes": ""
+  },
+  "SMS-S4": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "warning",
+     "rule": "R1",
+     "message": "Open with a personalised/exclusive hook such as 'พิเศษเฉพาะคุณ' near the start.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "SMS",
+     "message": "393 chars, UCS-2, 6 segment(s) (70/67 per segment).",
+     "field": "body",
+     "language": "th"
+    },
+    {
+     "severity": "warning",
+     "rule": "R1",
+     "message": "Open with a personalised/exclusive hook such as 'Exclusively for you' near the start.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "SMS",
+     "message": "437 chars, GSM-7, 3 segment(s) (160/153 per segment).",
+     "field": "body",
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.2,
+   "judge_notes": ""
+  },
+  "PNS-S4": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "warning",
+     "rule": "R1",
+     "message": "Open with a personalised/exclusive hook such as 'พิเศษเฉพาะคุณ' near the start.",
+     "field": null,
+     "language": "th"
+    }
+   ],
+   "judge_score": 9.2,
+   "judge_notes": ""
+  },
+  "postpaid-seg3-399-MMS-S3-V3": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg3-399-MMS-S3-V4": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg3-399-PNS-S4-V7": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg3-399-PNS-S4-V8": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg3-399-MMS-S5-V5": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg3-399-MMS-S5-V6": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg3-399-MMS-S6-V7": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg3-399-MMS-S6-V8": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg3-399-PNS-S2-V3": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg3-399-PNS-S2-V4": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg3-399-PNS-S3-V5": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg3-399-PNS-S3-V6": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg3-399-PNS-S1-V1": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg3-399-PNS-S1-V2": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg3-399-MMS-S2-V1": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg3-399-MMS-S2-V2": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg3-399-PNS-S5-V9": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg3-399-PNS-S5-V10": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg3-399-PNS-S6-V11": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg3-399-PNS-S6-V12": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "PLAN": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  }
+ },
+ "creatives": [
+  {
+   "creative_id": "postpaid-seg3-399-MMS-S2-V1",
+   "brief_id": "postpaid-seg3-399",
+   "message_id": "MMS-S2",
+   "channel": "MMS",
+   "variant": 1,
+   "template": "hero_stat",
+   "theme": "studio",
+   "copy_th": {
+    "language": "th",
+    "headline": "แค่เอื้อมมือ ก็ไป 5G ได้เลย",
+    "subheadline": "กดครั้งเดียวก็อัปเกรดได้",
+    "hero_value": "20GB",
+    "hero_unit": "5G เต็มสปีด",
+    "badge": "รับฟรีเน็ต 3GB นาน 30 วัน",
+    "price_main": "399 บ./เดือน (ไม่รวม VAT)",
+    "price_sub": "แพ็กเกจ 5G ไม่ต้องเปลี่ยนซิม",
+    "benefit_main": "จากนั้นเล่นต่อไม่อั้นที่ 1Mbps",
+    "benefit_sub": "โทรทุกเครือข่าย 100 นาที",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กด *788*1061#"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "5G, right within reach",
+    "subheadline": "One dial, no SIM change",
+    "hero_value": "20GB",
+    "hero_unit": "at 5G max speed",
+    "badge": "3GB FREE data, 30 days",
+    "price_main": "THB 399/month (excl. VAT)",
+    "price_sub": "Your 5G plan upgrade",
+    "benefit_main": "then unlimited at 1Mbps",
+    "benefit_sub": "100 mins for all networks",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "Dial *788*1061#"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "MMS_5G_MaxSpeed399_100Min20GB1Mbps_SWifi_CVM_V1",
+   "concept": "studio_reach",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg3-399-MMS-S2-V2",
+   "brief_id": "postpaid-seg3-399",
+   "message_id": "MMS-S2",
+   "channel": "MMS",
+   "variant": 2,
+   "template": "phone_hero",
+   "theme": "urban",
+   "copy_th": {
+    "language": "th",
+    "headline": "ปลดล็อก 5G ให้เครื่องคุณ",
+    "subheadline": "ฟรีเน็ตความเร็วสูง",
+    "hero_value": "3GB",
+    "hero_unit": "30 วัน",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "399 บ./เดือน (ไม่รวม VAT)",
+    "price_sub": "แพ็กเกจ 5G กดครั้งเดียวจบ",
+    "benefit_main": "เน็ต 5G เต็มสปีด 20GB",
+    "benefit_sub": "จากนั้น 1Mbps โทร 100 นาที",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กด *788*1061#"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Unlock your phone's 5G",
+    "subheadline": "FREE high-speed data",
+    "hero_value": "3GB",
+    "hero_unit": "30 days",
+    "badge": "No SIM change needed",
+    "price_main": "THB 399/month (excl. VAT)",
+    "price_sub": "One dial to your 5G plan",
+    "benefit_main": "20GB at 5G max speed",
+    "benefit_sub": "then 1Mbps, plus 100 voice mins",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "Dial *788*1061#"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "MMS_5G_MaxSpeed399_100Min20GB1Mbps_SWifi_CVM_V2",
+   "concept": "urban_fisheye_dancer",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg3-399-MMS-S3-V3",
+   "brief_id": "postpaid-seg3-399",
+   "message_id": "MMS-S3",
+   "channel": "MMS",
+   "variant": 3,
+   "template": "hero_stat",
+   "theme": "cyber",
+   "copy_th": {
+    "language": "th",
+    "headline": "ยกระดับสู่ 5G",
+    "subheadline": "ฟรี เน็ตความเร็วสูง",
+    "hero_value": "3GB",
+    "hero_unit": "30 วัน",
+    "badge": "เมื่ออัปแพ็กเกจหลัก",
+    "price_main": "เพิ่มเพียง 100 บ. (ไม่รวม VAT)",
+    "price_sub": "เป็น 399 บ./เดือน (ไม่รวม VAT)",
+    "benefit_main": "เน็ต 5G เต็มสปีด 20GB",
+    "benefit_sub": "จากนั้น 1Mbps โทร 100 นาที",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กด *788*1061#"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Level up to 5G",
+    "subheadline": "FREE high-speed data",
+    "hero_value": "3GB",
+    "hero_unit": "30 days",
+    "badge": "When you upgrade",
+    "price_main": "Just THB 100 more (excl. VAT)",
+    "price_sub": "to THB 399/month (excl. VAT)",
+    "benefit_main": "20GB at 5G max speed",
+    "benefit_sub": "then 1Mbps, plus 100 mins",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "Dial *788*1061#"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "MMS_5G_MaxSpeed399_100Min20GB1Mbps_SWifi_CVM_V3",
+   "concept": "cyber_cubes",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg3-399-MMS-S3-V4",
+   "brief_id": "postpaid-seg3-399",
+   "message_id": "MMS-S3",
+   "channel": "MMS",
+   "variant": 4,
+   "template": "gift_card",
+   "theme": "neon",
+   "copy_th": {
+    "language": "th",
+    "headline": "ฟรี! เน็ตความเร็วสูง 3GB",
+    "subheadline": "นาน 30 วัน เมื่ออัปเป็น 5G",
+    "hero_value": "100 บ.",
+    "hero_unit": "เพิ่มเพียงเท่านี้ (ไม่รวม VAT)",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "399 บ./เดือน (ไม่รวม VAT)",
+    "price_sub": "จาก 299 บ./เดือน (ไม่รวม VAT)",
+    "benefit_main": "เน็ต 5G เต็มสปีด 20GB",
+    "benefit_sub": "จากนั้น 1Mbps โทร 100 นาที",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กด *788*1061#"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "FREE! 3GB high-speed data",
+    "subheadline": "For 30 days on 5G",
+    "hero_value": "THB 100",
+    "hero_unit": "more (excl. VAT)",
+    "badge": "No SIM change needed",
+    "price_main": "THB 399/month (excl. VAT)",
+    "price_sub": "from THB 299/month (excl. VAT)",
+    "benefit_main": "20GB at 5G max speed",
+    "benefit_sub": "then 1Mbps, plus 100 mins",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "Dial *788*1061#"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "MMS_5G_MaxSpeed399_100Min20GB1Mbps_SWifi_CVM_V4",
+   "concept": "neon_gift_box",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg3-399-MMS-S5-V5",
+   "brief_id": "postpaid-seg3-399",
+   "message_id": "MMS-S5",
+   "channel": "MMS",
+   "variant": 5,
+   "template": "hero_stat",
+   "theme": "studio",
+   "copy_th": {
+    "language": "th",
+    "headline": "รับสิทธิ์เลยตอนนี้ ก่อนหมดเขต",
+    "subheadline": "ฟรีเน็ต 3GB นาน 30 วัน",
+    "hero_value": "9 ต.ค.",
+    "hero_unit": "หมดเขตรับสิทธิ์",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "399 บ./เดือน (ไม่รวม VAT)",
+    "price_sub": "เริ่มใช้งานพร้อมกันรอบบิลถัดไป",
+    "benefit_main": "เน็ต 5G เต็มสปีด 20GB",
+    "benefit_sub": "จากนั้น 1Mbps โทร 100 นาที",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กด *788*1061#"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Claim it now, before it's gone",
+    "subheadline": "3GB FREE data for 30 days",
+    "hero_value": "9 Oct",
+    "hero_unit": "offer ends",
+    "badge": "No SIM change needed",
+    "price_main": "THB 399/month (excl. VAT)",
+    "price_sub": "Starts next billing cycle",
+    "benefit_main": "20GB at 5G max speed",
+    "benefit_sub": "then 1Mbps, plus 100 mins",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "Dial *788*1061#"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "MMS_5G_MaxSpeed399_100Min20GB1Mbps_SWifi_CVM_V5",
+   "concept": "studio_reach",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg3-399-MMS-S5-V6",
+   "brief_id": "postpaid-seg3-399",
+   "message_id": "MMS-S5",
+   "channel": "MMS",
+   "variant": 6,
+   "template": "lifestyle",
+   "theme": "sky",
+   "copy_th": {
+    "language": "th",
+    "headline": "พร้อมสัมผัสความต่างของ 5G หรือยัง?",
+    "subheadline": "ฟรีเน็ตความเร็วสูง",
+    "hero_value": "3GB",
+    "hero_unit": "30 วัน",
+    "badge": "อย่าพลาด ใกล้หมดเขต",
+    "price_main": "399 บ./เดือน (ไม่รวม VAT)",
+    "price_sub": "ไม่ต้องเปลี่ยนซิม",
+    "benefit_main": "เน็ต 5G เต็มสปีด 20GB",
+    "benefit_sub": "จากนั้น 1Mbps โทร 100 นาที",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กด *788*1061#"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Ready to feel the difference with 5G?",
+    "subheadline": "FREE high-speed data",
+    "hero_value": "3GB",
+    "hero_unit": "30 days",
+    "badge": "Hurry, ends soon",
+    "price_main": "THB 399/month (excl. VAT)",
+    "price_sub": "No SIM change needed",
+    "benefit_main": "20GB at 5G max speed",
+    "benefit_sub": "then 1Mbps, plus 100 mins",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "Dial *788*1061#"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "MMS_5G_MaxSpeed399_100Min20GB1Mbps_SWifi_CVM_V6",
+   "concept": "bluesky_bubbles_selfie",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg3-399-MMS-S6-V7",
+   "brief_id": "postpaid-seg3-399",
+   "message_id": "MMS-S6",
+   "channel": "MMS",
+   "variant": 7,
+   "template": "hero_stat",
+   "theme": "pastel",
+   "copy_th": {
+    "language": "th",
+    "headline": "ส่องให้ดี โอกาสสุดท้ายแล้ว!",
+    "subheadline": "ฟรีเน็ตความเร็วสูง 3GB",
+    "hero_value": "9 ต.ค.",
+    "hero_unit": "หมดเขตรับสิทธิ์",
+    "badge": "ใช้ได้นาน 30 วัน",
+    "price_main": "399 บ./เดือน (ไม่รวม VAT)",
+    "price_sub": "ไม่ต้องเปลี่ยนซิม",
+    "benefit_main": "เน็ต 5G เต็มสปีด 20GB",
+    "benefit_sub": "จากนั้น 1Mbps โทรทุกเครือข่าย 100 นาที",
+    "footer": "ขอบคุณที่ไว้วางใจ AIS",
+    "cta": "กด *788*1061#"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Last chance! Take a closer look",
+    "subheadline": "3GB of FREE high-speed data",
+    "hero_value": "9 Oct",
+    "hero_unit": "offer ends",
+    "badge": "Yours for 30 days",
+    "price_main": "THB 399/month (excl. VAT)",
+    "price_sub": "No SIM change needed",
+    "benefit_main": "20GB at 5G max speed",
+    "benefit_sub": "then unlimited at 1Mbps, plus 100 mins for all networks",
+    "footer": "Thank you for being with AIS",
+    "cta": "Dial *788*1061#"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "MMS_5G_MaxSpeed399_100Min20GB1Mbps_SWifi_CVM_V7",
+   "concept": "final_day_magnifier",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg3-399-MMS-S6-V8",
+   "brief_id": "postpaid-seg3-399",
+   "message_id": "MMS-S6",
+   "channel": "MMS",
+   "variant": 8,
+   "template": "lifestyle",
+   "theme": "sky",
+   "copy_th": {
+    "language": "th",
+    "headline": "อย่าปล่อยให้ 5G หลุดมือ!",
+    "subheadline": "ฟรีเน็ตความเร็วสูง",
+    "hero_value": "3GB",
+    "hero_unit": "30 วัน",
+    "badge": "เมื่ออัปแพ็กเกจหลัก",
+    "price_main": "399 บ./เดือน (ไม่รวม VAT)",
+    "price_sub": "ไม่ต้องเปลี่ยนซิม",
+    "benefit_main": "เน็ต 5G เต็มสปีด 20GB",
+    "benefit_sub": "จากนั้น 1Mbps โทรทุกเครือข่าย 100 นาที",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569 ขอบคุณที่ไว้วางใจ AIS",
+    "cta": "กด *788*1061#"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Don't let your 5G float away!",
+    "subheadline": "FREE high-speed data",
+    "hero_value": "3GB",
+    "hero_unit": "30 days",
+    "badge": "When you move up",
+    "price_main": "THB 399/month (excl. VAT)",
+    "price_sub": "No SIM change needed",
+    "benefit_main": "20GB at 5G max speed",
+    "benefit_sub": "then unlimited at 1Mbps, plus 100 mins for all networks",
+    "footer": "Offer ends 9 Oct 2026. Thank you for being with AIS",
+    "cta": "Dial *788*1061#"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "MMS_5G_MaxSpeed399_100Min20GB1Mbps_SWifi_CVM_V8",
+   "concept": "balloon_release",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg3-399-PNS-S1-V1",
+   "brief_id": "postpaid-seg3-399",
+   "message_id": "PNS-S1",
+   "channel": "PNS",
+   "variant": 1,
+   "template": "hero_stat",
+   "theme": "cyber",
+   "copy_th": {
+    "language": "th",
+    "headline": "อัปเลเวลมือถือสู่โลก 5G",
+    "subheadline": "ฟรี เน็ตความเร็วสูง",
+    "hero_value": "3GB",
+    "hero_unit": "30 วัน",
+    "badge": "สิทธิ์พิเศษเฉพาะคุณ",
+    "price_main": "แพ็กเกจ 5G 399 บ./เดือน",
+    "price_sub": "(ไม่รวม VAT) ไม่ต้องเปลี่ยนซิม",
+    "benefit_main": "เน็ต 5G เต็มสปีด 20GB",
+    "benefit_sub": "จากนั้น 1Mbps โทร 100 นาที",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Your phone's next level: 5G",
+    "subheadline": "FREE high-speed data",
+    "hero_value": "3GB",
+    "hero_unit": "30 days",
+    "badge": "Exclusively for you",
+    "price_main": "5G at THB 399/month",
+    "price_sub": "(excl. VAT) No SIM change needed",
+    "benefit_main": "20GB at 5G max speed",
+    "benefit_sub": "then 1Mbps, plus 100 mins",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G_MaxSpeed399_100Min20GB1Mbps_SWifi_CVM_V1",
+   "concept": "cyber_cubes",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg3-399-PNS-S1-V2",
+   "brief_id": "postpaid-seg3-399",
+   "message_id": "PNS-S1",
+   "channel": "PNS",
+   "variant": 2,
+   "template": "gift_card",
+   "theme": "neon",
+   "copy_th": {
+    "language": "th",
+    "headline": "ฟรี! เน็ตความเร็วสูง",
+    "subheadline": "รับฟรี 3GB นาน 30 วัน",
+    "hero_value": "20GB",
+    "hero_unit": "5G เต็มสปีด",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "แพ็กเกจ 5G 399 บ./เดือน",
+    "price_sub": "(ไม่รวม VAT)",
+    "benefit_main": "จากนั้นเล่นต่อไม่อั้นที่ 1Mbps",
+    "benefit_sub": "โทรทุกเครือข่าย 100 นาที",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "FREE! high-speed data",
+    "subheadline": "3GB FREE for 30 days",
+    "hero_value": "20GB",
+    "hero_unit": "at 5G max speed",
+    "badge": "No SIM change needed",
+    "price_main": "5G at THB 399/month",
+    "price_sub": "(excl. VAT)",
+    "benefit_main": "then unlimited at 1Mbps",
+    "benefit_sub": "100 mins for all networks",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G_MaxSpeed399_100Min20GB1Mbps_SWifi_CVM_V2",
+   "concept": "neon_gift_box",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg3-399-PNS-S2-V3",
+   "brief_id": "postpaid-seg3-399",
+   "message_id": "PNS-S2",
+   "channel": "PNS",
+   "variant": 3,
+   "template": "hero_stat",
+   "theme": "studio",
+   "copy_th": {
+    "language": "th",
+    "headline": "เอื้อมมือมารับ 5G ไปเลย",
+    "subheadline": "แค่แตะเดียว ไม่ต้องเปลี่ยนซิม",
+    "hero_value": "20GB",
+    "hero_unit": "5G เต็มสปีด",
+    "badge": "รับฟรีเน็ต 3GB นาน 30 วัน",
+    "price_main": "399 บ./เดือน (ไม่รวม VAT)",
+    "price_sub": "แพ็กเกจ 5G โทรทุกเครือข่าย 100 นาที",
+    "benefit_main": "จากนั้นเล่นเน็ตไม่อั้นที่ 1Mbps",
+    "benefit_sub": "เริ่มใช้งานพร้อมกันรอบบิลถัดไป",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Reach out and grab your 5G",
+    "subheadline": "One tap, no SIM change",
+    "hero_value": "20GB",
+    "hero_unit": "at 5G max speed",
+    "badge": "3GB FREE for 30 days",
+    "price_main": "THB 399/month (excl. VAT)",
+    "price_sub": "5G plan, 100 mins for all networks",
+    "benefit_main": "then unlimited at 1Mbps",
+    "benefit_sub": "Starts together next billing cycle",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G_MaxSpeed399_100Min20GB1Mbps_SWifi_CVM_V3",
+   "concept": "studio_reach",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg3-399-PNS-S2-V4",
+   "brief_id": "postpaid-seg3-399",
+   "message_id": "PNS-S2",
+   "channel": "PNS",
+   "variant": 4,
+   "template": "phone_hero",
+   "theme": "urban",
+   "copy_th": {
+    "language": "th",
+    "headline": "แตะปุ๊บ 5G มาปั๊บ!",
+    "subheadline": "ฟรี เน็ตความเร็วสูง",
+    "hero_value": "3GB",
+    "hero_unit": "30 วัน",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "399 บ./เดือน (ไม่รวม VAT)",
+    "price_sub": "แพ็กเกจ 5G โทรทุกเครือข่าย 100 นาที",
+    "benefit_main": "เน็ต 5G เต็มสปีด 20GB",
+    "benefit_sub": "จากนั้นเล่นไม่อั้นที่ 1Mbps",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "One tap and the 5G beat drops",
+    "subheadline": "FREE high-speed data",
+    "hero_value": "3GB",
+    "hero_unit": "30 days",
+    "badge": "No SIM change needed",
+    "price_main": "THB 399/month (excl. VAT)",
+    "price_sub": "5G plan, 100 mins for all networks",
+    "benefit_main": "20GB at 5G max speed",
+    "benefit_sub": "then unlimited at 1Mbps",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G_MaxSpeed399_100Min20GB1Mbps_SWifi_CVM_V4",
+   "concept": "urban_fisheye_dancer",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg3-399-PNS-S3-V5",
+   "brief_id": "postpaid-seg3-399",
+   "message_id": "PNS-S3",
+   "channel": "PNS",
+   "variant": 5,
+   "template": "hero_stat",
+   "theme": "cyber",
+   "copy_th": {
+    "language": "th",
+    "headline": "ก้าวสู่โลก 5G ที่เหนือกว่า",
+    "subheadline": "รับฟรีเน็ตความเร็วสูง",
+    "hero_value": "3GB",
+    "hero_unit": "30 วัน",
+    "badge": "เมื่ออัปแพ็กเกจหลัก",
+    "price_main": "เพิ่มเพียง 100 บ. (ไม่รวม VAT)",
+    "price_sub": "เป็น 399 บ./เดือน (ไม่รวม VAT)",
+    "benefit_main": "เน็ต 5G เต็มสปีด 20GB",
+    "benefit_sub": "จากนั้น 1Mbps โทร 100 นาที",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Step into next-level 5G",
+    "subheadline": "FREE high-speed data",
+    "hero_value": "3GB",
+    "hero_unit": "30 days",
+    "badge": "When you upgrade",
+    "price_main": "Just THB 100 more (excl. VAT)",
+    "price_sub": "to THB 399/month (excl. VAT)",
+    "benefit_main": "20GB at 5G max speed",
+    "benefit_sub": "then 1Mbps, plus 100 mins",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G_MaxSpeed399_100Min20GB1Mbps_SWifi_CVM_V5",
+   "concept": "cyber_cubes",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg3-399-PNS-S3-V6",
+   "brief_id": "postpaid-seg3-399",
+   "message_id": "PNS-S3",
+   "channel": "PNS",
+   "variant": 6,
+   "template": "gift_card",
+   "theme": "neon",
+   "copy_th": {
+    "language": "th",
+    "headline": "ฟรี! แกะของขวัญเน็ตแรง",
+    "subheadline": "เน็ตความเร็วสูง 3GB นาน 30 วัน",
+    "hero_value": "100 บ.",
+    "hero_unit": "เพิ่มเพียงเท่านี้ (ไม่รวม VAT)",
+    "badge": "เมื่ออัปแพ็กเกจหลัก",
+    "price_main": "399 บ./เดือน (ไม่รวม VAT)",
+    "price_sub": "จาก 299 บ./เดือน (ไม่รวม VAT)",
+    "benefit_main": "เน็ต 5G เต็มสปีด 20GB",
+    "benefit_sub": "จากนั้น 1Mbps โทร 100 นาที",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "FREE! Unwrap faster data",
+    "subheadline": "3GB FREE for 30 days",
+    "hero_value": "THB 100",
+    "hero_unit": "more (excl. VAT)",
+    "badge": "When you upgrade",
+    "price_main": "THB 399/month (excl. VAT)",
+    "price_sub": "from THB 299/month (excl. VAT)",
+    "benefit_main": "20GB at 5G max speed",
+    "benefit_sub": "then 1Mbps, plus 100 mins",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G_MaxSpeed399_100Min20GB1Mbps_SWifi_CVM_V6",
+   "concept": "neon_gift_box",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg3-399-PNS-S4-V7",
+   "brief_id": "postpaid-seg3-399",
+   "message_id": "PNS-S4",
+   "channel": "PNS",
+   "variant": 7,
+   "template": "lifestyle",
+   "theme": "pastel",
+   "copy_th": {
+    "language": "th",
+    "headline": "5G พร้อม ซีรีส์พร้อม!",
+    "subheadline": "ดูตอนต่อไปได้ทันที",
+    "hero_value": "20GB",
+    "hero_unit": "5G เต็มสปีด",
+    "badge": "ฟรีเน็ต 3GB นาน 30 วัน",
+    "price_main": "เพิ่มเพียง 100 บ. (ไม่รวม VAT)",
+    "price_sub": "เป็น 399 บ./เดือน (ไม่รวม VAT)",
+    "benefit_main": "จากนั้นเน็ตไม่อั้นที่ 1Mbps",
+    "benefit_sub": "โทรทุกเครือข่าย 100 นาที",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "5G ready. Series ready.",
+    "subheadline": "Next episode, no waiting",
+    "hero_value": "20GB",
+    "hero_unit": "at 5G max speed",
+    "badge": "3GB FREE for 30 days",
+    "price_main": "just THB 100 more (excl. VAT)",
+    "price_sub": "to THB 399/month (excl. VAT)",
+    "benefit_main": "then unlimited at 1Mbps",
+    "benefit_sub": "100 mins for all networks",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G_MaxSpeed399_100Min20GB1Mbps_SWifi_CVM_V7",
+   "concept": "pastel_glam_rollers",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg3-399-PNS-S4-V8",
+   "brief_id": "postpaid-seg3-399",
+   "message_id": "PNS-S4",
+   "channel": "PNS",
+   "variant": 8,
+   "template": "hero_stat",
+   "theme": "urban",
+   "copy_th": {
+    "language": "th",
+    "headline": "ปลดล็อกพลัง 5G ให้มือถือโยกตาม!",
+    "subheadline": "ฟรีเน็ตแรง 3GB นาน 30 วัน",
+    "hero_value": "100 บ.",
+    "hero_unit": "เพิ่มเพียงเท่านี้ (ไม่รวม VAT)",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "399 บ./เดือน (ไม่รวม VAT)",
+    "price_sub": "จากแพ็กเกจปัจจุบัน 299 บ./เดือน (ไม่รวม VAT)",
+    "benefit_main": "เน็ต 5G เต็มสปีด 20GB",
+    "benefit_sub": "จากนั้น 1Mbps โทร 100 นาที",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Unlock 5G and let your phone groove!",
+    "subheadline": "3GB FREE data for 30 days",
+    "hero_value": "THB 100",
+    "hero_unit": "more (excl. VAT)",
+    "badge": "No SIM change needed",
+    "price_main": "THB 399/month (excl. VAT)",
+    "price_sub": "from your current THB 299/month (excl. VAT)",
+    "benefit_main": "20GB at 5G max speed",
+    "benefit_sub": "then 1Mbps, plus 100 mins for all networks",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G_MaxSpeed399_100Min20GB1Mbps_SWifi_CVM_V8",
+   "concept": "urban_fisheye_dancer",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg3-399-PNS-S5-V9",
+   "brief_id": "postpaid-seg3-399",
+   "message_id": "PNS-S5",
+   "channel": "PNS",
+   "variant": 9,
+   "template": "hero_stat",
+   "theme": "studio",
+   "copy_th": {
+    "language": "th",
+    "headline": "เอื้อมมือรับเลย ก่อนหมดเขต",
+    "subheadline": "อย่าพลาด เหลืออีกไม่กี่วัน",
+    "hero_value": "9 ต.ค.",
+    "hero_unit": "หมดเขตรับสิทธิ์",
+    "badge": "ฟรีเน็ต 3GB นาน 30 วัน",
+    "price_main": "399 บ./เดือน (ไม่รวม VAT)",
+    "price_sub": "แพ็กเกจ 5G ไม่ต้องเปลี่ยนซิม",
+    "benefit_main": "เน็ต 5G เต็มสปีด 20GB",
+    "benefit_sub": "จากนั้น 1Mbps โทร 100 นาที",
+    "footer": "เริ่มใช้งานพร้อมกันรอบบิลถัดไป",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Reach out and claim it now",
+    "subheadline": "Hurry, only a few days left",
+    "hero_value": "9 Oct",
+    "hero_unit": "offer ends",
+    "badge": "3GB FREE for 30 days",
+    "price_main": "THB 399/month (excl. VAT)",
+    "price_sub": "5G plan, no SIM change needed",
+    "benefit_main": "20GB at 5G max speed",
+    "benefit_sub": "then unlimited at 1Mbps, 100 mins",
+    "footer": "Free data and plan start next bill cycle",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G_MaxSpeed399_100Min20GB1Mbps_SWifi_CVM_V9",
+   "concept": "studio_reach",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg3-399-PNS-S5-V10",
+   "brief_id": "postpaid-seg3-399",
+   "message_id": "PNS-S5",
+   "channel": "PNS",
+   "variant": 10,
+   "template": "lifestyle",
+   "theme": "sky",
+   "copy_th": {
+    "language": "th",
+    "headline": "สูดความต่างของ 5G ให้เต็มปอด",
+    "subheadline": "รีบรับ ฟรีเน็ตความเร็วสูง",
+    "hero_value": "3GB",
+    "hero_unit": "30 วัน",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "399 บ./เดือน (ไม่รวม VAT)",
+    "price_sub": "แพ็กเกจ 5G",
+    "benefit_main": "เน็ต 5G เต็มสปีด 20GB",
+    "benefit_sub": "จากนั้น 1Mbps โทร 100 นาที",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Breathe in the 5G difference",
+    "subheadline": "Hurry, FREE high-speed data",
+    "hero_value": "3GB",
+    "hero_unit": "30 days",
+    "badge": "No SIM change needed",
+    "price_main": "THB 399/month (excl. VAT)",
+    "price_sub": "5G plan",
+    "benefit_main": "20GB at 5G max speed",
+    "benefit_sub": "then unlimited at 1Mbps, 100 mins",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G_MaxSpeed399_100Min20GB1Mbps_SWifi_CVM_V10",
+   "concept": "bluesky_bubbles_selfie",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg3-399-PNS-S6-V11",
+   "brief_id": "postpaid-seg3-399",
+   "message_id": "PNS-S6",
+   "channel": "PNS",
+   "variant": 11,
+   "template": "hero_stat",
+   "theme": "pastel",
+   "copy_th": {
+    "language": "th",
+    "headline": "โอกาสสุดท้าย! อย่ารอช้า",
+    "subheadline": "รับฟรีเน็ตความเร็วสูง 3GB",
+    "hero_value": "9 ต.ค.",
+    "hero_unit": "หมดเขตรับสิทธิ์",
+    "badge": "เมื่ออัปแพ็กเกจหลัก",
+    "price_main": "399 บ./เดือน (ไม่รวม VAT)",
+    "price_sub": "แพ็กเกจ 5G ไม่ต้องเปลี่ยนซิม",
+    "benefit_main": "เน็ต 5G เต็มสปีด 20GB",
+    "benefit_sub": "จากนั้น 1Mbps โทร 100 นาที",
+    "footer": "ขอบคุณที่ไว้วางใจ AIS",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Last chance! Don't miss out",
+    "subheadline": "3GB of FREE high-speed data",
+    "hero_value": "9 Oct",
+    "hero_unit": "offer ends",
+    "badge": "when you upgrade",
+    "price_main": "THB 399/month (excl. VAT)",
+    "price_sub": "5G plan, no SIM change needed",
+    "benefit_main": "20GB at 5G max speed",
+    "benefit_sub": "then 1Mbps, plus 100 mins",
+    "footer": "Thank you for being with AIS",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G_MaxSpeed399_100Min20GB1Mbps_SWifi_CVM_V11",
+   "concept": "final_day_magnifier",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg3-399-PNS-S6-V12",
+   "brief_id": "postpaid-seg3-399",
+   "message_id": "PNS-S6",
+   "channel": "PNS",
+   "variant": 12,
+   "template": "lifestyle",
+   "theme": "sky",
+   "copy_th": {
+    "language": "th",
+    "headline": "คว้าไว้ก่อน 5G ลอยหายไป!",
+    "subheadline": "ฟรี เน็ตความเร็วสูง",
+    "hero_value": "3GB",
+    "hero_unit": "30 วัน",
+    "badge": "เมื่ออัปแพ็กเกจหลัก",
+    "price_main": "399 บ./เดือน (ไม่รวม VAT)",
+    "price_sub": "เน็ต 5G เต็มสปีด 20GB",
+    "benefit_main": "จากนั้นเล่นต่อไม่อั้นที่ 1Mbps",
+    "benefit_sub": "โทรทุกเครือข่าย 100 นาที",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Grab your 5G before it drifts off!",
+    "subheadline": "FREE high-speed data",
+    "hero_value": "3GB",
+    "hero_unit": "30 days",
+    "badge": "when you upgrade",
+    "price_main": "THB 399/month (excl. VAT)",
+    "price_sub": "20GB at 5G max speed",
+    "benefit_main": "then unlimited at 1Mbps",
+    "benefit_sub": "100 mins for all networks",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G_MaxSpeed399_100Min20GB1Mbps_SWifi_CVM_V12",
+   "concept": "balloon_release",
+   "audience_variant": "core"
+  }
+ ],
+ "model": "databricks-claude-opus-5-5",
+ "generated_at": "2026-11-19T19:48:45.873000Z",
+ "usage": {
+  "calls": 18,
+  "prompt_tokens": 103590,
+  "completion_tokens": 22937
+ }
+}

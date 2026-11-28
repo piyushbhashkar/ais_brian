@@ -1,0 +1,31 @@
+resources:
+  pipelines:
+    prod_sync:
+      name: ais_campaign_studio_${var.name_suffix}_sync
+      catalog: ${var.catalog}
+      schema: ${var.schema}
+      serverless: true
+      channel: CURRENT
+      photon: true
+      continuous: false
+      root_path: ../pipelines/prod_sync
+      configuration:
+        history_catalog: ${var.catalog}
+        history_schema: ${var.history_schema}
+        postgres_schema: ${var.lakebase_schema}
+      libraries:
+        - file:
+            path: ../pipelines/prod_sync/current_state.py
+
+  jobs:
+    prod_sync_refresh:
+      name: ais_campaign_studio_${var.name_suffix}_sync_refresh
+      max_concurrent_runs: 1
+      trigger:
+        periodic:
+          interval: 15
+          unit: MINUTES
+      tasks:
+        - task_key: refresh_current_state
+          pipeline_task:
+            pipeline_id: ${resources.pipelines.prod_sync.id}

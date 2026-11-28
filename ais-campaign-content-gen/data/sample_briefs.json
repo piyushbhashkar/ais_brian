@@ -1,0 +1,405 @@
+[
+  {
+    "brief_id": "postpaid-seg2-fixxy499",
+    "campaign_name": "AIS Hyper Personalization - Segment 2 | THB 399 | 4G Fixed Speed UL 1-20Mbps",
+    "segment_name": "Segment 2 | THB 399 | 4G Fixed Speed UL 1-20Mbps",
+    "segment_description": "Postpaid customers on THB 399 | 4G Fixed Speed UL 1-20Mbps; target plan 5G_Fixxy_499B_20GB UL AIS24hrs SWifi_CVM. Source: 010926_AIS Hyper Personalization - UC1B Communication Plan V1_20260901.",
+    "launch_date": "2026-09-10",
+    "offer": {
+      "offer_id": "5G_Fixxy_499B_20GB UL AIS24hrs SWifi_CVM",
+      "plan_code": "5G_Fixxy_499B_20GB UL AIS24hrs SWifi_CVM",
+      "plan_name_en": "5G Fixxy",
+      "plan_name_th": "5G Fixxy",
+      "product_line": "postpaid",
+      "current_price_thb": 399.0,
+      "target_price_thb": 499.0,
+      "vat_mode": "excl",
+      "data_tiers": [
+        {
+          "amount_gb": 15.0,
+          "speed": "5G max"
+        },
+        {
+          "amount_gb": 70.0,
+          "speed": "20Mbps"
+        },
+        {
+          "amount_gb": null,
+          "speed": "2Mbps"
+        }
+      ],
+      "voice": {
+        "all_networks_min": 200,
+        "per_call_cap_min": null,
+        "onnet_free_24h": true,
+        "onnet_per_call_cap_min": 30,
+        "excess_rate_thb_per_min": null
+      },
+      "freebies": [
+        {
+          "kind": "data",
+          "name_en": "3GB high-speed data",
+          "name_th": "เน็ตความเร็วสูง 3GB",
+          "data_gb": 3.0,
+          "validity_days": 30,
+          "validity_hours": null,
+          "free_months": null,
+          "price_after_thb": null
+        }
+      ],
+      "activation_next_billing_cycle": true,
+      "ussd": "*788*7601#",
+      "action_link": null,
+      "offer_end_date": "2026-10-09",
+      "no_sim_change": true
+    },
+    "stages": [
+      {
+        "key": "S1",
+        "send_offset": "D1",
+        "tone": "Gift-led offer",
+        "objective": "Lead with the free bonus data, then the upgrade offer.",
+        "cta_strength": "soft",
+        "channels": [
+          "SMS",
+          "PNS"
+        ]
+      },
+      {
+        "key": "S2",
+        "send_offset": "D1+5",
+        "tone": "Playful prompt",
+        "objective": "Light, playful nudge to upgrade; stress how easy it is.",
+        "cta_strength": "soft",
+        "channels": [
+          "MMS",
+          "PNS"
+        ]
+      },
+      {
+        "key": "S3",
+        "send_offset": "D1+10",
+        "tone": "Gift-led value",
+        "objective": "Lead with the freebie value, then the upgrade offer.",
+        "cta_strength": "medium",
+        "channels": [
+          "MMS",
+          "PNS"
+        ]
+      },
+      {
+        "key": "S4",
+        "send_offset": "D1+15",
+        "tone": "Playful imagery",
+        "objective": "Paint the everyday benefit (streaming, downloads) of 5G speed.",
+        "cta_strength": "medium",
+        "channels": [
+          "SMS",
+          "PNS"
+        ]
+      },
+      {
+        "key": "S5",
+        "send_offset": "D1+20",
+        "tone": "Urgency - days left",
+        "objective": "Only a few days left; create urgency.",
+        "cta_strength": "urgent",
+        "channels": [
+          "MMS",
+          "PNS"
+        ]
+      },
+      {
+        "key": "S6",
+        "send_offset": "D1+25",
+        "tone": "Urgency - final call",
+        "objective": "Final reminder before the offer ends.",
+        "cta_strength": "final",
+        "channels": [
+          "MMS",
+          "PNS"
+        ]
+      }
+    ],
+    "creative_languages": [
+      "th",
+      "en"
+    ],
+    "brand_notes": "",
+    "status": "ready"
+  },
+  {
+    "brief_id": "postpaid-seg3-399",
+    "campaign_name": "AIS Hyper Personalization - Segment 3 | THB 299 | 4G Fixed Speed UL 1-20Mbps",
+    "segment_name": "Segment 3 | THB 299 | 4G Fixed Speed UL 1-20Mbps",
+    "segment_description": "Postpaid customers on THB 299 | 4G Fixed Speed UL 1-20Mbps; target plan 5G_MaxSpeed399_100Min20GB1Mbps_SWifi_CVM. Source: 010926_AIS Hyper Personalization - UC1B Communication Plan V1_20260901.",
+    "launch_date": "2026-09-10",
+    "offer": {
+      "offer_id": "P230820119",
+      "plan_code": "5G_MaxSpeed399_100Min20GB1Mbps_SWifi_CVM",
+      "plan_name_en": "5G",
+      "plan_name_th": "5G",
+      "product_line": "postpaid",
+      "current_price_thb": 299.0,
+      "target_price_thb": 399.0,
+      "vat_mode": "excl",
+      "data_tiers": [
+        {
+          "amount_gb": 20.0,
+          "speed": "5G max"
+        },
+        {
+          "amount_gb": null,
+          "speed": "1Mbps"
+        }
+      ],
+      "voice": {
+        "all_networks_min": 100,
+        "per_call_cap_min": null,
+        "onnet_free_24h": false,
+        "onnet_per_call_cap_min": null,
+        "excess_rate_thb_per_min": null
+      },
+      "freebies": [
+        {
+          "kind": "data",
+          "name_en": "3GB high-speed data",
+          "name_th": "เน็ตความเร็วสูง 3GB",
+          "data_gb": 3.0,
+          "validity_days": 30,
+          "validity_hours": null,
+          "free_months": null,
+          "price_after_thb": null
+        }
+      ],
+      "activation_next_billing_cycle": true,
+      "ussd": "*788*1061#",
+      "action_link": null,
+      "offer_end_date": "2026-10-09",
+      "no_sim_change": true
+    },
+    "stages": [
+      {
+        "key": "S1",
+        "send_offset": "D1",
+        "tone": "Gift-led offer",
+        "objective": "Lead with the free bonus data, then the upgrade offer.",
+        "cta_strength": "soft",
+        "channels": [
+          "SMS",
+          "PNS"
+        ]
+      },
+      {
+        "key": "S2",
+        "send_offset": "D1+5",
+        "tone": "Playful prompt",
+        "objective": "Light, playful nudge to upgrade; stress how easy it is.",
+        "cta_strength": "soft",
+        "channels": [
+          "MMS",
+          "PNS"
+        ]
+      },
+      {
+        "key": "S3",
+        "send_offset": "D1+10",
+        "tone": "Gift-led value",
+        "objective": "Lead with the freebie value, then the upgrade offer.",
+        "cta_strength": "medium",
+        "channels": [
+          "MMS",
+          "PNS"
+        ]
+      },
+      {
+        "key": "S4",
+        "send_offset": "D1+15",
+        "tone": "Playful imagery",
+        "objective": "Paint the everyday benefit (streaming, downloads) of 5G speed.",
+        "cta_strength": "medium",
+        "channels": [
+          "SMS",
+          "PNS"
+        ]
+      },
+      {
+        "key": "S5",
+        "send_offset": "D1+20",
+        "tone": "Urgency - days left",
+        "objective": "Only a few days left; create urgency.",
+        "cta_strength": "urgent",
+        "channels": [
+          "MMS",
+          "PNS"
+        ]
+      },
+      {
+        "key": "S6",
+        "send_offset": "D1+25",
+        "tone": "Urgency - final call",
+        "objective": "Final reminder before the offer ends.",
+        "cta_strength": "final",
+        "channels": [
+          "MMS",
+          "PNS"
+        ]
+      }
+    ],
+    "creative_languages": [
+      "th",
+      "en"
+    ],
+    "brand_notes": "",
+    "status": "ready"
+  },
+  {
+    "brief_id": "prepaid-seg1-220",
+    "campaign_name": "AIS Hyper Personalization - Segment 1 | THB 150 | Both Data and Combo Pack",
+    "segment_name": "Segment 1 | THB 150 | Both Data and Combo Pack",
+    "segment_description": "Prepaid customers on THB 150 | Both Data and Combo Pack; target plan 5G 220B 5GB 15M50GB UL ALL SWifi Mly_PE. Source: AIS Hyper Personalization - Prepaid UC1 Communication Plan V2_20260911.",
+    "launch_date": "2026-09-18",
+    "offer": {
+      "offer_id": "5G 220B 5GB 15M50GB UL ALL SWifi Mly_PE",
+      "plan_code": "5G 220B 5GB 15M50GB UL ALL SWifi Mly_PE",
+      "plan_name_en": "5G",
+      "plan_name_th": "5G",
+      "product_line": "prepaid",
+      "current_price_thb": 150.0,
+      "target_price_thb": 220.0,
+      "vat_mode": "incl",
+      "data_tiers": [
+        {
+          "amount_gb": 5.0,
+          "speed": "5G max"
+        },
+        {
+          "amount_gb": 50.0,
+          "speed": "15Mbps"
+        },
+        {
+          "amount_gb": null,
+          "speed": "1Mbps"
+        }
+      ],
+      "voice": {
+        "all_networks_min": null,
+        "per_call_cap_min": 15,
+        "onnet_free_24h": false,
+        "onnet_per_call_cap_min": null,
+        "excess_rate_thb_per_min": 0.99
+      },
+      "freebies": [
+        {
+          "kind": "data",
+          "name_en": "3GB 5G full-speed data trial",
+          "name_th": "เน็ต 5G เต็มสปีดฟรี 3GB",
+          "data_gb": 3.0,
+          "validity_days": null,
+          "validity_hours": 24,
+          "free_months": null,
+          "price_after_thb": null
+        },
+        {
+          "kind": "content",
+          "name_en": "ReelShort",
+          "name_th": "ReelShort",
+          "data_gb": null,
+          "validity_days": null,
+          "validity_hours": null,
+          "free_months": 3,
+          "price_after_thb": 39.0
+        }
+      ],
+      "activation_next_billing_cycle": false,
+      "ussd": "*788*8520#",
+      "action_link": "https://m.ais.co.th/220B_5G_5GB",
+      "offer_end_date": "2026-10-17",
+      "no_sim_change": true
+    },
+    "stages": [
+      {
+        "key": "S1",
+        "send_offset": "D0",
+        "tone": "Free Trial",
+        "objective": "Tell the customer a free 5G data trial has been granted to them; no purchase ask.",
+        "cta_strength": "soft",
+        "channels": [
+          "MMS"
+        ]
+      },
+      {
+        "key": "S2",
+        "send_offset": "D1",
+        "tone": "Continuity-led",
+        "objective": "Keep the 5G experience going after the trial with the upgrade offer.",
+        "cta_strength": "soft",
+        "channels": [
+          "SMS",
+          "PNS"
+        ]
+      },
+      {
+        "key": "S3",
+        "send_offset": "D1+5",
+        "tone": "Playful prompt",
+        "objective": "Light, playful nudge to upgrade; stress how easy it is.",
+        "cta_strength": "soft",
+        "channels": [
+          "MMS",
+          "PNS"
+        ]
+      },
+      {
+        "key": "S4",
+        "send_offset": "D1+10",
+        "tone": "Gift-led value",
+        "objective": "Lead with the freebie value, then the upgrade offer.",
+        "cta_strength": "medium",
+        "channels": [
+          "SMS",
+          "PNS"
+        ]
+      },
+      {
+        "key": "S5",
+        "send_offset": "D1+15",
+        "tone": "Playful imagery",
+        "objective": "Paint the everyday benefit (streaming, downloads) of 5G speed.",
+        "cta_strength": "medium",
+        "channels": [
+          "MMS",
+          "PNS"
+        ]
+      },
+      {
+        "key": "S6",
+        "send_offset": "D1+20",
+        "tone": "Urgency - days left",
+        "objective": "Only a few days left; create urgency.",
+        "cta_strength": "urgent",
+        "channels": [
+          "SMS",
+          "PNS"
+        ]
+      },
+      {
+        "key": "S7",
+        "send_offset": "D1+25",
+        "tone": "Urgency - final call",
+        "objective": "Final reminder before the offer ends.",
+        "cta_strength": "final",
+        "channels": [
+          "MMS",
+          "PNS"
+        ]
+      }
+    ],
+    "creative_languages": [
+      "th",
+      "en"
+    ],
+    "brand_notes": "",
+    "status": "ready"
+  }
+]

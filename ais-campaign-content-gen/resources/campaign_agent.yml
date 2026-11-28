@@ -1,0 +1,75 @@
+# The agent's service principal exists only after the first deploy, so scripts/grant_campaign_agent.sh adds what an
+# app resource cannot declare: CAN_USE on ${var.app_name}, USE CATALOG on ${var.catalog}, USE SCHEMA on
+# ${var.uc_function_schema} and ${var.schema}. scripts/bootstrap.sh runs it.
+resources:
+  apps:
+    campaign_agent:
+      name: ${var.agent_app_name}
+      description: Production copy. Plans AIS campaigns from UC analytics and builds them in ${var.app_name} over MCP
+      source_code_path: ../agents/campaign_agent
+      config:
+        command: ["python", "-m", "agent_server.start_server", "--port", "8000"]
+        env:
+          - name: LLM_ENDPOINT
+            value_from: llm-endpoint
+          - name: DATABRICKS_WAREHOUSE_ID
+            value_from: sql-warehouse
+          - name: CAMPAIGN_STUDIO_URL
+            value: ${resources.apps.campaign_studio.url}
+          - name: UC_FUNCTION_SCHEMA
+            value: ${var.catalog}.${var.uc_function_schema}
+          - name: MLFLOW_TRACKING_URI
+            value: databricks
+          - name: MLFLOW_EXPERIMENT_ID
+            value_from: traces-experiment
+          # 0 means the agent checks approval once and stops. Raise it to let one run wait for a reviewer.
+          - name: APPROVAL_WAIT_MAX_SECONDS
+            value: "0"
+      resources:
+        - name: llm-endpoint
+          serving_endpoint:
+            name: ${var.agent_model}
+            permission: CAN_QUERY
+        - name: sql-warehouse
+          sql_warehouse:
+            id: ${var.warehouse_id}
+            permission: CAN_USE
+        - name: traces-experiment
+          experiment:
+            experiment_id: ${var.experiment_id}
+            permission: CAN_EDIT
+        - name: trace-spans
+          uc_securable:
+            securable_full_name: ${var.catalog}.${var.schema}.traces_otel_spans
+            securable_type: TABLE
+            permission: MODIFY
+        - name: trace-logs
+          uc_securable:
+            securable_full_name: ${var.catalog}.${var.schema}.traces_otel_logs
+            securable_type: TABLE
+            permission: MODIFY
+        - name: fn-segment-overview
+          uc_securable:
+            securable_full_name: ${var.catalog}.${var.uc_function_schema}.get_segment_overview
+            securable_type: FUNCTION
+            permission: EXECUTE
+        - name: fn-campaign-performance
+          uc_securable:
+            securable_full_name: ${var.catalog}.${var.uc_function_schema}.get_campaign_performance
+            securable_type: FUNCTION
+            permission: EXECUTE
+        - name: fn-offer-effectiveness
+          uc_securable:
+            securable_full_name: ${var.catalog}.${var.uc_function_schema}.get_offer_effectiveness
+            securable_type: FUNCTION
+            permission: EXECUTE
+        - name: fn-churn-risk-summary
+          uc_securable:
+            securable_full_name: ${var.catalog}.${var.uc_function_schema}.get_churn_risk_summary
+            securable_type: FUNCTION
+            permission: EXECUTE
+        - name: fn-channel-capacity
+          uc_securable:
+            securable_full_name: ${var.catalog}.${var.uc_function_schema}.get_channel_capacity
+            securable_type: FUNCTION
+            permission: EXECUTE

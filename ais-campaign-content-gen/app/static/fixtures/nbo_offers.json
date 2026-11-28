@@ -1,0 +1,41 @@
+[
+  {
+    "offering_id": "P230820119",
+    "offering_name": "5G Max Speed 399 100Min 20GB 1Mbps",
+    "product_type": "postpaid",
+    "list_price": 399,
+    "currency": "THB",
+    "description": "5G max speed 20GB then unlimited 1Mbps, 100 mins all networks",
+    "data_gb": 20,
+    "top_segments": [
+      "Segment 3 | THB 299 | 4G Fixed Speed UL 1-20Mbps"
+    ],
+    "ranked_customers": 184230
+  },
+  {
+    "offering_id": "P230820207",
+    "offering_name": "5G Fixxy 499 20GB UL AIS24hrs",
+    "product_type": "postpaid",
+    "list_price": 499,
+    "currency": "THB",
+    "description": "15GB 5G max, 70GB at 20Mbps, unlimited 2Mbps, free AIS calls 24hrs, 200 mins all networks",
+    "data_gb": 85,
+    "top_segments": [
+      "Segment 2 | THB 399 | 4G Fixed Speed UL 1-20Mbps"
+    ],
+    "ranked_customers": 96540
+  },
+  {
+    "offering_id": "5G220B5GB15M50GB",
+    "offering_name": "5G Prepaid 220 5GB + 15Mbps 50GB",
+    "product_type": "prepaid",
+    "list_price": 220,
+    "currency": "THB",
+    "description": "5GB 5G max then 50GB at 15Mbps, 30 days, ReelShort free 3 months",
+    "data_gb": 55,
+    "top_segments": [
+      "Segment 1 | THB 150 | Both Data and Combo Pack"
+    ],
+    "ranked_customers": 312880
+  }
+]

@@ -1,0 +1,12 @@
+@@ -119,9 +119,9 @@
+ 
+     run, refused = run_session(studio, body)
+     assert run["result"] == {"brief_id": "nbo-off-9", "campaign_name": run["result"]["campaign_name"],
+-                             "status": "draft"}
++                             "status": "needs_facts"}
+     saved = studio.get_store().get_brief("nbo-off-9")
+-    assert saved.status == "draft" and saved.launch_date == date(2026, 12, 1) and saved.segment_name == "Casual"
++    assert saved.status == "needs_facts" and saved.launch_date == date(2026, 12, 1) and saved.segment_name == "Casual"
+     assert refused.is_error and "human must approve" in refused.content[0].text
+     assert saved.offer.offer_end_date != seed_end
+     assert briefs["prepaid-seg1-220"].offer.offer_end_date == seed_end, "draft_brief must not mutate its source brief"

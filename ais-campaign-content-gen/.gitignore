@@ -1,0 +1,11 @@
+.databricks/
+.local_storage/
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+app/data/
+.DS_Store
+mlflow.db
+mlruns/
+.audit/*.todo.md

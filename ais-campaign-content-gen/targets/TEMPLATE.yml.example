@@ -1,0 +1,27 @@
+# Copy this file to targets/<target>.yml, rename the target key, and fill in the six required values.
+# Then run: scripts/bootstrap.sh --dry-run <profile> <target>, and without --dry-run when every check passes.
+# Every other value has a default in databricks.yml; uncomment a line here to override it.
+targets:
+  mytarget:
+    # development mode prefixes job and pipeline names with "[dev <you>]" and pauses the 15-minute
+    # prod_sync_refresh schedule. It is the mode this solution was tested in.
+    mode: development
+    workspace:
+      host: https://<your-workspace>.cloud.databricks.com
+    variables:
+      catalog: <existing catalog you can create schemas in>
+      schema: campaign_studio
+      warehouse_id: <SQL warehouse id, from: databricks warehouses list>
+      app_name: campaign-studio
+      agent_app_name: campaign-agent
+      lakebase_project: campaign-studio-db
+      # Model endpoints. Replace a name when your workspace serves a different model
+      # (databricks serving-endpoints list). Bootstrap checks each one before it deploys.
+      # copy_model: databricks-claude-opus-5-5
+      # copy_model_fast: databricks-claude-sonnet-5-5
+      # judge_model: databricks-gemini-3-8-flash
+      # image_model: databricks-gemini-3-pro-image
+      # image_model_fast: databricks-gemini-3-1-flash-image
+      # agent_model: databricks-claude-sonnet-5-5
+      # Optional NBO engine tables for the "Use a ranked NBO offer" screen.
+      # nbo_schema: curated

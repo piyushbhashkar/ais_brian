@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="960" viewBox="0 0 1500 960" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#1B3139"/></marker></defs>
+<rect width="1500" height="960" fill="#F9F7F4"/>
+<text x="30" y="42" font-size="24" font-weight="bold" fill="#1B3139">AIS Campaign Studio — architecture as built</text>
+<text x="30" y="66" font-size="13" fill="#5A6F77">Databricks workspace (dev target), deployed by Declarative Automation Bundle ais_campaign_studio (databricks.yml, resources/app.yml, resources/job.yml)</text>
+<!-- clients -->
+<rect x="30" y="100" width="210" height="300" rx="10" fill="#fff" stroke="#9AA5AA"/>
+<text x="45" y="128" font-size="15" font-weight="bold" fill="#1B3139">Clients</text>
+<rect x="45" y="145" width="180" height="70" rx="6" fill="#EEF3F5" stroke="#9AA5AA"/><text x="55" y="172" font-size="13" font-weight="bold">Marketer (browser)</text><text x="55" y="192" font-size="11">Static vanilla-JS UI</text>
+<rect x="45" y="230" width="180" height="80" rx="6" fill="#EEF3F5" stroke="#9AA5AA"/><text x="55" y="257" font-size="13" font-weight="bold">Planner agents</text><text x="55" y="275" font-size="11">CMM agent, Supervisor,</text><text x="55" y="291" font-size="11">LangGraph (OAuth bearer)</text>
+<rect x="45" y="325" width="180" height="60" rx="6" fill="#EEF3F5" stroke="#9AA5AA"/><text x="55" y="350" font-size="13" font-weight="bold">Engineer / CI</text><text x="55" y="368" font-size="11">databricks bundle deploy</text>
+<!-- app -->
+<rect x="300" y="100" width="470" height="430" rx="10" fill="#FFF4F1" stroke="#FF3621" stroke-width="2"/>
+<text x="315" y="128" font-size="15" font-weight="bold" fill="#FF3621">Databricks App: ais-campaign-studio</text>
+<text x="315" y="146" font-size="11" fill="#5A6F77">FastAPI (app/app.py), uvicorn 1 worker, app service principal</text>
+<rect x="315" y="160" width="215" height="140" rx="6" fill="#fff" stroke="#FF3621"/>
+<text x="325" y="182" font-size="13" font-weight="bold">REST API + static UI</text>
+<text x="325" y="202" font-size="11">POST /api/briefs/draft-from-text</text><text x="325" y="217" font-size="11" fill="#5A6F77">  "Describe the campaign" draft</text>
+<text x="325" y="237" font-size="11">NBO offer draft (nbo.py)</text>
+<text x="325" y="257" font-size="11">briefs, comm plans, runs,</text><text x="325" y="272" font-size="11">creatives, XLSX export</text>
+<rect x="545" y="160" width="210" height="140" rx="6" fill="#fff" stroke="#FF3621"/>
+<text x="555" y="182" font-size="13" font-weight="bold">MCP server at /mcp</text>
+<text x="555" y="202" font-size="11">Streamable HTTP, stateless</text><text x="555" y="220" font-size="11">7 tools (app/mcp_server.py)</text><text x="555" y="238" font-size="11">call the same FastAPI handlers</text><text x="555" y="256" font-size="11">shared run registry + store</text>
+<rect x="315" y="315" width="440" height="200" rx="6" fill="#fff" stroke="#FF3621"/>
+<text x="325" y="338" font-size="13" font-weight="bold">campaign_core pipeline</text>
+<text x="325" y="360" font-size="11">copywriter.py + prompts.py  -&gt; copy (TH / EN)</text>
+<text x="325" y="378" font-size="11">validator.py + facts.py + thai.py  -&gt; rule checks</text>
+<text x="325" y="396" font-size="11">judge.py  -&gt; cross-family LLM judge</text>
+<text x="325" y="414" font-size="11">art_direction.py + image_gen.py  -&gt; scenes</text>
+<text x="325" y="432" font-size="11">creative_qa.py  -&gt; vision Brand QA</text>
+<text x="325" y="450" font-size="11">storage.py  -&gt; SQL Statement API + Files API</text>
+<text x="325" y="468" font-size="11">runs.py, plan_history.py, tracing_health.py</text>
+<text x="325" y="490" font-size="11" fill="#5A6F77">pipeline.py orchestrates; llm.py wraps endpoints</text>
+<!-- FMAPI -->
+<rect x="830" y="100" width="640" height="250" rx="10" fill="#fff" stroke="#00A972" stroke-width="2"/>
+<text x="845" y="128" font-size="15" font-weight="bold" fill="#00875B">Foundation Model API (pay-per-token serving endpoints)</text>
+<rect x="845" y="145" width="300" height="55" rx="6" fill="#E8F7F1" stroke="#00A972"/><text x="855" y="168" font-size="12" font-weight="bold">databricks-claude-opus-5-5</text><text x="855" y="186" font-size="11">COPY_MODEL, copywriting</text>
+<rect x="1155" y="145" width="300" height="55" rx="6" fill="#E8F7F1" stroke="#00A972"/><text x="1165" y="168" font-size="12" font-weight="bold">databricks-claude-sonnet-5-5</text><text x="1165" y="186" font-size="11">fast copy option in UI</text>
+<rect x="845" y="210" width="610" height="55" rx="6" fill="#E8F7F1" stroke="#00A972"/><text x="855" y="233" font-size="12" font-weight="bold">databricks-gemini-3-8-flash</text><text x="855" y="251" font-size="11">JUDGE_MODEL and VISION_MODEL: judge, background text check, creative transcription for Brand QA</text>
+<rect x="845" y="275" width="300" height="60" rx="6" fill="#E8F7F1" stroke="#00A972"/><text x="855" y="298" font-size="12" font-weight="bold">databricks-gemini-3-pro-image</text><text x="855" y="316" font-size="11">IMAGE_MODEL, quality scenes</text>
+<rect x="1155" y="275" width="300" height="60" rx="6" fill="#E8F7F1" stroke="#00A972"/><text x="1165" y="298" font-size="12" font-weight="bold">databricks-gemini-3-1-flash-image</text><text x="1165" y="316" font-size="11">IMAGE_MODEL_FAST, fast scenes</text>
+<!-- MLflow -->
+<rect x="830" y="380" width="640" height="150" rx="10" fill="#fff" stroke="#2272B4" stroke-width="2"/>
+<text x="845" y="408" font-size="15" font-weight="bold" fill="#2272B4">MLflow tracing</text>
+<text x="845" y="432" font-size="12">Experiment /Shared/ais-campaign-studio-traces (var.experiment_id)</text>
+<text x="845" y="452" font-size="12">Spans -&gt; workspace OTLP endpoint -&gt; UC tables traces_otel_*</text>
+<text x="845" y="472" font-size="11" fill="#5A6F77">UC binding set at experiment creation (scripts/setup_traces.py).</text>
+<text x="845" y="490" font-size="11" fill="#5A6F77">Unbound experiments upload traces.json to presigned URLs, which</text>
+<text x="845" y="508" font-size="11" fill="#5A6F77">the Apps network blocks, so spans would be lost.</text>
+<!-- UC -->
+<rect x="300" y="575" width="1170" height="250" rx="10" fill="#fff" stroke="#E5A100" stroke-width="2"/>
+<text x="315" y="603" font-size="15" font-weight="bold" fill="#B37D00">Unity Catalog: ais_nbo_demo_catalog</text>
+<rect x="315" y="620" width="560" height="190" rx="6" fill="#FFF8E5" stroke="#E5A100"/>
+<text x="325" y="643" font-size="13" font-weight="bold">Schema campaign_studio (written by app and job)</text>
+<text x="325" y="667" font-size="12">Delta: campaign_briefs, comm_plans, creatives, generation_log</text>
+<text x="325" y="689" font-size="12">Delta: traces_otel_* (MLflow trace storage)</text>
+<text x="325" y="711" font-size="12">Volume: assets (scene PNGs, creatives, exports)</text>
+<text x="325" y="741" font-size="11" fill="#5A6F77">DDL: jobs/setup_uc.sql, scripts/setup_uc.sh</text>
+<rect x="895" y="620" width="560" height="190" rx="6" fill="#FFF8E5" stroke="#E5A100"/>
+<text x="905" y="643" font-size="13" font-weight="bold">NBO source tables (read only)</text>
+<text x="905" y="667" font-size="12">curated.nbo_rankings</text>
+<text x="905" y="689" font-size="12">curated_product_offering</text>
+<text x="905" y="711" font-size="12">segment_analytics</text>
+<text x="905" y="741" font-size="11" fill="#5A6F77">Feed the NBO offer draft (app/campaign_core/nbo.py)</text>
+<!-- warehouse + job -->
+<rect x="30" y="575" width="240" height="110" rx="10" fill="#fff" stroke="#7B5CC4" stroke-width="2"/>
+<text x="45" y="603" font-size="15" font-weight="bold" fill="#5E3FA8">SQL warehouse</text>
+<text x="45" y="627" font-size="11">cd0a61e991771eba</text><text x="45" y="645" font-size="11">SQL Statement Execution API</text><text x="45" y="663" font-size="11">reads + writes UC tables</text>
+<rect x="30" y="705" width="240" height="120" rx="10" fill="#fff" stroke="#7B5CC4" stroke-width="2"/>
+<text x="45" y="733" font-size="14" font-weight="bold" fill="#5E3FA8">Lakeflow Job</text>
+<text x="45" y="753" font-size="11">ais_campaign_batch_generation</text><text x="45" y="771" font-size="11">serverless env v3</text><text x="45" y="789" font-size="11">jobs/generate_campaigns.py</text><text x="45" y="807" font-size="11">same campaign_core + FMAPI</text>
+<!-- DAB -->
+<rect x="30" y="860" width="1440" height="70" rx="10" fill="#1B3139"/>
+<text x="45" y="888" font-size="15" font-weight="bold" fill="#fff">Declarative Automation Bundle ais_campaign_studio</text>
+<text x="45" y="910" font-size="12" fill="#DCE3E6">Resources: app ais-campaign-studio (bound to warehouse, 5 serving endpoints, assets volume) and job ais_campaign_batch_generation. Variables: catalog, schema, warehouse_id, experiment_id.</text>
+<!-- arrows -->
+<g stroke="#1B3139" stroke-width="1.6" fill="none" marker-end="url(#a)">
+<path d="M225,180 L315,210"/>
+<path d="M225,270 L282,270 L282,88 L650,88 L650,160"/>
+
+<path d="M420,300 L420,315"/>
+<path d="M755,390 L845,172"/>
+<path d="M755,420 L845,300"/>
+<path d="M755,455 L830,455"/>
+<path d="M535,515 L535,620"/>
+<path d="M755,500 L1100,620"/>
+<path d="M315,480 L270,620"/>
+<path d="M270,630 L315,660"/>
+<path d="M150,705 L150,685"/>
+<path d="M1150,530 L700,620"/>
+
+</g>
+<text x="230" y="168" font-size="10" fill="#5A6F77">HTTPS</text><text x="420" y="84" font-size="10" fill="#5A6F77">MCP over HTTPS</text>
+<text x="330" y="245" font-size="10" fill="#5A6F77"> </text>
+<text x="770" y="290" font-size="10" fill="#5A6F77">chat / image calls</text>
+<text x="770" y="448" font-size="10" fill="#5A6F77">spans</text>
+<text x="545" y="565" font-size="10" fill="#5A6F77">Files API to assets volume</text>
+<text x="900" y="560" font-size="10" fill="#5A6F77">NBO reads</text>
+<text x="1000" y="560" font-size="10" fill="#5A6F77">OTLP writes traces_otel_*</text>
+<text x="45" y="420" font-size="10" fill="#5A6F77">deploys via the bundle (bottom bar)</text>
+</svg>

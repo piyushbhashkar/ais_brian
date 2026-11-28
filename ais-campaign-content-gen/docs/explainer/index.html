@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIS Campaign Studio: how it is built and how it works</title>
+<style>
+:root{--bg:#fff;--fg:#0a0a0a;--muted:#666;--line:#eaeaea;--soft:#fafafa;--lime:#b5d334;--lime-ink:#4a5c00;--code:#f4f4f4;
+--font:Geist,"Geist Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,"Helvetica Neue",Arial,sans-serif;
+--mono:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@media (prefers-color-scheme:dark){:root{--bg:#0a0a0a;--fg:#ededed;--muted:#a1a1a1;--line:#262626;--soft:#111;--code:#1a1a1a;--lime-ink:#c9e45a}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 var(--font);-webkit-font-smoothing:antialiased}
+header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:saturate(180%) blur(8px);border-bottom:1px solid var(--line)}
+header.top .in{max-width:1080px;margin:0 auto;padding:12px 24px;display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.brand{font-weight:600;letter-spacing:-.01em;display:flex;align-items:center;gap:8px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--lime);display:inline-block}
+nav a{color:var(--muted);text-decoration:none;font-size:13px;margin-right:14px}
+nav a:hover{color:var(--fg)}
+main{max-width:1080px;margin:0 auto;padding:0 24px 96px}
+.hero{padding:72px 0 40px;border-bottom:1px solid var(--line)}
+.hero h1{font-size:44px;line-height:1.1;letter-spacing:-.035em;margin:0 0 16px;font-weight:700}
+.hero p{color:var(--muted);font-size:18px;max-width:760px;margin:0}
+.pill{display:inline-block;font:12px var(--mono);border:1px solid var(--line);border-radius:999px;padding:3px 10px;margin:0 6px 6px 0;color:var(--muted)}
+.pill.l{border-color:var(--lime);color:var(--lime-ink)}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+h2{font-size:28px;letter-spacing:-.025em;margin:0 0 8px}
+h2 .n{font:13px var(--mono);color:var(--muted);display:block;margin-bottom:6px;letter-spacing:0}
+h3{font-size:17px;margin:28px 0 8px;letter-spacing:-.01em}
+.lede{color:var(--muted);max-width:780px;margin:0 0 24px}
+code{font:13px var(--mono);background:var(--code);padding:1px 5px;border-radius:4px}
+.grid{display:grid;gap:12px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.card{border:1px solid var(--line);border-radius:10px;padding:18px;background:var(--bg)}
+.card h4{margin:0 0 6px;font-size:15px}
+.card p{margin:0;color:var(--muted);font-size:14px}
+.card .k{font:12px var(--mono);color:var(--muted);margin-bottom:8px}
+.stat{border:1px solid var(--line);border-radius:10px;padding:16px}
+.stat .v{font-size:28px;font-weight:700;letter-spacing:-.03em}
+.stat .v.l{color:var(--lime-ink)}
+.stat .t{font-size:13px;color:var(--muted)}
+.src{font:11px var(--mono);color:var(--muted);margin-top:6px}
+.flow{display:flex;flex-wrap:wrap;gap:0;margin:8px 0 24px;counter-reset:s}
+.step{flex:1 1 130px;border:1px solid var(--line);margin:-1px 0 0 -1px;padding:14px;background:var(--soft);position:relative}
+.step b{display:block;font-size:14px}
+.step span{font-size:12.5px;color:var(--muted);display:block;margin-top:4px}
+.step i{font:11px var(--mono);font-style:normal;color:var(--lime-ink)}
+.step.qa{background:color-mix(in srgb,var(--lime) 14%,var(--bg))}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:8px 0 4px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+td.num{font-family:var(--mono);font-size:12.5px;white-space:nowrap}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:10px;padding:2px 6px}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px}
+.rule{border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:13.5px}
+.rule b{font-family:var(--mono);font-size:12px;background:var(--fg);color:var(--bg);padding:1px 6px;border-radius:4px;margin-right:6px}
+.rule.ais b{background:var(--lime);color:#111}
+.note{border-left:3px solid var(--lime);padding:10px 14px;background:var(--soft);border-radius:0 8px 8px 0;font-size:14px;margin:16px 0}
+svg{max-width:100%;height:auto;display:block}
+.diagram{border:1px solid var(--line);border-radius:12px;padding:12px;background:var(--soft)}
+svg text{font-family:var(--font);fill:var(--fg)}
+svg .m{fill:var(--muted);font-size:10.5px;font-family:var(--mono)}
+svg .box{fill:var(--bg);stroke:var(--line);stroke-width:1.2}
+svg .grp{fill:none;stroke:var(--muted);stroke-dasharray:4 4;stroke-width:1}
+svg .acc{fill:var(--bg);stroke:var(--lime);stroke-width:2}
+svg .ln{stroke:var(--muted);stroke-width:1.2;fill:none}
+svg .lnA{stroke:var(--lime);stroke-width:2;fill:none}
+svg .hd{font-weight:600;font-size:13px}
+svg .gl{font-size:11px;fill:var(--muted);font-weight:600;letter-spacing:.06em}
+ol.open li,ul.tight li{margin-bottom:6px}
+footer{max-width:1080px;margin:0 auto;padding:24px;color:var(--muted);font-size:12.5px}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+<div class="brand"><span class="dot"></span>AIS Campaign Studio</div>
+<nav><a href="#flow">Flow</a><a href="#arch">Architecture</a><a href="#nomistakes">No-mistakes layer</a><a href="#numbers">Numbers</a><a href="#scale">Scale and governance</a><a href="#mcp">Campaign Agents</a><a href="#open">Open items</a></nav>
+</div></header>
+<main>
+
+<div class="hero">
+<span class="pill l">POC on Databricks</span><span class="pill">AIS marketing</span><span class="pill">Deloitte engineering</span><span class="pill">Databricks account team</span>
+<h1>One offer in, a checked bilingual campaign pack out.</h1>
+<p>Campaign Studio turns one AIS offer and one segment into a Thai and English comm plan for SMS, MMS and PNS across the whole journey, plus 1040x1040 creatives. Every number in the copy is checked against the offer before anyone sees it, and every rendered image is read back and checked again.</p>
+<p class="src">Sources: docs/ARCHITECTURE.md, CONTRACT.md, UX_FLOW.md, MODEL_SELECTION.md, DELOITTE_SAMPLE_QA.md, CUSTOMERLAKE_CAMPAIGN_AGENT_FIT.md, CAMPAIGN_AGENT_INTEGRATION.md. Evidence cut-off 20 Nov 2026.</p>
+</div>
+
+<section id="flow">
+<h2><span class="n">01</span>What it does</h2>
+<p class="lede">A CVM campaign manager at AIS, or a Deloitte consultant, walks one rail from left to right. Each step has one primary action that moves to the next step, and the URL hash keeps the position so refresh and back work (UX_FLOW.md).</p>
+<div class="flow">
+<div class="step"><i>start</i><b>Offer or description</b><span>Pick an NBO offer tile (rank-1 offers from <code>curated.nbo_rankings</code>), reopen a saved campaign, or start from a free-form description. The model drafts a <code>CampaignBrief</code> saved as <code>draft</code>.</span></div>
+<div class="step"><i>2</i><b>Facts</b><span>Every number that may appear in copy, editable in place. Missing USSD, end date or target price blocks the next step. End date shows both calendars, e.g. 9 Oct 2026 / 9 ต.ค. 2569.</span></div>
+<div class="step"><i>3</i><b>Compose</b><span>Live journey timeline lights up per stage and channel: "9 of 12 messages written, 2 repaired, 0 failed".</span></div>
+<div class="step"><i>4</i><b>Journey</b><span>Device previews (SMS bubble, MMS, PNS lock screen) in TH and EN, a trust badge per message with rule ids, edit in place, "Rewrite with note".</span></div>
+<div class="step"><i>5</i><b>Creatives</b><span>Image model paints the scene only. The browser typesets the validated copy on a canvas in TH, EN or bilingual.</span></div>
+<div class="step qa"><i>5b</i><b>Brand QA</b><span>Each rendered PNG goes to the vision model, which transcribes it. The validator checks the transcription against the brief.</span></div>
+<div class="step"><i>6</i><b>Launch pack</b><span>Export unlocks at zero errors: xlsx in the Deloitte layout, PNG zip, save to the UC volume, copy the MCP call.</span></div>
+</div>
+<div class="note">Free-form start: the user pastes any brief (free text, a comm-plan row, an email, or key: value lines, Thai or English). <code>POST /api/briefs/draft-from-text</code> asks the copy model to extract a <code>CampaignBrief</code> using only facts in the text. Facts it cannot find stay blank or 0 and are listed in brand_notes, and the Facts step blocks composing until a person fills them in. Measured on the live app: a postpaid upgrade description drafted in 22.2 s with price, VAT mode, data tiers, freebie and channels read correctly and the missing USSD left blank.</div>
+
+<h3>Why images and text are made separately</h3>
+<div class="grid g2">
+<div class="card"><div class="k">image model</div><h4>Scenes only</h4><p>People, setting, props and brand-colour mood, with negative space for the template. No words, numbers or logos, because image models garble Thai script and prices. After each image the vision model looks for stray characters and retries once on a leak (ARCHITECTURE.md).</p></div>
+<div class="card"><div class="k">browser composer</div><h4>Text typeset by the browser</h4><p><code>composer.js</code> draws copy that already passed the validator, using bundled Kanit and Noto Sans Thai. Server-side rendering was ruled out because the Pillow build lacks <code>libraqm</code> and shapes Thai incorrectly.</p></div>
+</div>
+<h3>Creative concepts and layouts</h3>
+<p class="lede" style="margin-bottom:0">Each MMS and PNS message gets 2 creative variants by default, each with its own concept and layout family. Concepts come from a library keyed by stage tone and taken from the 32 Deloitte samples (gift box hero, BTS commuter, final-call magnifying glass). Layout families are <code>hero_stat</code>, <code>lifestyle</code>, <code>gift_card</code> and <code>phone_hero</code>; themes are sky, urban, lush, neon, cyber, pastel and studio (CONTRACT.md).</p>
+</section>
+
+<section id="arch">
+<h2><span class="n">02</span>Architecture</h2>
+<p class="lede">One Databricks App, one Python package (<code>app/campaign_core/</code>) shared by the UI, the batch job and the MCP tools, so a rule fixed in <code>validator.py</code> applies everywhere at the next deploy. All model calls go through the OpenAI-compatible client from <code>WorkspaceClient().serving_endpoints.get_open_ai_client()</code>; each endpoint is an app resource with <code>CAN_QUERY</code>, so no tokens sit in config.</p>
+<div class="diagram">
+<svg viewBox="0 0 1000 600" role="img" aria-labelledby="archT archD">
+<title id="archT">Campaign Studio architecture</title>
+<desc id="archD">Users and planner agents reach the Databricks App. The app calls four Foundation Model endpoint roles, writes to Unity Catalog tables and a volume through a SQL warehouse and the Files API, and sends MLflow traces to UC tables. A Lakeflow batch job shares the same code.</desc>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#888"/></marker>
+<marker id="arL" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b5d334"/></marker></defs>
+
+<!-- callers -->
+<rect class="box" x="20" y="40" width="170" height="64" rx="8"/><text class="hd" x="36" y="66">Marketer browser</text><text class="m" x="36" y="86">UI + composer.js canvas</text>
+<rect class="box" x="20" y="130" width="170" height="64" rx="8"/><text class="hd" x="36" y="156">Planner agent</text><text class="m" x="36" y="176">CMM LangGraph, Genie, ...</text>
+
+<!-- app -->
+<rect class="acc" x="250" y="30" width="300" height="210" rx="10"/>
+<text class="gl" x="266" y="52">DATABRICKS APP  ais-campaign-studio</text>
+<rect class="box" x="266" y="64" width="130" height="44" rx="6"/><text class="hd" x="276" y="84">REST API</text><text class="m" x="276" y="99">FastAPI /api/*</text>
+<rect class="box" x="406" y="64" width="130" height="44" rx="6"/><text class="hd" x="416" y="84">MCP /mcp</text><text class="m" x="416" y="99">7 tools, OAuth</text>
+<rect class="box" x="266" y="118" width="270" height="44" rx="6"/><text class="hd" x="276" y="138">campaign_core</text><text class="m" x="276" y="153">facts, pipeline, validator, judge, image_gen, creative_qa</text>
+<rect class="box" x="266" y="172" width="270" height="54" rx="6"/><text class="hd" x="276" y="192">Run registry (in memory)</text><text class="m" x="276" y="208">1 uvicorn worker; finished runs</text><text class="m" x="276" y="220">persist to generation_log</text>
+
+<line class="ln" x1="190" y1="72" x2="264" y2="86" marker-end="url(#ar)"/>
+<line class="lnA" x1="190" y1="162" x2="404" y2="100" marker-end="url(#arL)"/>
+
+<!-- FM endpoints -->
+<rect class="grp" x="620" y="20" width="360" height="250" rx="10"/>
+<text class="gl" x="636" y="42">FOUNDATION MODEL ENDPOINTS BY ROLE</text>
+<rect class="box" x="636" y="54" width="328" height="46" rx="6"/><text class="hd" x="648" y="74">Copywriter</text><text class="m" x="648" y="90">claude-opus-5-5 (fast: claude-sonnet-5-5)</text>
+<rect class="box" x="636" y="106" width="328" height="46" rx="6"/><text class="hd" x="648" y="126">Judge</text><text class="m" x="648" y="142">gemini-3-8-flash (different family)</text>
+<rect class="box" x="636" y="158" width="328" height="46" rx="6"/><text class="hd" x="648" y="178">Image</text><text class="m" x="648" y="194">gemini-3-pro-image (fast: 3-1-flash-image)</text>
+<rect class="box" x="636" y="210" width="328" height="46" rx="6"/><text class="hd" x="648" y="230">Vision</text><text class="m" x="648" y="246">gemini-3-8-flash: leak check + Brand QA OCR</text>
+<line class="ln" x1="550" y1="140" x2="618" y2="140" marker-end="url(#ar)"/>
+<text class="m" x="556" y="132">CAN_QUERY</text>
+
+<!-- warehouse + UC -->
+<rect class="box" x="250" y="300" width="200" height="56" rx="8"/><text class="hd" x="264" y="324">SQL warehouse</text><text class="m" x="264" y="342">Statement Execution API, MERGE</text>
+<rect class="box" x="470" y="300" width="130" height="56" rx="8"/><text class="hd" x="484" y="324">Files API</text><text class="m" x="484" y="342">PNG read/write</text>
+<line class="ln" x1="350" y1="240" x2="350" y2="298" marker-end="url(#ar)"/>
+<line class="ln" x1="500" y1="240" x2="530" y2="298" marker-end="url(#ar)"/>
+
+<rect class="grp" x="250" y="390" width="730" height="190" rx="10"/>
+<text class="gl" x="266" y="412">UNITY CATALOG  ais_nbo_demo_catalog</text>
+<rect class="box" x="266" y="424" width="300" height="140" rx="6"/><text class="hd" x="278" y="444">campaign_studio (schema)</text>
+<text class="m" x="278" y="466">campaign_briefs</text><text class="m" x="278" y="482">comm_plans  (1 row per message + PLAN)</text><text class="m" x="278" y="498">creatives</text><text class="m" x="278" y="514">generation_log  (status, usage)</text><text class="m" x="278" y="530">traces_otel_*  (MLflow spans)</text><text class="m" x="278" y="550">volume assets: backgrounds/ creatives/</text>
+<rect class="box" x="580" y="424" width="180" height="70" rx="6"/><text class="hd" x="592" y="444">curated (read only)</text><text class="m" x="592" y="464">nbo_rankings</text><text class="m" x="592" y="480">curated_product_offering</text>
+<rect class="box" x="774" y="424" width="190" height="140" rx="6"/><text class="hd" x="786" y="444">MLflow</text><text class="m" x="786" y="464">experiment</text><text class="m" x="786" y="478">/Shared/ais-campaign-</text><text class="m" x="786" y="492">studio-traces, bound to</text><text class="m" x="786" y="506">UC traces_otel_* via</text><text class="m" x="786" y="520">workspace OTLP endpoint;</text><text class="m" x="786" y="534">1 trace per run, 1 LLM</text><text class="m" x="786" y="548">span per chat_json call</text>
+<line class="ln" x1="350" y1="356" x2="380" y2="422" marker-end="url(#ar)"/>
+<line class="ln" x1="535" y1="356" x2="500" y2="422" marker-end="url(#ar)"/>
+<path class="ln" d="M550 220 C 720 300, 860 330, 868 422" marker-end="url(#ar)"/><text class="m" x="760" y="318">OTLP spans</text>
+
+<!-- job + DAB -->
+<rect class="box" x="20" y="300" width="200" height="90" rx="8"/><text class="hd" x="34" y="324">Lakeflow Job</text><text class="m" x="34" y="342">ais_campaign_batch_generation</text><text class="m" x="34" y="358">serverless env v3</text><text class="m" x="34" y="374">same campaign_core package</text>
+<path class="ln" d="M120 390 C 120 470, 200 490, 264 490" marker-end="url(#ar)"/>
+<path class="ln" d="M220 330 C 420 380, 560 320, 630 250" stroke-dasharray="3 3"/>
+<rect class="box" x="20" y="430" width="200" height="60" rx="8"/><text class="hd" x="34" y="454">Asset Bundle</text><text class="m" x="34" y="472">ais_campaign_studio: app + job</text>
+<rect class="box" x="20" y="510" width="200" height="60" rx="8"/><text class="hd" x="34" y="534">App service principal</text><text class="m" x="34" y="552">identity for UI and MCP calls</text>
+</svg>
+</div>
+<p class="src">Source: ARCHITECTURE.md "Components and Databricks features" and "Data flow from offer to export". Warehouse id cd0a61e991771eba.</p>
+
+<h3>Data flow, offer to export</h3>
+<div class="tw"><table>
+<tr><th>Step</th><th>What runs</th><th>Model call?</th></tr>
+<tr><td>Offer</td><td><code>GET /api/nbo/offers</code> reads rank-1 offers, joins the offering table, returns ranked customer count and top 3 micro-segments</td><td>No</td></tr>
+<tr><td>Brief</td><td><code>POST /api/nbo/draft-brief</code> drafts a <code>CampaignBrief</code>, saved as <code>draft</code>; usually lacks USSD and end date</td><td>Copywriter</td></tr>
+<tr><td>Facts</td><td><code>facts.build_fact_sheet</code> lists every number, date, USSD code and link the copy may contain, with canonical TH and EN phrasings</td><td>No, deterministic</td></tr>
+<tr><td>Plan</td><td>One journey call per channel covering all its stages; creative copy per MMS/PNS message in parallel; validator, repair, batched judge</td><td>Copywriter, judge</td></tr>
+<tr><td>Creatives</td><td><code>art_direction.scene_prompt</code> then <code>generate_clean_background</code> paints a 1040x1040 background to <code>backgrounds/</code></td><td>Image, vision</td></tr>
+<tr><td>Compose and QA</td><td>Canvas render in TH and EN, each PNG uploaded to <code>POST /api/qa/creative</code></td><td>Vision</td></tr>
+<tr><td>Export</td><td>xlsx in the Deloitte layout, PNGs to <code>creatives/</code>, zip named <code>{file_stem}_TH.png</code></td><td>No</td></tr>
+</table></div>
+</section>
+
+<section id="nomistakes">
+<h2><span class="n">03</span>The no-mistakes layer</h2>
+<p class="lede">Every message and every creative passes through <code>validator.py</code>, plain Python with no model call. Any issue with severity <code>error</code> sets <code>passed = false</code>, and the Launch pack stays locked until no error is left (ARCHITECTURE.md, CONTRACT.md).</p>
+
+<h3>Deloitte element checklist, R1 to R9</h3>
+<div class="rules">
+<div class="rule"><b>R1</b>Exclusivity opener near the start: พิเศษเฉพาะคุณ / Exclusively for you (warning if missing)</div>
+<div class="rule"><b>R2</b>Freebie stated before the paid upgrade</div>
+<div class="rule"><b>R3</b>Main offer states price, data tiers with throttled speed after the allowance, and voice</div>
+<div class="rule"><b>R4</b>Price-delta framing (เพิ่มเพียง X บ. / just THB X more) when the current price is known; required in at least one stage</div>
+<div class="rule"><b>R5</b>VAT phrase beside every price point, matching <code>vat_mode</code></div>
+<div class="rule"><b>R6</b>Next-billing-cycle activation: freebie and plan start together; never imply instant</div>
+<div class="rule"><b>R7</b>End date in Buddhist Era for TH, <code>D Mon YYYY</code> for EN; only the final-call stage may drop it; a date before launch is a PLAN error</div>
+<div class="rule"><b>R8</b>CTA tone escalates soft to urgent by <code>cta_strength</code>; USSD on SMS/MMS, tap wording on PNS</div>
+<div class="rule"><b>R9</b>TH and EN exist for every message and match in meaning and every number</div>
+</div>
+<h3>AIS reviewer rules, R10 to R13</h3>
+<div class="rules">
+<div class="rule ais"><b>R10</b>A freebie already granted (prepaid D0 trial) is said to be given or activated, never sold</div>
+<div class="rule ais"><b>R11</b>A content trial (ReelShort 3 months then 39 THB/month) discloses the month-4 charge and that the customer can cancel later</div>
+<div class="rule ais"><b>R12</b>English spelling and grammar (samples contain "Hight-speed"); known misspellings and one-edit near-misses of telco words</div>
+<div class="rule ais"><b>R13</b>Creative and plan agree: on-image numbers and dates equal the plan</div>
+</div>
+<div class="note">R14 (in <code>validator.py</code>): each price and phrase appears once on a creative. A price repeated with its VAT phrase in two on-image fields is an error, so the repair loop rewrites it; other repeats are warnings.</div>
+<h3>Fact checks F and freshness rule P</h3>
+<div class="grid g3">
+<div class="card"><div class="k">F1</div><h4>Every number traces to the offer</h4><p>Extracts every number-bearing token (THB, GB, Mbps, minutes, hours, months, dates, USSD codes, links) and fails any the fact sheet does not allow. No invented benefits.</p></div>
+<div class="card"><div class="k">F2</div><h4>TH and EN state the same facts</h4><p>Fails a message when the Thai and English number sets differ.</p></div>
+<div class="card"><div class="k">P</div><h4>Fresh copy on re-runs</h4><p>On regeneration, <code>prompts.prior_lines</code> collects the previous headers, openers and creative headlines. A repeat gets a P error and goes back through repair. <code>validate_plan</code> also flags duplicate openers and headlines within one plan.</p></div>
+</div>
+
+<h3>Repair loop, judge, Brand QA</h3>
+<div class="diagram">
+<svg viewBox="0 0 1000 230" role="img" aria-labelledby="loopT"><title id="loopT">Repair loop and checks</title>
+<defs><marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#888"/></marker></defs>
+<rect class="box" x="10" y="70" width="140" height="60" rx="8"/><text class="hd" x="24" y="96">Fact sheet</text><text class="m" x="24" y="114">deterministic</text>
+<rect class="box" x="190" y="70" width="150" height="60" rx="8"/><text class="hd" x="204" y="96">Journey call</text><text class="m" x="204" y="114">1 per channel</text>
+<rect class="acc" x="380" y="70" width="150" height="60" rx="8"/><text class="hd" x="394" y="96">Validator</text><text class="m" x="394" y="114">R1-R13, F1, F2, P</text>
+<rect class="box" x="570" y="70" width="150" height="60" rx="8"/><text class="hd" x="584" y="96">Batched judge</text><text class="m" x="584" y="114">1 call per plan</text>
+<rect class="box" x="760" y="20" width="220" height="60" rx="8"/><text class="hd" x="774" y="46">Canvas render</text><text class="m" x="774" y="64">TH, EN, bilingual PNG</text>
+<rect class="acc" x="760" y="130" width="220" height="70" rx="8"/><text class="hd" x="774" y="156">Brand QA</text><text class="m" x="774" y="174">vision OCR on PNG, then</text><text class="m" x="774" y="188">R7, R11, R12, R13, VAT</text>
+<line class="ln" x1="150" y1="100" x2="188" y2="100" marker-end="url(#a2)"/>
+<line class="ln" x1="340" y1="100" x2="378" y2="100" marker-end="url(#a2)"/>
+<line class="ln" x1="530" y1="100" x2="568" y2="100" marker-end="url(#a2)"/>
+<path class="lnA" d="M455 130 C 455 200, 265 200, 265 132" marker-end="url(#a2)"/><text class="m" x="290" y="212">failing stages only, max 2 repairs/channel</text>
+<path class="ln" d="M645 70 C 645 20, 300 20, 280 68" marker-end="url(#a2)"/><text class="m" x="400" y="28">score &lt; 9.0: up to 2 polish rounds</text>
+<line class="ln" x1="720" y1="90" x2="758" y2="55" marker-end="url(#a2)"/>
+<line class="ln" x1="870" y1="80" x2="870" y2="128" marker-end="url(#a2)"/>
+</svg>
+</div>
+<div class="grid g3" style="margin-top:12px">
+<div class="card"><div class="k">repair</div><h4>Errors go back with their messages</h4><p><code>pipeline._write_channel</code> resends only the stages that failed or are missing, with the exact validator errors, up to <code>max_repairs = 2</code> extra calls per channel. Creative copy has the same loop per variant, and <code>_dedupe_headlines</code> rewrites repeated headlines.</p></div>
+<div class="card"><div class="k">judge</div><h4>Advisory, never the gate</h4><p>One call scores every message in the plan. Below 6.0 adds a J warning; an outage adds an info note; neither changes <code>passed</code>. A polished message replaces the draft only if it passes the validator and scores higher, or if the draft had failed.</p></div>
+<div class="card"><div class="k">pixels</div><h4>Brand QA reads text back from PNGs</h4><p><code>creative_qa.qa_creative</code> sends the rendered PNG to the vision model for transcription; the validator checks the transcription. It also runs on uploaded agency creatives.</p></div>
+</div>
+</section>
+
+<section id="numbers">
+<h2><span class="n">04</span>Measured numbers</h2>
+<p class="lede">Each figure below is quoted from the named doc. Wall times are single runs unless stated.</p>
+
+<h3>Calls and tokens per plan</h3>
+<div class="grid g4">
+<div class="stat"><div class="v">18</div><div class="t">calls for the Segment 3 plan on opus</div><div class="src">ARCHITECTURE.md, run_history.json</div></div>
+<div class="stat"><div class="v">103,590</div><div class="t">prompt tokens, plus 22,937 completion</div><div class="src">ARCHITECTURE.md</div></div>
+<div class="stat"><div class="v l">-73% / -62%</div><div class="t">calls / tokens on Segment 3 after batching (Segment 1: -76% / -67%)</div><div class="src">ARCHITECTURE.md, .audit row 2026-11-19T19:29:39Z</div></div>
+<div class="stat"><div class="v">26 s to 9 s</div><div class="t">one journey call at <code>LLM_EFFORT=low</code>; 3,004 to 1,075 tokens</div><div class="src">ARCHITECTURE.md, comment in llm.py</div></div>
+</div>
+<p class="src" style="margin-top:8px">Prompt caching is on for Claude endpoints; ARCHITECTURE.md states there is no measured cache hit rate yet.</p>
+
+<h3>Timings</h3>
+<div class="tw"><table>
+<tr><th>What</th><th>Time</th><th>Source</th></tr>
+<tr><td>Segment 3 plan, opus, with judge</td><td class="num">70.9 s</td><td>ARCHITECTURE.md</td></tr>
+<tr><td>Plan without judge, opus (postpaid / prepaid)</td><td class="num">33.4 s / 42.4 s</td><td>MODEL_SELECTION.md</td></tr>
+<tr><td>Plan without judge, sonnet (postpaid / prepaid)</td><td class="num">19.2 s / 24.0 s</td><td>MODEL_SELECTION.md</td></tr>
+<tr><td>One background image</td><td class="num">about 17 s</td><td>ARCHITECTURE.md, CONTRACT.md</td></tr>
+<tr><td>Image, pro model, fresh runs, per attempt median</td><td class="num">20.3 s</td><td>MODEL_SELECTION.md</td></tr>
+<tr><td>Brand QA over 32 Deloitte samples, 4-way concurrency</td><td class="num">36.9 s</td><td>DELOITTE_SAMPLE_QA.md</td></tr>
+<tr><td>Vision QA per image, flash median</td><td class="num">5.75 s</td><td>MODEL_SELECTION.md</td></tr>
+</table></div>
+
+<h3>Deloitte sample QA findings</h3>
+<p class="lede" style="margin-bottom:12px">32 Deloitte sample creatives, run on 20 Nov 2026. Every error was checked by eye against the image (DELOITTE_SAMPLE_QA.md).</p>
+<div class="grid g4" style="margin-bottom:12px">
+<div class="stat"><div class="v l">44</div><div class="t">errors found</div></div>
+<div class="stat"><div class="v">28 of 32</div><div class="t">images with at least one error</div></div>
+<div class="stat"><div class="v">20 of 20</div><div class="t">postpaid images with the wrong end date</div></div>
+<div class="stat"><div class="v">36.9 s</div><div class="t">wall time for all 32</div></div>
+</div>
+<div class="tw"><table>
+<tr><th>Defect</th><th>Images</th><th>On image</th><th>Plan</th></tr>
+<tr><td>Wrong end date</td><td>all 20 postpaid</td><td>29 Sep 2026 / 29 ก.ย. 2569</td><td>9 Oct 2026 / 9 ต.ค. 2569</td></tr>
+<tr><td>Freebie validity</td><td>postpaid MMS V6, PNS V4, PNS V6 (TH and EN)</td><td>3GB 3 days</td><td>3GB 30 days</td></tr>
+<tr><td>Data and voice</td><td>postpaid PNS V1 (TH and EN)</td><td>25GB, 300 minutes</td><td>20GB, 100 minutes</td></tr>
+<tr><td>English spelling</td><td>postpaid MMS V2, V3, PNS V2, V3 (EN)</td><td>Hight-speed</td><td>High-speed</td></tr>
+<tr><td>VAT phrase missing beside price</td><td>7 prepaid images</td><td>70 บ., 220 บ., THB 70</td><td>70 บ. (รวม VAT), THB 70 (incl. VAT)</td></tr>
+</table></div>
+<p class="src">Every prepaid image also carries three warnings: no 17 Oct 2026 end date, and no disclosure of the ReelShort 39 THB/month charge from month 4 or the right to cancel (R11). R7 lets the final-call V7 creatives drop the date.</p>
+
+<h3>Model bakeoff</h3>
+<p class="lede" style="margin-bottom:12px">Same inputs per role, 20 Nov 2026, script <code>scripts/model_bakeoff.py</code> (MODEL_SELECTION.md).</p>
+<div class="tw"><table>
+<tr><th>Role</th><th>Recommendation</th><th>Measured reason</th></tr>
+<tr><td>Copywriter</td><td>Keep claude-opus-5-5</td><td>Top Thai rubric under both judges that may grade it (8.90, 8.32). Sonnet is 1.75x faster and scores 0.19 to 0.59 lower.</td></tr>
+<tr><td>Judge</td><td>Move to gpt-6-1-sol, or run both</td><td>Flash is 4x faster (6 to 8 s vs 27 to 30 s) but packs scores into 8.0 to 9.4; it gave 8.1 to 9.3 to the 12 messages GPT scored below 7. Flash and GPT correlate at r = 0.44.</td></tr>
+<tr><td>Vision QA</td><td>Keep gemini-3-8-flash</td><td>All 5 models found 15 of 15 verified defects with 0 false errors; flash median 5.75 s.</td></tr>
+<tr><td>Image</td><td>Default to gemini-3-pro-image</td><td>Pro 20.3 to 20.5 s per image. Flash 17.4 to 21.0 s fresh, 16.5 to 46.3 s over 26 earlier attempts, with 1 text leak.</td></tr>
+</table></div>
+<h3>Copywriter runs (no judge)</h3>
+<div class="tw"><table>
+<tr><th>Model</th><th>Brief</th><th>Wall s</th><th>Calls</th><th>Prompt tok</th><th>Completion tok</th><th>Final errors</th></tr>
+<tr><td>claude-opus-5-5</td><td>postpaid</td><td class="num">33.4</td><td class="num">14</td><td class="num">79,015</td><td class="num">11,944</td><td class="num">0</td></tr>
+<tr><td>claude-opus-5-5</td><td>prepaid</td><td class="num">42.4</td><td class="num">16</td><td class="num">98,951</td><td class="num">15,456</td><td class="num">0</td></tr>
+<tr><td>claude-sonnet-5-5</td><td>postpaid</td><td class="num">19.2</td><td class="num">13</td><td class="num">74,071</td><td class="num">11,027</td><td class="num">0</td></tr>
+<tr><td>claude-sonnet-5-5</td><td>prepaid</td><td class="num">24.0</td><td class="num">14</td><td class="num">83,424</td><td class="num">12,965</td><td class="num">0</td></tr>
+<tr><td>gpt-6-1-sol</td><td>postpaid</td><td class="num">38.4</td><td class="num">13</td><td class="num">43,727</td><td class="num">13,928</td><td class="num">0</td></tr>
+<tr><td>gpt-6-1-sol</td><td>prepaid</td><td class="num">69.3</td><td class="num">14</td><td class="num">49,904</td><td class="num">16,020</td><td class="num">0</td></tr>
+<tr><td>gemini-4-argon</td><td>postpaid</td><td class="num">30.1</td><td class="num">13</td><td class="num">52,855</td><td class="num">7,397</td><td class="num">0</td></tr>
+<tr><td>gemini-4-argon</td><td>prepaid</td><td class="num">41.3</td><td class="num">14</td><td class="num">63,361</td><td class="num">9,045</td><td class="num">0</td></tr>
+<tr><td>qwen35-122b-a10b</td><td>postpaid</td><td class="num">211.3</td><td class="num">19</td><td class="num">81,186</td><td class="num">121,322</td><td class="num">0</td></tr>
+<tr><td>qwen35-122b-a10b</td><td>prepaid</td><td class="num">340.6</td><td class="num">19</td><td class="num">75,977</td><td class="num">126,530</td><td class="num">0</td></tr>
+</table></div>
+<p class="src">MODEL_SELECTION.md. Limits stated there: one generation run per model per brief, polish loop off, 25 messages per candidate, tokens only (no dollar cost), judge scales differ by about 1.1 to 1.5 points.</p>
+</section>
+
+<section id="scale">
+<h2><span class="n">05</span>Scale and governance</h2>
+<p class="lede">AIS runs hundreds of campaigns a year and re-runs some weekly. The batch job handles volume and the UI handles review (ARCHITECTURE.md).</p>
+<div class="grid g2">
+<div class="card"><div class="k">batch</div><h4>Lakeflow Job <code>ais_campaign_batch_generation</code></h4><p>Picks every <code>ready</code> brief (or named ids). Briefs run one after another, each painting backgrounds on 4 threads. <code>max_concurrent_runs: 1</code>. Each brief writes a <code>generation_log</code> row with status, counts, image errors, model and token usage. The job fails at the end if any brief failed or is partial, so a scheduled run shows red.</p></div>
+<div class="card"><div class="k">idempotency</div><h4>Safe to rerun</h4><p>A brief flips to <code>generated</code> only after its plan and all backgrounds are saved; a crash leaves it <code>ready</code>. Reruns over <code>generated</code> briefs do nothing unless <code>force=true</code>. Table writes use MERGE keyed on brief, message or creative id. Setup scripts use <code>IF NOT EXISTS</code> and <code>GRANT</code>.</p></div>
+<div class="card"><div class="k">weekly</div><h4>Fresh copy for the same offer</h4><p>The job passes the previous plan as <code>prior_plan</code>; rule P rejects any reused header, opener or headline. The UI offers "Re-run this week".</p></div>
+<div class="card"><div class="k">cost caps</div><h4>Limits today</h4><p>Repair and polish caps, <code>LLM_MAX_CONCURRENCY</code> 16, <code>max_tokens</code> 16,000 raised once to 32,000 only on a cut-off reply.</p></div>
+</div>
+<h3>Governance</h3>
+<div class="grid g3">
+<div class="card"><div class="k">identity</div><h4>App service principal</h4><p><code>CAN_QUERY</code> on the five model endpoints, <code>CAN_USE</code> on the warehouse, <code>WRITE_VOLUME</code> on assets, <code>CAN_EDIT</code> on the trace experiment. UC grants: <code>USE CATALOG</code>, <code>USE SCHEMA, SELECT, MODIFY</code> on the schema, <code>SELECT</code> on the three curated tables.</p></div>
+<div class="card"><div class="k">approval</div><h4>Humans approve agent drafts</h4><p>A brief from <code>draft_brief</code> is saved as <code>draft</code>. Generation refuses drafts, and no MCP tool can change status. Only <code>ready</code> briefs enter the batch job. Export stays locked while any error is open.</p></div>
+<div class="card"><div class="k">observability</div><h4>MLflow traces in UC</h4><p>One trace per app run and per batch brief, tagged <code>brief_id</code> and <code>run_id</code>, one LLM span per call. Viewing UC traces in the MLflow UI needs a SQL warehouse. In dev the job runs as the deploying user; production should set <code>run_as</code> to a service principal.</p></div>
+</div>
+</section>
+
+<section id="mcp">
+<h2><span class="n">06</span>Integration with Campaign Agents via MCP</h2>
+<p class="lede">Two systems share the name. CustomerLake Campaign Agents (Databricks product, Beta per the 2026-10-20 note) decide audience, timing and activation. <code>cmm_campaign_orchestration_agent</code> is a custom LangGraph demo agent in <code>fevm-nbo</code>. Neither writes validated copy or creatives, so Campaign Studio sits after them in a chain (CUSTOMERLAKE_CAMPAIGN_AGENT_FIT.md).</p>
+<div class="note">Rule of the hand-off: the planner passes identifiers (<code>offering_id</code>, segment, launch date). Campaign Studio resolves every price, GB, date and USSD code from the offer catalog and validates it. A planner that paraphrases an offer is how R13-style errors get in.</div>
+<div class="diagram">
+<svg viewBox="0 0 1000 150" role="img" aria-labelledby="chainT"><title id="chainT">Planner to activation chain</title>
+<defs><marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#888"/></marker></defs>
+<rect class="box" x="10" y="40" width="170" height="70" rx="8"/><text class="hd" x="22" y="66">Planner</text><text class="m" x="22" y="84">CMM agent today,</text><text class="m" x="22" y="98">CustomerLake later</text>
+<rect class="acc" x="220" y="40" width="170" height="70" rx="8"/><text class="hd" x="232" y="66">draft_brief</text><text class="m" x="232" y="84">MCP, status draft</text>
+<rect class="box" x="430" y="40" width="150" height="70" rx="8"/><text class="hd" x="442" y="66">Human approves</text><text class="m" x="442" y="84">UI sets ready</text>
+<rect class="acc" x="620" y="40" width="170" height="70" rx="8"/><text class="hd" x="632" y="66">generate_comm_plan</text><text class="m" x="632" y="84">get_run, get_comm_plan</text>
+<rect class="box" x="830" y="40" width="160" height="70" rx="8"/><text class="hd" x="842" y="66">UC view (proposed)</text><text class="m" x="842" y="84">activation_messages</text><text class="m" x="842" y="98">to CEP / CustomerLake</text>
+<line class="ln" x1="180" y1="75" x2="218" y2="75" marker-end="url(#a3)"/><line class="ln" x1="390" y1="75" x2="428" y2="75" marker-end="url(#a3)"/><line class="ln" x1="580" y1="75" x2="618" y2="75" marker-end="url(#a3)"/><line class="ln" x1="790" y1="75" x2="828" y2="75" marker-end="url(#a3)"/>
+</svg>
+</div>
+<h3>The seven MCP tools</h3>
+<div class="tw"><table>
+<tr><th>Tool</th><th>Arguments</th><th>Returns</th></tr>
+<tr><td><code>list_briefs</code></td><td>none</td><td>brief id, campaign, segment, offer, launch date, status</td></tr>
+<tr><td><code>draft_brief</code></td><td><code>offering_id</code>, <code>segment?</code>, <code>launch_date?</code></td><td><code>{run_id}</code>; brief saved as <code>draft</code></td></tr>
+<tr><td><code>generate_comm_plan</code></td><td><code>brief_id</code>, variants, audience variants</td><td><code>{run_id}</code>; refuses a draft brief</td></tr>
+<tr><td><code>get_run</code></td><td><code>run_id</code></td><td>status, progress, error, summary result</td></tr>
+<tr><td><code>get_comm_plan</code></td><td><code>brief_id</code></td><td>messages with pass/fail, judge score, errors; creative ids</td></tr>
+<tr><td><code>validate_message</code></td><td><code>brief_id</code>, <code>message_json</code></td><td><code>ValidationReport</code></td></tr>
+<tr><td><code>generate_creative_background</code></td><td><code>creative_id</code>, <code>fast=true</code></td><td><code>{run_id}</code>; background path, not a finished PNG</td></tr>
+</table></div>
+<div class="grid g3" style="margin-top:12px">
+<div class="card"><div class="k">transport</div><h4>Streamable HTTP at /mcp</h4><p>Stateless, JSON responses, on the same app. Every tool calls the FastAPI handler behind the matching REST route, so agent and UI runs share one registry and one store.</p></div>
+<div class="card"><div class="k">auth</div><h4>OAuth only</h4><p>Callers need CAN USE on <code>ais-campaign-studio</code>; PATs are not accepted. Tools act as the app service principal, not the caller.</p></div>
+<div class="card"><div class="k">verified</div><h4>Ran on 2026-11-20</h4><p><code>databricks-mcp</code> 0.9.2 listed all 7 tools; <code>validate_message</code> on a golden message returned <code>passed: true</code>. The LangGraph wrapper was not run.</p></div>
+</div>
+<h3>Phased plan</h3>
+<div class="tw"><table>
+<tr><th>Phase</th><th>Work</th><th>Exit check</th></tr>
+<tr><td>0</td><td>Repair the CMM demo agent (UC function resources, <code>_v2</code> default)</td><td>Endpoint READY, payload row returns 200</td></tr>
+<tr><td>1</td><td>MCP surface on Campaign Studio</td><td>Tools listed; 3 seed briefs pass end to end</td></tr>
+<tr><td>2</td><td>CMM agent emits <code>{offering_id, segment, launch_date}</code> and calls <code>draft_brief</code></td><td>One CMM goal ends in a draft brief with zero F errors</td></tr>
+<tr><td>3</td><td>Publish <code>campaign_studio.activation_messages</code> with merge tags and join keys</td><td>Mapped to one destination in a dry run</td></tr>
+<tr><td>4</td><td>Test CustomerLake reading the view and calling tools</td><td>Written confirmation from the CustomerLake product team</td></tr>
+</table></div>
+<p class="src">Status of the MCP surface is from CAMPAIGN_AGENT_INTEGRATION.md; the phases are from CUSTOMERLAKE_CAMPAIGN_AGENT_FIT.md section 5. Supervisor Agent is marked legacy in its docs, so the fit doc recommends adding the tools to the existing CMM LangGraph agent instead.</p>
+</section>
+
+<section id="open">
+<h2><span class="n">07</span>Open items</h2>
+<div class="grid g2">
+<div>
+<h3 style="margin-top:0">For production (ARCHITECTURE.md)</h3>
+<ol class="open">
+<li>Official AIS logo; the composer draws a placeholder "AIS 5G" wordmark.</li>
+<li>Per-channel USSD; <code>Offer.ussd</code> is one string today.</li>
+<li>Send integration through a UC view of approved messages; Campaign Studio never sends.</li>
+<li>A governed offer catalogue so no fact passes through a model before the validator.</li>
+<li>An eval set grown from <code>golden_messages.json</code>, gated on pass rate, judge score and tokens.</li>
+<li>Alerts on <code>generation_log</code> rows with status error or partial.</li>
+<li>Per-plan token budget, endpoint rate limits, usage dashboard.</li>
+<li>Per-target catalog; <code>app.yaml</code> still hardcodes <code>CATALOG</code> and <code>SCHEMA</code>.</li>
+</ol>
+</div>
+<div>
+<h3 style="margin-top:0">Found in testing and fixed, deployed 20 Nov 2026 03:49 UTC</h3>
+<ul class="tight">
+<li>Parallel render saves hit Delta write conflicts. Fixed: store writes retry on Delta conflicts, and the rendered path is one MERGE.</li>
+<li>The regenerate route saved before comparing scores. Fixed: <code>keep_if_better</code> saves only a rewrite that passes and scores at least as high.</li>
+<li>Generating over an existing plan replaced it silently. Fixed: a 409 without <code>replace: true</code>, a confirm step in the UI, and a plan-history snapshot.</li>
+</ul>
+<h3>Known limits</h3>
+<ul class="tight">
+<li>Finished PNGs and their Brand QA exist only after someone opens the Creatives step; job and MCP produce backgrounds and copy.</li>
+<li>One uvicorn worker; a restart loses in-flight runs.</li>
+<li>R12 checks English only; Thai spelling is not checked.</li>
+<li>Judge choice: bakeoff recommends gpt-6-1-sol, at roughly 21 to 63 s more per plan (estimated, not run end to end).</li>
+</ul>
+<h3>Questions for AIS and Deloitte</h3>
+<ul class="tight">
+<li>Does CustomerLake Beta expose a tool, function or MCP hook for Campaign Agents?</li>
+<li>Is the CEP NGCM/Pelatro, Braze, or both?</li>
+<li>Who owns the draft-to-ready approval in production?</li>
+</ul>
+</div>
+</div>
+</section>
+</main>
+<footer>Built from the Campaign Studio docs folder, evidence cut-off 20 Nov 2026. No external assets; works offline.</footer>
+</body>
+</html>

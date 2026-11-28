@@ -1,0 +1,83 @@
+bundle:
+  name: ais_campaign_studio_prod
+
+# Each deployment is one target file in targets/. Copy targets/TEMPLATE.yml.example to targets/<name>.yml to add one.
+include:
+  - resources/*.yml
+  - targets/*.yml
+
+sync:
+  include:
+    - app/data/*.json
+  exclude:
+    - tests/**
+
+# Variables without a default must be set in the target file. scripts/bootstrap.sh writes experiment_id and
+# genie_space_id to .databricks/bundle/<target>/variable-overrides.json, which the CLI reads on every command.
+variables:
+  catalog:
+    description: Existing Unity Catalog catalog. Nothing here creates a catalog; bootstrap creates schemas inside it.
+  schema:
+    description: UC schema for the pipeline tables, the assets volume, the trace tables and the activation views.
+  warehouse_id:
+    description: SQL warehouse id the apps, the jobs and the setup scripts run SQL on.
+  app_name:
+    description: Campaign Studio app name. Lowercase letters, digits and hyphens, 30 characters at most.
+  agent_app_name:
+    description: Campaign Agent app name. Same rules as app_name.
+  lakebase_project:
+    description: Lakebase Autoscaling project id. scripts/setup_lakebase.py creates it when it is missing.
+  name_suffix:
+    description: Suffix of the job and pipeline names.
+    default: ${bundle.target}
+  experiment_id:
+    description: MLflow experiment ${var.experiment_name}, bound to UC tables ${var.catalog}.${var.schema}.traces_otel_* (scripts/setup_traces.py).
+    default: ""
+  experiment_name:
+    description: Workspace path of the trace experiment that scripts/setup_traces.py creates.
+    default: /Shared/${var.app_name}-traces
+  lakebase_branch:
+    description: Branch id in the Lakebase project. A new project starts with branch production.
+    default: production
+  lakebase_endpoint:
+    description: Read-write compute endpoint id on the branch. A new project starts with endpoint primary.
+    default: primary
+  lakebase_database:
+    description: Database resource id on the branch. Its Postgres name is databricks_postgres.
+    default: databricks-postgres
+  lakebase_schema:
+    description: Postgres schema that holds the workflow tables (campaign_core.migrations).
+    default: ${var.schema}
+  offers_schema:
+    description: UC schema in the catalog and Postgres schema of the synced table gold_campaign_offers.
+    default: offers_${var.name_suffix}
+  history_schema:
+    description: UC schema for the Lakebase Change Data Feed history tables lb_<table>_history.
+    default: ${var.schema}_lb
+  uc_function_schema:
+    description: UC schema of the five analytics functions the Campaign Agent calls (scripts/setup_agent_functions.sql).
+    default: ${var.schema}
+  nbo_schema:
+    description: UC schema with the NBO engine tables curated_product_offering, nbo_rankings and segment_analytics. Optional.
+    default: curated
+  genie_space_id:
+    description: Genie space for the Ask page. none turns Ask off. scripts/setup_genie.py creates the space.
+    default: none
+  copy_model:
+    description: Serving endpoint that writes the copy.
+    default: databricks-claude-opus-5-5
+  copy_model_fast:
+    description: Serving endpoint for fast copy and art direction.
+    default: databricks-claude-sonnet-5-5
+  judge_model:
+    description: Serving endpoint that scores copy and checks rendered creatives (vision).
+    default: databricks-gemini-3-8-flash
+  image_model:
+    description: Image generation endpoint for creative backgrounds.
+    default: databricks-gemini-3-pro-image
+  image_model_fast:
+    description: Faster image generation endpoint, used when a person picks fast backgrounds.
+    default: databricks-gemini-3-1-flash-image
+  agent_model:
+    description: Serving endpoint the Campaign Agent plans with.
+    default: databricks-claude-sonnet-5-5

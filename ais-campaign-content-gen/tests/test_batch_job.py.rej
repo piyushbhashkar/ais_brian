@@ -1,0 +1,16 @@
+@@ -44,13 +44,13 @@
+     store, run, generated = job
+     reviewed = make_plan(briefs["postpaid-seg3-399"], tag="reviewed")
+     store.save_plan(reviewed)
+-    store.upsert_brief(briefs["prepaid-seg1-220"].model_copy(update={"status": "generated"}))
++    store.upsert_brief(briefs["prepaid-seg1-220"].model_copy(update={"status": "in_review"}))
+ 
+     run()
+     assert generated == ["postpaid-seg2-fixxy499"], "generated briefs are not selected; a ready brief with a plan is skipped"
+     assert "[postpaid-seg3-399] skipped" in capsys.readouterr().out
+     assert store.load_plan("postpaid-seg3-399") == reviewed
+-    assert store.get_brief("postpaid-seg2-fixxy499").status == "generated"
++    assert store.get_brief("postpaid-seg2-fixxy499").status == "in_review"
+ 
+     run()
+     assert generated == ["postpaid-seg2-fixxy499"], "a second run over the same briefs does nothing"

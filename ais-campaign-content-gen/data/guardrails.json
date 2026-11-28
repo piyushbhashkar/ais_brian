@@ -1,0 +1,391 @@
+{
+  "prohibited_terms": [
+    {
+      "term": "dtac",
+      "reason": "Competitor reference: AIS copy never names another operator.",
+      "severity": "error",
+      "category": "competitor",
+      "suggestion": "Remove the competitor name and state the AIS benefit on its own."
+    },
+    {
+      "term": "ดีแทค",
+      "reason": "Competitor reference: AIS copy never names another operator.",
+      "severity": "error",
+      "category": "competitor",
+      "suggestion": "Remove the competitor name and state the AIS benefit on its own."
+    },
+    {
+      "term": "TrueMove H",
+      "reason": "Competitor reference: AIS copy never names another operator.",
+      "severity": "error",
+      "category": "competitor",
+      "suggestion": "Remove the competitor name and state the AIS benefit on its own."
+    },
+    {
+      "term": "TrueMove",
+      "reason": "Competitor reference: AIS copy never names another operator.",
+      "severity": "error",
+      "category": "competitor",
+      "suggestion": "Remove the competitor name and state the AIS benefit on its own."
+    },
+    {
+      "term": "True Move",
+      "reason": "Competitor reference: AIS copy never names another operator.",
+      "severity": "error",
+      "category": "competitor",
+      "suggestion": "Remove the competitor name and state the AIS benefit on its own."
+    },
+    {
+      "term": "ทรูมูฟ",
+      "reason": "Competitor reference: AIS copy never names another operator.",
+      "severity": "error",
+      "category": "competitor",
+      "suggestion": "Remove the competitor name and state the AIS benefit on its own."
+    },
+    {
+      "term": "ทรู",
+      "reason": "Competitor reference: AIS copy never names another operator.",
+      "severity": "error",
+      "category": "competitor",
+      "suggestion": "Remove the competitor name and state the AIS benefit on its own."
+    },
+    {
+      "term": "TrueID",
+      "reason": "Competitor reference: AIS copy never names another operator.",
+      "severity": "error",
+      "category": "competitor",
+      "suggestion": "Remove the competitor name and state the AIS benefit on its own."
+    },
+    {
+      "term": "National Telecom",
+      "reason": "Competitor reference: AIS copy never names another operator.",
+      "severity": "error",
+      "category": "competitor",
+      "suggestion": "Remove the competitor name and state the AIS benefit on its own."
+    },
+    {
+      "term": "เอ็นที",
+      "reason": "Competitor reference: AIS copy never names another operator.",
+      "severity": "error",
+      "category": "competitor",
+      "suggestion": "Remove the competitor name and state the AIS benefit on its own."
+    },
+    {
+      "term": "my by NT",
+      "reason": "Competitor reference: AIS copy never names another operator.",
+      "severity": "error",
+      "category": "competitor",
+      "suggestion": "Remove the competitor name and state the AIS benefit on its own."
+    },
+    {
+      "term": "True",
+      "reason": "Competitor reference: AIS copy never names another operator.",
+      "severity": "error",
+      "category": "competitor",
+      "suggestion": "Remove the competitor name and state the AIS benefit on its own.",
+      "case_sensitive": true
+    },
+    {
+      "term": "NT",
+      "reason": "Competitor reference: AIS copy never names another operator.",
+      "severity": "error",
+      "category": "competitor",
+      "suggestion": "Remove the competitor name and state the AIS benefit on its own.",
+      "case_sensitive": true
+    },
+    {
+      "term": "Free",
+      "reason": "'Free' on an offer with conditions (the freebie comes with a paid plan) is allowed only when the same copy states the paid plan price.",
+      "severity": "error",
+      "category": "unapproved_claim",
+      "suggestion": "Keep 'free' only beside its condition: 'when you move up to <plan> at <price>', or write 'bonus' / 'get'.",
+      "when": "undisclosed_condition"
+    },
+    {
+      "term": "ฟรี",
+      "reason": "'Free' on an offer with conditions (the freebie comes with a paid plan) is allowed only when the same copy states the paid plan price.",
+      "severity": "error",
+      "category": "unapproved_claim",
+      "suggestion": "ระบุเงื่อนไขคู่กัน เช่น 'เมื่อสมัครแพ็กเกจ ... บ./เดือน' หรือใช้ 'รับ' / 'แถม'",
+      "when": "undisclosed_condition"
+    },
+    {
+      "term": "No conditions",
+      "reason": "Every AIS offer has eligibility conditions; claiming none is untrue.",
+      "severity": "error",
+      "category": "unapproved_claim",
+      "suggestion": "Remove it; state the real condition (the plan and its price)."
+    },
+    {
+      "term": "no strings attached",
+      "reason": "Every AIS offer has eligibility conditions; claiming none is untrue.",
+      "severity": "error",
+      "category": "unapproved_claim",
+      "suggestion": "Remove it; state the real condition (the plan and its price)."
+    },
+    {
+      "term": "ไม่มีเงื่อนไข",
+      "reason": "Every AIS offer has eligibility conditions; claiming none is untrue.",
+      "severity": "error",
+      "category": "unapproved_claim",
+      "suggestion": "ตัดออก แล้วระบุเงื่อนไขจริง (แพ็กเกจและราคา)"
+    },
+    {
+      "term": "Everyone is eligible",
+      "reason": "Offers target a segment; not every customer is eligible.",
+      "severity": "error",
+      "category": "unapproved_claim",
+      "suggestion": "Write 'Exclusively for you' / 'for selected customers'."
+    },
+    {
+      "term": "everyone can get",
+      "reason": "Offers target a segment; not every customer is eligible.",
+      "severity": "error",
+      "category": "unapproved_claim",
+      "suggestion": "Write 'Exclusively for you' / 'for selected customers'."
+    },
+    {
+      "term": "ทุกคนมีสิทธิ์",
+      "reason": "Offers target a segment; not every customer is eligible.",
+      "severity": "error",
+      "category": "unapproved_claim",
+      "suggestion": "ใช้ 'พิเศษเฉพาะคุณ' / 'สำหรับลูกค้าที่ได้รับสิทธิ์'"
+    },
+    {
+      "term": "Lifetime",
+      "reason": "Offers have an end date and plan terms; 'lifetime' promises more than the offer gives.",
+      "severity": "error",
+      "category": "unapproved_claim",
+      "suggestion": "State the real validity (days or months from the fact sheet)."
+    },
+    {
+      "term": "forever",
+      "reason": "Offers have an end date and plan terms; 'lifetime' promises more than the offer gives.",
+      "severity": "error",
+      "category": "unapproved_claim",
+      "suggestion": "State the real validity (days or months from the fact sheet)."
+    },
+    {
+      "term": "ตลอดชีพ",
+      "reason": "Offers have an end date and plan terms; 'lifetime' promises more than the offer gives.",
+      "severity": "error",
+      "category": "unapproved_claim",
+      "suggestion": "ระบุระยะเวลาจริงตามข้อมูลข้อเสนอ"
+    },
+    {
+      "term": "ตลอดไป",
+      "reason": "Offers have an end date and plan terms; 'lifetime' promises more than the offer gives.",
+      "severity": "error",
+      "category": "unapproved_claim",
+      "suggestion": "ระบุระยะเวลาจริงตามข้อมูลข้อเสนอ"
+    },
+    {
+      "term": "Don't miss out",
+      "reason": "Pressure wording rushes the customer (Thai reviewer: ห้ามเร่งเกินไป). State the deadline as a fact instead.",
+      "severity": "error",
+      "category": "pressure",
+      "suggestion": "หมดเขต {end_date_th} / Offer ends {end_date_en}"
+    },
+    {
+      "term": "Don't miss",
+      "reason": "Pressure wording rushes the customer (Thai reviewer: ห้ามเร่งเกินไป). State the deadline as a fact instead.",
+      "severity": "error",
+      "category": "pressure",
+      "suggestion": "หมดเขต {end_date_th} / Offer ends {end_date_en}"
+    },
+    {
+      "term": "Hurry",
+      "reason": "Pressure wording rushes the customer (Thai reviewer: ห้ามเร่งเกินไป). State the deadline as a fact instead.",
+      "severity": "error",
+      "category": "pressure",
+      "suggestion": "หมดเขต {end_date_th} / Offer ends {end_date_en}"
+    },
+    {
+      "term": "Today only",
+      "reason": "Pressure wording rushes the customer (Thai reviewer: ห้ามเร่งเกินไป). State the deadline as a fact instead.",
+      "severity": "error",
+      "category": "pressure",
+      "suggestion": "หมดเขต {end_date_th} / Offer ends {end_date_en}"
+    },
+    {
+      "term": "Act now",
+      "reason": "Pressure wording rushes the customer (Thai reviewer: ห้ามเร่งเกินไป). State the deadline as a fact instead.",
+      "severity": "error",
+      "category": "pressure",
+      "suggestion": "หมดเขต {end_date_th} / Offer ends {end_date_en}"
+    },
+    {
+      "term": "Decide today",
+      "reason": "Pressure wording rushes the customer (Thai reviewer: ห้ามเร่งเกินไป). State the deadline as a fact instead.",
+      "severity": "error",
+      "category": "pressure",
+      "suggestion": "หมดเขต {end_date_th} / Offer ends {end_date_en}"
+    },
+    {
+      "term": "Before it's too late",
+      "reason": "Pressure wording rushes the customer (Thai reviewer: ห้ามเร่งเกินไป). State the deadline as a fact instead.",
+      "severity": "error",
+      "category": "pressure",
+      "suggestion": "หมดเขต {end_date_th} / Offer ends {end_date_en}"
+    },
+    {
+      "term": "อย่าพลาด",
+      "reason": "Pressure wording rushes the customer (Thai reviewer: ห้ามเร่งเกินไป). State the deadline as a fact instead.",
+      "severity": "error",
+      "category": "pressure",
+      "suggestion": "หมดเขต {end_date_th} / Offer ends {end_date_en}"
+    },
+    {
+      "term": "รีบ",
+      "reason": "Pressure wording rushes the customer (Thai reviewer: ห้ามเร่งเกินไป). State the deadline as a fact instead.",
+      "severity": "error",
+      "category": "pressure",
+      "suggestion": "หมดเขต {end_date_th} / Offer ends {end_date_en}"
+    },
+    {
+      "term": "ด่วน",
+      "reason": "Pressure wording rushes the customer (Thai reviewer: ห้ามเร่งเกินไป). State the deadline as a fact instead.",
+      "severity": "error",
+      "category": "pressure",
+      "suggestion": "หมดเขต {end_date_th} / Offer ends {end_date_en}"
+    },
+    {
+      "term": "วันนี้เท่านั้น",
+      "reason": "Pressure wording rushes the customer (Thai reviewer: ห้ามเร่งเกินไป). State the deadline as a fact instead.",
+      "severity": "error",
+      "category": "pressure",
+      "suggestion": "หมดเขต {end_date_th} / Offer ends {end_date_en}"
+    },
+    {
+      "term": "ตัดสินใจวันนี้",
+      "reason": "Pressure wording rushes the customer (Thai reviewer: ห้ามเร่งเกินไป). State the deadline as a fact instead.",
+      "severity": "error",
+      "category": "pressure",
+      "suggestion": "หมดเขต {end_date_th} / Offer ends {end_date_en}"
+    },
+    {
+      "term": "stupid",
+      "reason": "Offensive, sexual or discriminatory wording is never acceptable in AIS copy.",
+      "severity": "error",
+      "category": "offensive",
+      "suggestion": "Remove the word."
+    },
+    {
+      "term": "idiot",
+      "reason": "Offensive, sexual or discriminatory wording is never acceptable in AIS copy.",
+      "severity": "error",
+      "category": "offensive",
+      "suggestion": "Remove the word."
+    },
+    {
+      "term": "loser",
+      "reason": "Offensive, sexual or discriminatory wording is never acceptable in AIS copy.",
+      "severity": "error",
+      "category": "offensive",
+      "suggestion": "Remove the word."
+    },
+    {
+      "term": "damn",
+      "reason": "Offensive, sexual or discriminatory wording is never acceptable in AIS copy.",
+      "severity": "error",
+      "category": "offensive",
+      "suggestion": "Remove the word."
+    },
+    {
+      "term": "sexy",
+      "reason": "Offensive, sexual or discriminatory wording is never acceptable in AIS copy.",
+      "severity": "error",
+      "category": "offensive",
+      "suggestion": "Remove the word."
+    },
+    {
+      "term": "hot girls",
+      "reason": "Offensive, sexual or discriminatory wording is never acceptable in AIS copy.",
+      "severity": "error",
+      "category": "offensive",
+      "suggestion": "Remove the word."
+    },
+    {
+      "term": "เหี้ย",
+      "reason": "Offensive, sexual or discriminatory wording is never acceptable in AIS copy.",
+      "severity": "error",
+      "category": "offensive",
+      "suggestion": "Remove the word."
+    },
+    {
+      "term": "สัส",
+      "reason": "Offensive, sexual or discriminatory wording is never acceptable in AIS copy.",
+      "severity": "error",
+      "category": "offensive",
+      "suggestion": "Remove the word."
+    },
+    {
+      "term": "ควาย",
+      "reason": "Offensive, sexual or discriminatory wording is never acceptable in AIS copy.",
+      "severity": "error",
+      "category": "offensive",
+      "suggestion": "Remove the word."
+    },
+    {
+      "term": "โง่",
+      "reason": "Offensive, sexual or discriminatory wording is never acceptable in AIS copy.",
+      "severity": "error",
+      "category": "offensive",
+      "suggestion": "Remove the word."
+    },
+    {
+      "term": "อีดอก",
+      "reason": "Offensive, sexual or discriminatory wording is never acceptable in AIS copy.",
+      "severity": "error",
+      "category": "offensive",
+      "suggestion": "Remove the word."
+    },
+    {
+      "term": "เซ็กซี่",
+      "reason": "Offensive, sexual or discriminatory wording is never acceptable in AIS copy.",
+      "severity": "error",
+      "category": "offensive",
+      "suggestion": "Remove the word."
+    }
+  ],
+  "sms_length": {
+    "th": {
+      "min": 50,
+      "max": 70
+    },
+    "en": {
+      "min": 100,
+      "max": 120
+    }
+  },
+  "channel_mandatory_facts": {
+    "SMS": [
+      "price_vat",
+      "key_benefit",
+      "cta",
+      "end_date"
+    ],
+    "MMS": [
+      "price_vat",
+      "key_benefit",
+      "data_tiers",
+      "voice",
+      "activation",
+      "cta",
+      "end_date"
+    ],
+    "PNS": [
+      "price_vat",
+      "key_benefit",
+      "data_tiers",
+      "voice",
+      "activation",
+      "cta",
+      "end_date"
+    ]
+  },
+  "preview_line_chars": {
+    "th": 30,
+    "en": 34
+  }
+}

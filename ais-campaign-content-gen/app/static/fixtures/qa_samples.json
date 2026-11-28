@@ -1,0 +1,172 @@
+[
+  {
+    "file_name": "MMS_P230820119_5G_MaxSP_399_V2_EN.jpg",
+    "language": "en",
+    "extracted_text": "Step in to a better experience with 5G\nFree Hight-speed data\n3GB 30 days\nwhen you upgrade your main package.\nFor an extra 100 THB to 399 THB/month(excl. VAT)\n20GB of 5G data at top speed then 1Mbps, plus 100 voice mins\nOffer ends 29 Sep 2026\nDial *788*1061#",
+    "report": {
+      "passed": false,
+      "issues": [
+        {
+          "field": "subheadline",
+          "language": "en",
+          "severity": "error",
+          "rule": "R12",
+          "message": "Spelling: 'Hight-speed' should be 'High-speed'."
+        },
+        {
+          "field": "headline",
+          "language": "en",
+          "severity": "warning",
+          "rule": "R12",
+          "message": "'Step in to' should be 'Step into'."
+        },
+        {
+          "field": "footer",
+          "language": "en",
+          "severity": "error",
+          "rule": "R13",
+          "message": "On-image date 29 Sep 2026 does not match the offer end date 9 Oct 2026."
+        }
+      ],
+      "judge_score": 5.5,
+      "judge_notes": null
+    }
+  },
+  {
+    "file_name": "MMS_P230820119_5G_MaxSP_399_V2_TH.jpg",
+    "language": "th",
+    "extracted_text": "สัมผัสประสบการณ์ ที่ดียิ่งขึ้นกับ 5G\nฟรี เน็ตความเร็วสูง\n3GB 30 วัน\nเมื่ออัปแพ็กเกจหลัก\nเพิ่มเพียง 100 บ. เป็น 399 บ./เดือน (ไม่รวม VAT)\nเน็ต 5G เต็มสปีด 20GB จากนั้น 1Mbps โทร 100 นาที\nรับสิทธิ์ภายใน 29 ก.ย. 2569\nกด *788*1061#",
+    "report": {
+      "passed": false,
+      "issues": [
+        {
+          "field": "footer",
+          "language": "th",
+          "severity": "error",
+          "rule": "R13",
+          "message": "On-image date 29 ก.ย. 2569 does not match the offer end date 9 ต.ค. 2569."
+        }
+      ],
+      "judge_score": 7.8,
+      "judge_notes": null
+    }
+  },
+  {
+    "file_name": "MMS_P230820119_5G_MaxSP_399_V3_EN.jpg",
+    "language": "en",
+    "extracted_text": "Exclusive for you\nGet FREE\n3GB 30 days\nwhen you upgrade your main package.\nFor an extra 100 THB to 399 THB/month(excl. VAT)\n25GB of 5G data at top speed then 1Mbps, plus 300 voice mins\nOffer ends 29 Sep 2026\nCLICK",
+    "report": {
+      "passed": false,
+      "issues": [
+        {
+          "field": "benefit_main",
+          "language": "en",
+          "severity": "error",
+          "rule": "R13",
+          "message": "On-image data 25GB does not match the plan (20GB at 5G max speed)."
+        },
+        {
+          "field": "benefit_sub",
+          "language": "en",
+          "severity": "error",
+          "rule": "R13",
+          "message": "On-image voice 300 mins does not match the plan (100 mins all networks)."
+        },
+        {
+          "field": "cta",
+          "language": "en",
+          "severity": "warning",
+          "rule": "R8",
+          "message": "MMS CTA should use the USSD code (*788*1061#), not CLICK."
+        },
+        {
+          "field": "footer",
+          "language": "en",
+          "severity": "error",
+          "rule": "R13",
+          "message": "On-image date 29 Sep 2026 does not match the offer end date 9 Oct 2026."
+        }
+      ],
+      "judge_score": 3.9,
+      "judge_notes": null
+    }
+  },
+  {
+    "file_name": "PNS_P230820119_5G_MaxSP_399_V4_EN.jpg",
+    "language": "en",
+    "extracted_text": "Unlock\nyour phone's 5G potential.\n3GB 3 days\nexclusively for you\nFor an extra 100 THB to 399 THB/month(excl. VAT)\n20GB of 5G data at top speed then 1Mbps, plus 100 voice mins\nOffer ends 29 Sep 2026\nCLICK",
+    "report": {
+      "passed": false,
+      "issues": [
+        {
+          "field": "hero_unit",
+          "language": "en",
+          "severity": "error",
+          "rule": "R13",
+          "message": "On-image freebie validity '3 days' does not match the offer (30 days)."
+        },
+        {
+          "field": "footer",
+          "language": "en",
+          "severity": "error",
+          "rule": "R13",
+          "message": "On-image date 29 Sep 2026 does not match the offer end date 9 Oct 2026."
+        }
+      ],
+      "judge_score": 4.6,
+      "judge_notes": null
+    }
+  },
+  {
+    "file_name": "PNS_P230820119_5G_MaxSP_399_V4_TH.jpg",
+    "language": "th",
+    "extracted_text": "ปลดล็อก\n5G ให้เครื่องคุณ\n3GB 3 วัน\nพร้อมสัมผัสประสบการณ์ 5G\nเพิ่มเพียง 100 บ. เป็น 399 บ./เดือน (ไม่รวม VAT)\nรับเน็ต 5G เต็มสปีด 20GB จากนั้น 1Mbps โทร 100 นาที\nรับสิทธิ์ภายใน 29 ก.ย. 2569\nสมัครเลย",
+    "report": {
+      "passed": false,
+      "issues": [
+        {
+          "field": "hero_unit",
+          "language": "th",
+          "severity": "error",
+          "rule": "R13",
+          "message": "On-image freebie validity '3 วัน' does not match the offer (30 วัน)."
+        },
+        {
+          "field": "footer",
+          "language": "th",
+          "severity": "error",
+          "rule": "R13",
+          "message": "On-image date 29 ก.ย. 2569 does not match the offer end date 9 ต.ค. 2569."
+        }
+      ],
+      "judge_score": 4.8,
+      "judge_notes": null
+    }
+  },
+  {
+    "file_name": "MMS_P230820119_5G_MaxSP_399_V5_TH.jpg",
+    "language": "th",
+    "extracted_text": "พร้อม\nสัมผัสความต่าง ของ 5G หรือยัง?\n3GB 30 วัน\nอัปแพ็กเป็น 5G\nเพิ่มเพียง 100 บ. เป็น 399 บ./เดือน (ไม่รวม VAT)\nเน็ต 5G เต็มสปีด 20GB จากนั้น 1Mbps โทร 100 นาที\nรับสิทธิ์ภายใน 29 ก.ย. 2569\nกด *788*1061#",
+    "report": {
+      "passed": false,
+      "issues": [
+        {
+          "field": "footer",
+          "language": "th",
+          "severity": "error",
+          "rule": "R13",
+          "message": "On-image date 29 ก.ย. 2569 does not match the offer end date 9 ต.ค. 2569."
+        },
+        {
+          "field": null,
+          "language": "th",
+          "severity": "warning",
+          "rule": "R6",
+          "message": "No activation-timing line (next billing cycle) on a postpaid creative."
+        }
+      ],
+      "judge_score": 7.2,
+      "judge_notes": null
+    }
+  }
+]

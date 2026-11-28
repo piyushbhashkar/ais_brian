@@ -1,0 +1,16 @@
+storage delta
+before: ours GPT mean 7.62, golden GPT mean 7.97
+MMS-S2 attempt 1 saved True | judge score 9.2 >= current 9.0 | {'databricks-gpt-6-1-sol': {'current': 7.8, 'rewrite': 8.3}}
+MMS-S3 attempt 1 saved True | judge score 9.2 >= current 9.1 | {'databricks-gpt-6-1-sol': {'current': 8.5, 'rewrite': 8.7}}
+MMS-S6 attempt 1 saved True | judge score 9.2 >= current 9.1 | {'databricks-gpt-6-1-sol': {'current': 7.5, 'rewrite': 8.7}}
+PNS-S1 attempt 1 saved True | judge score 9.2 >= current 9.2 | {'databricks-gpt-6-1-sol': {'current': 8.3, 'rewrite': 8.4}}
+PNS-S1 attempt 2 saved True | judge score 9.2 >= current 9.2 | {'databricks-gpt-6-1-sol': {'current': 8.3, 'rewrite': 8.7}}
+PNS-S2 attempt 1 saved False | judge score 9.2 is below the current 9.3 | {}
+PNS-S2 attempt 2 saved False | judge score 9.2 is below the current 9.3 | {}
+PNS-S3 attempt 1 saved True | judge score 9.2 >= current 9.2 | {'databricks-gpt-6-1-sol': {'current': 8.2, 'rewrite': 8.8}}
+PNS-S3 attempt 2 saved False | databricks-gpt-6-1-sol scores the rewrite 8.5, below the current 8.6 | {'databricks-gpt-6-1-sol': {'current': 8.6, 'rewrite': 8.5}}
+SMS-S4 attempt 1 saved False | judge score 8.7 is below the current 9.2 | {}
+SMS-S4 attempt 2 saved True | judge score 9.2 >= current 9.2 | {'databricks-gpt-6-1-sol': {'current': 7.2, 'rewrite': 8.5}}
+after: ours GPT mean 8.38; errors 0; stored flash min 9.2
+
+[exited with code 0]

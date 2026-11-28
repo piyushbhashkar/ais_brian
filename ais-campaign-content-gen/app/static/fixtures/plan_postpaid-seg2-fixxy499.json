@@ -1,0 +1,1392 @@
+{
+ "brief_id": "postpaid-seg2-fixxy499",
+ "messages": [
+  {
+   "message_id": "SMS-S1",
+   "channel": "SMS",
+   "stage_key": "S1",
+   "send_offset": "D1",
+   "tone": "Gift-led offer",
+   "header_th": null,
+   "body_th": "มือถือพร้อมใช้ 5G แล้ว! สิทธิพิเศษเฉพาะคุณ รับฟรีเน็ตความเร็วสูง 3GB นาน 30 วัน เมื่ออัปเกรดเป็นแพ็กเกจ 5G Fixxy 499 บ./เดือน (ไม่รวม VAT) ได้เน็ต 5G เต็มสปีด 15GB จากนั้น 20Mbps 70GB และเล่นเน็ตต่อเนื่องไม่อั้นที่ 2Mbps พร้อมโทรฟรีในเครือข่าย AIS 24ชม. (ครั้งละ 30 นาที) + โทรทุกเครือข่าย 200 นาที ทั้งเน็ตฟรีและแพ็กเกจใหม่เริ่มพร้อมกันรอบบิลถัดไป สมัครเลย กด *788*7601# รับสิทธิ์ภายใน 9 ต.ค. 2569",
+   "header_en": null,
+   "body_en": "Your phone is ready for 5G. Enjoy an exclusive offer just for you: 3GB of FREE high-speed data for 30 days when you move up to 5G Fixxy at THB 499/month (excl. VAT). Get 15GB at 5G max speed, then 70GB at 20Mbps, then unlimited at 2Mbps, plus free AIS calls 24hrs (30mins/time) + 200 mins for all networks. Free data and your new plan start together next billing cycle. Sign up today: Dial *788*7601# by 9 Oct 2026."
+  },
+  {
+   "message_id": "PNS-S1",
+   "channel": "PNS",
+   "stage_key": "S1",
+   "send_offset": "D1",
+   "tone": "Gift-led offer",
+   "header_th": "พิเศษเพื่อคุณ! รับฟรีเน็ต 3GB ต้อนรับสู่ 5G",
+   "body_th": "ก้าวสู่ประสบการณ์ที่ดียิ่งขึ้นกับ 5G วันนี้ รับฟรีเน็ตความเร็วสูง 3GB นาน 30 วัน เมื่ออัปเกรดเป็นแพ็กเกจ 5G Fixxy 499 บ./เดือน (ไม่รวม VAT) รับเน็ต 5G เต็มสปีด 15GB จากนั้น 20Mbps 70GB และเล่นเน็ตต่อเนื่องไม่อั้นที่ 2Mbps พร้อมโทรฟรีในเครือข่าย AIS 24ชม. (ครั้งละ 30 นาที) + โทรทุกเครือข่าย 200 นาที ทั้งเน็ตฟรีและแพ็กเกจใหม่เริ่มพร้อมกันรอบบิลถัดไป รับสิทธิ์ภายใน 9 ต.ค. 2569 กดเพื่อรับสิทธิ์",
+   "header_en": "Just for you: FREE 3GB to welcome you to 5G",
+   "body_en": "Step into a better mobile experience with 5G. Enjoy 3GB of FREE high-speed data for 30 days when you move up to 5G Fixxy at THB 499/month (excl. VAT): 15GB at 5G max speed, then 70GB at 20Mbps, then unlimited at 2Mbps, plus free AIS calls 24hrs (30mins/time) + 200 mins for all networks. Free data and your new plan start together next billing cycle. Offer ends 9 Oct 2026. Tap to claim."
+  },
+  {
+   "message_id": "MMS-S2",
+   "channel": "MMS",
+   "stage_key": "S2",
+   "send_offset": "D1+5",
+   "tone": "Playful prompt",
+   "header_th": "แค่กดรับสิทธิ์ ก็ไป 5G ได้เลย",
+   "body_th": "กดครั้งเดียวจบ ไม่ต้องเปลี่ยนซิม ง่ายแค่นี้จริงๆ รับฟรีเน็ตความเร็วสูง 3GB นาน 30 วัน พร้อมอัปเกรดเป็นแพ็กเกจ 5G Fixxy 499 บ./เดือน (ไม่รวม VAT) รับเน็ต 5G เต็มสปีด 15GB จากนั้น 20Mbps 70GB และเล่นเน็ตต่อเนื่องไม่อั้นที่ 2Mbps + โทรฟรีในเครือข่าย AIS 24ชม. (ครั้งละ 30 นาที) + โทรทุกเครือข่าย 200 นาที ทั้งเน็ตฟรีและแพ็กเกจใหม่เริ่มพร้อมกันรอบบิลถัดไป สมัครเลย กด *788*7601# รับสิทธิ์ภายใน 9 ต.ค. 2569",
+   "header_en": "One simple dial to 5G",
+   "body_en": "One dial and you're done, no SIM change needed. Really, it's that easy. Get 3GB of FREE high-speed data for 30 days and move up to 5G Fixxy at THB 499/month (excl. VAT): 15GB at 5G max speed, then 70GB at 20Mbps, then unlimited at 2Mbps, plus free AIS calls 24hrs (30mins/time) + 200 mins for all networks. Free data and your new plan start together next billing cycle. Sign up today: Dial *788*7601# by 9 Oct 2026."
+  },
+  {
+   "message_id": "PNS-S2",
+   "channel": "PNS",
+   "stage_key": "S2",
+   "send_offset": "D1+5",
+   "tone": "Playful prompt",
+   "header_th": "เปลี่ยนเป็น 5G ง่ายนิดเดียว",
+   "body_th": "แตะครั้งเดียว ไม่ต้องเปลี่ยนซิม ก็พร้อมไป 5G แถมรับฟรีเน็ตความเร็วสูง 3GB นาน 30 วัน กับแพ็กเกจ 5G Fixxy 499 บ./เดือน (ไม่รวม VAT) เน็ต 5G เต็มสปีด 15GB จากนั้น 20Mbps 70GB และเล่นเน็ตต่อเนื่องไม่อั้นที่ 2Mbps + โทรฟรีในเครือข่าย AIS 24ชม. (ครั้งละ 30 นาที) + โทรทุกเครือข่าย 200 นาที ทั้งเน็ตฟรีและแพ็กเกจใหม่เริ่มพร้อมกันรอบบิลถัดไป รับสิทธิ์ภายใน 9 ต.ค. 2569 กดเพื่อรับสิทธิ์",
+   "header_en": "Your 5G plan, just one tap away",
+   "body_en": "Yes, it really is that easy, and it's set aside just for you. No SIM change needed. Get 3GB of FREE high-speed data for 30 days with 5G Fixxy at THB 499/month (excl. VAT): 15GB at 5G max speed, then 70GB at 20Mbps, then unlimited at 2Mbps, plus free AIS calls 24hrs (30mins/time) + 200 mins for all networks. Free data and your new plan start together next billing cycle. Offer ends 9 Oct 2026. Tap to claim."
+  },
+  {
+   "message_id": "MMS-S3",
+   "channel": "MMS",
+   "stage_key": "S3",
+   "send_offset": "D1+10",
+   "tone": "Gift-led value",
+   "header_th": "ฟรีเน็ต 3GB รอคุณอยู่",
+   "body_th": "สิทธิพิเศษที่เตรียมไว้ให้คุณ รับฟรีเน็ตความเร็วสูง 3GB นาน 30 วัน และเพิ่มเพียง 100 บ. (ไม่รวม VAT) ก็อัปเกรดเป็น 5G ที่เร็วกว่า ดูวิดีโอลื่นไหล ดาวน์โหลดไวขึ้น กับแพ็กเกจ 5G Fixxy 499 บ./เดือน (ไม่รวม VAT) รับเน็ต 5G เต็มสปีด 15GB จากนั้น 20Mbps 70GB และเล่นเน็ตต่อเนื่องไม่อั้นที่ 2Mbps + โทรฟรีในเครือข่าย AIS 24ชม. (ครั้งละ 30 นาที) + โทรทุกเครือข่าย 200 นาที ทั้งเน็ตฟรีและแพ็กเกจใหม่เริ่มพร้อมกันรอบบิลถัดไป สมัครวันนี้ กด *788*7601# รับสิทธิ์ภายใน 9 ต.ค. 2569",
+   "header_en": "Your FREE 3GB is waiting",
+   "body_en": "A special offer set aside for you: 3GB of FREE high-speed data for 30 days. For just THB 100 more (excl. VAT), move up to faster 5G with smoother streaming and quicker downloads on 5G Fixxy at THB 499/month (excl. VAT): 15GB at 5G max speed, then 70GB at 20Mbps, then unlimited at 2Mbps, plus free AIS calls 24hrs (30mins/time) + 200 mins for all networks. Free data and your new plan start together next billing cycle. Upgrade now: Dial *788*7601# by 9 Oct 2026."
+  },
+  {
+   "message_id": "PNS-S3",
+   "channel": "PNS",
+   "stage_key": "S3",
+   "send_offset": "D1+10",
+   "tone": "Gift-led value",
+   "header_th": "ดูให้สุด! ฟรีเน็ต 3GB รอคุณอยู่",
+   "body_th": "สิทธิพิเศษสำหรับคุณ รับฟรีเน็ตความเร็วสูง 3GB นาน 30 วัน และเพิ่มเพียง 100 บ. (ไม่รวม VAT) อัปเกรดเป็นแพ็กเกจ 5G Fixxy 499 บ./เดือน (ไม่รวม VAT) รับเน็ต 5G เต็มสปีด 15GB จากนั้น 20Mbps 70GB และเล่นเน็ตต่อเนื่องไม่อั้นที่ 2Mbps + โทรฟรีในเครือข่าย AIS 24ชม. (ครั้งละ 30 นาที) + โทรทุกเครือข่าย 200 นาที ทั้งเน็ตฟรีและแพ็กเกจใหม่เริ่มพร้อมกันรอบบิลถัดไป รับสิทธิ์ภายใน 9 ต.ค. 2569 กดเพื่อรับสิทธิ์",
+   "header_en": "Binge FREE 3GB, saved for you!",
+   "body_en": "Your exclusive offer: 3GB of FREE high-speed data for 30 days, and for just THB 100 more (excl. VAT) you move up to 5G Fixxy at THB 499/month (excl. VAT): 15GB at 5G max speed, then 70GB at 20Mbps, then unlimited at 2Mbps, plus free AIS calls 24hrs (30mins/time) + 200 mins for all networks. Free data and your new plan start together next billing cycle. Offer ends 9 Oct 2026. Tap to claim."
+  },
+  {
+   "message_id": "SMS-S4",
+   "channel": "SMS",
+   "stage_key": "S4",
+   "send_offset": "D1+15",
+   "tone": "Playful imagery",
+   "header_th": null,
+   "body_th": "สัมผัส 5G เร็วแค่พริบตา กดดาวน์โหลดปุ๊บ เสร็จปั๊บ ซีรีส์ตอนต่อไปเล่นต่อได้ลื่นไหลไม่มีสะดุด นี่แหละชีวิตบนแพ็กเกจใหม่ รับฟรีเน็ตความเร็วสูง 3GB นาน 30 วัน แล้วอัปเกรดเป็นแพ็กเกจ 5G Fixxy 499 บ./เดือน (ไม่รวม VAT) เพิ่มเพียง 100 บ. (ไม่รวม VAT) รับเน็ต 5G เต็มสปีด 15GB จากนั้น 20Mbps 70GB และเล่นเน็ตต่อเนื่องไม่อั้นที่ 2Mbps + โทรฟรีในเครือข่าย AIS 24ชม. (ครั้งละ 30 นาที) และโทรทุกเครือข่าย 200 นาที ทั้งเน็ตฟรีและแพ็กเกจใหม่เริ่มพร้อมกันรอบบิลถัดไป กด *788*7601# รับสิทธิ์ภายใน 9 ต.ค. 2569",
+   "header_en": null,
+   "body_en": "Imagine your next download finishing before you can blink, and the next episode already rolling. That is life on your upgraded plan. Get 3GB of FREE high-speed data for 30 days, then enjoy 5G Fixxy at THB 499/month (excl. VAT), just THB 100 more (excl. VAT): 15GB at 5G max speed, then 70GB at 20Mbps, then unlimited at 2Mbps, plus free AIS calls 24hrs (30mins/time) and 200 mins for all networks. Free data and your new plan start together next billing cycle. Dial *788*7601# by 9 Oct 2026."
+  },
+  {
+   "message_id": "PNS-S4",
+   "channel": "PNS",
+   "stage_key": "S4",
+   "send_offset": "D1+15",
+   "tone": "Playful imagery",
+   "header_th": "5G พร้อม ซีรีส์ตอนต่อไปก็พร้อม!",
+   "body_th": "ภาพคมชัด ไม่มีสะดุด ตอนต่อไปเล่นต่อเนื่อง นี่แหละชีวิตบน 5G ที่เราคัดมาให้คุณ รับฟรีเน็ตความเร็วสูง 3GB นาน 30 วัน เพิ่มเพียง 100 บ. (ไม่รวม VAT) สู่แพ็กเกจ 5G Fixxy 499 บ./เดือน (ไม่รวม VAT) เน็ต 5G เต็มสปีด 15GB จากนั้น 20Mbps 70GB และเล่นเน็ตต่อเนื่องไม่อั้นที่ 2Mbps + โทรฟรีในเครือข่าย AIS 24ชม. (ครั้งละ 30 นาที) + โทรทุกเครือข่าย 200 นาที ทั้งเน็ตฟรีและแพ็กเกจใหม่เริ่มพร้อมกันรอบบิลถัดไป รับสิทธิ์ภายใน 9 ต.ค. 2569 กดเพื่อรับสิทธิ์",
+   "header_en": "5G ready. Your next episode is too!",
+   "body_en": "Crisp picture, zero buffering, the next episode rolling on: that is life on 5G, picked just for you. Enjoy 3GB of FREE high-speed data for 30 days, then for just THB 100 more (excl. VAT) get 5G Fixxy at THB 499/month (excl. VAT): 15GB at 5G max speed, then 70GB at 20Mbps, then unlimited at 2Mbps, plus free AIS calls 24hrs (30mins/time) + 200 mins for all networks. Free data and your new plan start together next billing cycle. Offer ends 9 Oct 2026. Tap to claim."
+  },
+  {
+   "message_id": "MMS-S5",
+   "channel": "MMS",
+   "stage_key": "S5",
+   "send_offset": "D1+20",
+   "tone": "Urgency - days left",
+   "header_th": "สิทธิพิเศษ 5G สำหรับคุณสิ้นสุด 9 ต.ค. 2569",
+   "body_th": "เวลาเหลือไม่มากแล้ว ฟรีเน็ตความเร็วสูง 3GB นาน 30 วัน ยังรอคุณอยู่ เมื่ออัปเกรดเป็นแพ็กเกจ 5G Fixxy 499 บ./เดือน (ไม่รวม VAT) รับเน็ต 5G เต็มสปีด 15GB จากนั้น 20Mbps 70GB และเล่นเน็ตต่อเนื่องไม่อั้นที่ 2Mbps + โทรฟรีในเครือข่าย AIS 24ชม. (ครั้งละ 30 นาที) + โทรทุกเครือข่าย 200 นาที ทั้งเน็ตฟรีและแพ็กเกจใหม่เริ่มพร้อมกันรอบบิลถัดไป อย่าพลาด! รีบกด *788*7601# ก่อนหมดเขต",
+   "header_en": "Your exclusive 5G offer ends 9 Oct 2026",
+   "body_en": "Time is running short. Your 3GB of FREE high-speed data for 30 days is still waiting when you move up to 5G Fixxy at THB 499/month (excl. VAT): 15GB at 5G max speed, then 70GB at 20Mbps, then unlimited at 2Mbps, plus free AIS calls 24hrs (30mins/time) + 200 mins for all networks. Free data and your new plan start together next billing cycle. Don't miss out! Hurry, dial *788*7601# before it ends."
+  },
+  {
+   "message_id": "PNS-S5",
+   "channel": "PNS",
+   "stage_key": "S5",
+   "send_offset": "D1+20",
+   "tone": "Urgency - days left",
+   "header_th": "พร้อมสัมผัส 5G หรือยัง? ใกล้หมดเขตแล้ว",
+   "body_th": "สิทธิพิเศษ 5G ของคุณสิ้นสุด 9 ต.ค. 2569 ฟรีเน็ตความเร็วสูง 3GB นาน 30 วัน ยังรออยู่ กับแพ็กเกจ 5G Fixxy 499 บ./เดือน (ไม่รวม VAT) เน็ต 5G เต็มสปีด 15GB จากนั้น 20Mbps 70GB และเล่นเน็ตต่อเนื่องไม่อั้นที่ 2Mbps + โทรฟรีในเครือข่าย AIS 24ชม. (ครั้งละ 30 นาที) + โทรทุกเครือข่าย 200 นาที ทั้งเน็ตฟรีและแพ็กเกจใหม่เริ่มพร้อมกันรอบบิลถัดไป อย่าพลาด! รีบสมัครก่อนหมดเขต กดเพื่อรับสิทธิ์",
+   "header_en": "Ready for 5G? Claim it before it's gone",
+   "body_en": "Your exclusive 5G offer ends 9 Oct 2026. Your 3GB of FREE high-speed data for 30 days is still waiting with 5G Fixxy at THB 499/month (excl. VAT): 15GB at 5G max speed, then 70GB at 20Mbps, then unlimited at 2Mbps, plus free AIS calls 24hrs (30mins/time) + 200 mins for all networks. Free data and your new plan start together next billing cycle. Don't miss out, hurry! Tap to claim."
+  },
+  {
+   "message_id": "MMS-S6",
+   "channel": "MMS",
+   "stage_key": "S6",
+   "send_offset": "D1+25",
+   "tone": "Urgency - final call",
+   "header_th": "แจ้งเตือนครั้งสุดท้าย สิทธิพิเศษ 5G",
+   "body_th": "เตือนครั้งสุดท้าย! รับสิทธิ์ได้ถึง 9 ต.ค. 2569 รับฟรีเน็ตความเร็วสูง 3GB นาน 30 วัน กับแพ็กเกจ 5G Fixxy 499 บ./เดือน (ไม่รวม VAT) เน็ต 5G เต็มสปีด 15GB จากนั้น 20Mbps 70GB และเล่นเน็ตต่อเนื่องไม่อั้นที่ 2Mbps + โทรฟรีในเครือข่าย AIS 24ชม. (ครั้งละ 30 นาที) + โทรทุกเครือข่าย 200 นาที ทั้งเน็ตฟรีและแพ็กเกจใหม่เริ่มพร้อมกันรอบบิลถัดไป โอกาสสุดท้าย! กด *788*7601# ขอบคุณที่ไว้วางใจ AIS",
+   "header_en": "Final reminder: your 5G offer",
+   "body_en": "Last reminder! Your exclusive offer is open until 9 Oct 2026. Get 3GB of FREE high-speed data for 30 days with 5G Fixxy at THB 499/month (excl. VAT): 15GB at 5G max speed, then 70GB at 20Mbps, then unlimited at 2Mbps, plus free AIS calls 24hrs (30mins/time) + 200 mins for all networks. Free data and your new plan start together next billing cycle. Last chance! Dial *788*7601#. Thank you for being with AIS."
+  },
+  {
+   "message_id": "PNS-S6",
+   "channel": "PNS",
+   "stage_key": "S6",
+   "send_offset": "D1+25",
+   "tone": "Urgency - final call",
+   "header_th": "ยังทันนะ! สิทธิพิเศษ 5G ใกล้ปิดแล้ว",
+   "body_th": "แจ้งเตือนครั้งสุดท้ายถึงคุณ ฟรีเน็ตความเร็วสูง 3GB นาน 30 วัน กับแพ็กเกจ 5G Fixxy 499 บ./เดือน (ไม่รวม VAT) เน็ต 5G เต็มสปีด 15GB จากนั้น 20Mbps 70GB และเล่นเน็ตต่อเนื่องไม่อั้นที่ 2Mbps + โทรฟรีในเครือข่าย AIS 24ชม. (ครั้งละ 30 นาที) + โทรทุกเครือข่าย 200 นาที ทั้งเน็ตฟรีและแพ็กเกจใหม่เริ่มพร้อมกันรอบบิลถัดไป ขอบคุณที่ไว้วางใจ AIS โอกาสสุดท้าย! กดเพื่อรับสิทธิ์",
+   "header_en": "Still time! Your 5G offer closes soon",
+   "body_en": "Your final reminder: 3GB of FREE high-speed data for 30 days with 5G Fixxy at THB 499/month (excl. VAT): 15GB at 5G max speed, then 70GB at 20Mbps, then unlimited at 2Mbps, plus free AIS calls 24hrs (30mins/time) + 200 mins for all networks. Free data and your new plan start together next billing cycle. Thank you for being with AIS. Last chance! Tap to claim."
+  }
+ ],
+ "reports": {
+  "SMS-S1": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('เพิ่มเพียง 100 บ.'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "SMS",
+     "message": "398 chars, UCS-2, 6 segment(s) (70/67 per segment).",
+     "field": "body",
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('just THB 100 more'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "SMS",
+     "message": "415 chars, GSM-7, 3 segment(s) (160/153 per segment).",
+     "field": "body",
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.2,
+   "judge_notes": ""
+  },
+  "PNS-S1": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('เพิ่มเพียง 100 บ.'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('just THB 100 more'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.3,
+   "judge_notes": ""
+  },
+  "MMS-S2": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "warning",
+     "rule": "R1",
+     "message": "Open with a personalised/exclusive hook such as 'พิเศษเฉพาะคุณ' near the start.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('เพิ่มเพียง 100 บ.'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "warning",
+     "rule": "R1",
+     "message": "Open with a personalised/exclusive hook such as 'Exclusively for you' near the start.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('just THB 100 more'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.1,
+   "judge_notes": ""
+  },
+  "PNS-S2": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "warning",
+     "rule": "R1",
+     "message": "Open with a personalised/exclusive hook such as 'พิเศษเฉพาะคุณ' near the start.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('เพิ่มเพียง 100 บ.'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('just THB 100 more'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.2,
+   "judge_notes": ""
+  },
+  "MMS-S3": {
+   "passed": true,
+   "issues": [],
+   "judge_score": 9.0,
+   "judge_notes": ""
+  },
+  "PNS-S3": {
+   "passed": true,
+   "issues": [],
+   "judge_score": 8.8,
+   "judge_notes": "EN header 'Binge FREE 3GB, saved for you!' is slightly unnatural phrasing. Better: 'Stream non-stop! Your FREE 3GB is waiting.'"
+  },
+  "SMS-S4": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "warning",
+     "rule": "R1",
+     "message": "Open with a personalised/exclusive hook such as 'พิเศษเฉพาะคุณ' near the start.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "SMS",
+     "message": "492 chars, UCS-2, 8 segment(s) (70/67 per segment).",
+     "field": "body",
+     "language": "th"
+    },
+    {
+     "severity": "warning",
+     "rule": "R1",
+     "message": "Open with a personalised/exclusive hook such as 'Exclusively for you' near the start.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "SMS",
+     "message": "491 chars, GSM-7, 4 segment(s) (160/153 per segment).",
+     "field": "body",
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.0,
+   "judge_notes": "Strong playful sensory hook. In body_th, change 'แล้วอัปเกรดเป็น' to 'เพียงอัปเกรดเป็น' to clarify that upgrading is the qualifying action for the free 3GB, rather than sequential steps."
+  },
+  "PNS-S4": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "warning",
+     "rule": "R1",
+     "message": "Open with a personalised/exclusive hook such as 'พิเศษเฉพาะคุณ' near the start.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "warning",
+     "rule": "R1",
+     "message": "Open with a personalised/exclusive hook such as 'Exclusively for you' near the start.",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.2,
+   "judge_notes": ""
+  },
+  "MMS-S5": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('เพิ่มเพียง 100 บ.'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('just THB 100 more'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.0,
+   "judge_notes": ""
+  },
+  "PNS-S5": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('เพิ่มเพียง 100 บ.'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('just THB 100 more'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.1,
+   "judge_notes": ""
+  },
+  "MMS-S6": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('เพิ่มเพียง 100 บ.'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('just THB 100 more'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.0,
+   "judge_notes": ""
+  },
+  "PNS-S6": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('เพิ่มเพียง 100 บ.'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "warning",
+     "rule": "R1",
+     "message": "Open with a personalised/exclusive hook such as 'Exclusively for you' near the start.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('just THB 100 more'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.0,
+   "judge_notes": ""
+  },
+  "postpaid-seg2-fixxy499-MMS-S3-V3": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg2-fixxy499-MMS-S3-V4": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg2-fixxy499-PNS-S4-V7": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg2-fixxy499-PNS-S4-V8": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg2-fixxy499-PNS-S1-V1": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg2-fixxy499-PNS-S1-V2": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg2-fixxy499-MMS-S2-V1": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg2-fixxy499-MMS-S2-V2": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg2-fixxy499-MMS-S5-V5": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg2-fixxy499-MMS-S5-V6": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg2-fixxy499-MMS-S6-V7": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg2-fixxy499-MMS-S6-V8": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg2-fixxy499-PNS-S2-V3": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg2-fixxy499-PNS-S2-V4": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg2-fixxy499-PNS-S3-V5": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg2-fixxy499-PNS-S3-V6": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg2-fixxy499-PNS-S5-V9": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg2-fixxy499-PNS-S5-V10": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg2-fixxy499-PNS-S6-V11": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "postpaid-seg2-fixxy499-PNS-S6-V12": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "PLAN": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  }
+ },
+ "creatives": [
+  {
+   "creative_id": "postpaid-seg2-fixxy499-MMS-S2-V1",
+   "brief_id": "postpaid-seg2-fixxy499",
+   "message_id": "MMS-S2",
+   "channel": "MMS",
+   "variant": 1,
+   "template": "hero_stat",
+   "theme": "studio",
+   "copy_th": {
+    "language": "th",
+    "headline": "แค่เอื้อมมือ ก็ไป 5G ได้เลย",
+    "subheadline": "กดครั้งเดียว ไม่ต้องเปลี่ยนซิม",
+    "hero_value": "15GB",
+    "hero_unit": "5G เต็มสปีด",
+    "badge": "รับฟรีเน็ต 3GB นาน 30 วัน",
+    "price_main": "5G Fixxy 499 บ./เดือน",
+    "price_sub": "(ไม่รวม VAT)",
+    "benefit_main": "จากนั้น 20Mbps 70GB",
+    "benefit_sub": "ต่อไม่อั้นที่ 2Mbps โทรทุกเครือข่าย 200 นาที",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กด *788*7601#"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "5G, right within reach",
+    "subheadline": "One dial, no SIM change",
+    "hero_value": "15GB",
+    "hero_unit": "at 5G max speed",
+    "badge": "3GB FREE for 30 days",
+    "price_main": "5G Fixxy THB 499/month",
+    "price_sub": "(excl. VAT)",
+    "benefit_main": "Then 70GB at 20Mbps",
+    "benefit_sub": "then unlimited at 2Mbps, plus 200 mins for all networks",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "Dial *788*7601#"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "MMS_5G_Fixxy_499B_20GB UL AIS24hrs SWifi_CVM_V1",
+   "concept": "studio_reach",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg2-fixxy499-MMS-S2-V2",
+   "brief_id": "postpaid-seg2-fixxy499",
+   "message_id": "MMS-S2",
+   "channel": "MMS",
+   "variant": 2,
+   "template": "phone_hero",
+   "theme": "urban",
+   "copy_th": {
+    "language": "th",
+    "headline": "ปลดล็อก 5G ให้เครื่องคุณ",
+    "subheadline": "ฟรีเน็ตความเร็วสูง",
+    "hero_value": "3GB",
+    "hero_unit": "30 วัน",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "5G Fixxy 499 บ./เดือน",
+    "price_sub": "(ไม่รวม VAT)",
+    "benefit_main": "เน็ต 5G เต็มสปีด 15GB",
+    "benefit_sub": "จากนั้น 20Mbps 70GB ต่อไม่อั้นที่ 2Mbps",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กด *788*7601#"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Unlock your phone's 5G potential",
+    "subheadline": "FREE high-speed data",
+    "hero_value": "3GB",
+    "hero_unit": "30 days",
+    "badge": "No SIM change needed",
+    "price_main": "5G Fixxy THB 499/month",
+    "price_sub": "(excl. VAT)",
+    "benefit_main": "15GB at 5G max speed",
+    "benefit_sub": "then 70GB at 20Mbps, then unlimited at 2Mbps",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "Dial *788*7601#"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "MMS_5G_Fixxy_499B_20GB UL AIS24hrs SWifi_CVM_V2",
+   "concept": "urban_fisheye_dancer",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg2-fixxy499-MMS-S3-V3",
+   "brief_id": "postpaid-seg2-fixxy499",
+   "message_id": "MMS-S3",
+   "channel": "MMS",
+   "variant": 3,
+   "template": "hero_stat",
+   "theme": "cyber",
+   "copy_th": {
+    "language": "th",
+    "headline": "ยกระดับสู่ 5G ได้ง่ายๆ",
+    "subheadline": "ฟรี เน็ตความเร็วสูง",
+    "hero_value": "3GB",
+    "hero_unit": "30 วัน",
+    "badge": "เมื่ออัปแพ็กเกจหลัก",
+    "price_main": "เพิ่มเพียง 100 บ. (ไม่รวม VAT)",
+    "price_sub": "เป็น 499 บ./เดือน (ไม่รวม VAT)",
+    "benefit_main": "เน็ต 5G เต็มสปีด 15GB",
+    "benefit_sub": "จากนั้น 20Mbps 70GB โทร 200 นาที",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กด *788*7601#"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Level up to 5G",
+    "subheadline": "FREE high-speed data",
+    "hero_value": "3GB",
+    "hero_unit": "30 days",
+    "badge": "When you upgrade",
+    "price_main": "Just THB 100 more (excl. VAT)",
+    "price_sub": "to THB 499/month (excl. VAT)",
+    "benefit_main": "15GB at 5G max speed",
+    "benefit_sub": "then 70GB at 20Mbps, plus 200 mins",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "Dial *788*7601#"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "MMS_5G_Fixxy_499B_20GB UL AIS24hrs SWifi_CVM_V3",
+   "concept": "cyber_cubes",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg2-fixxy499-MMS-S3-V4",
+   "brief_id": "postpaid-seg2-fixxy499",
+   "message_id": "MMS-S3",
+   "channel": "MMS",
+   "variant": 4,
+   "template": "gift_card",
+   "theme": "neon",
+   "copy_th": {
+    "language": "th",
+    "headline": "ฟรี! เน็ตความเร็วสูง 3GB",
+    "subheadline": "นาน 30 วัน เมื่ออัป 5G",
+    "hero_value": "100 บ.",
+    "hero_unit": "เพิ่มเพียงเท่านี้ (ไม่รวม VAT)",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "5G Fixxy 499 บ./เดือน (ไม่รวม VAT)",
+    "price_sub": "จาก 399 บ./เดือน (ไม่รวม VAT)",
+    "benefit_main": "เน็ต 5G เต็มสปีด 15GB",
+    "benefit_sub": "จากนั้น 20Mbps 70GB ต่อไม่อั้น 2Mbps",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กด *788*7601#"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "FREE! 3GB high-speed data",
+    "subheadline": "For 30 days on 5G",
+    "hero_value": "THB 100",
+    "hero_unit": "more (excl. VAT)",
+    "badge": "No SIM change needed",
+    "price_main": "5G Fixxy THB 499/month (excl. VAT)",
+    "price_sub": "from THB 399/month (excl. VAT)",
+    "benefit_main": "15GB at 5G max speed",
+    "benefit_sub": "then 70GB at 20Mbps, unlimited at 2Mbps",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "Dial *788*7601#"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "MMS_5G_Fixxy_499B_20GB UL AIS24hrs SWifi_CVM_V4",
+   "concept": "neon_gift_box",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg2-fixxy499-MMS-S5-V5",
+   "brief_id": "postpaid-seg2-fixxy499",
+   "message_id": "MMS-S5",
+   "channel": "MMS",
+   "variant": 5,
+   "template": "hero_stat",
+   "theme": "studio",
+   "copy_th": {
+    "language": "th",
+    "headline": "รีบยื่นมือรับ 5G ก่อนหมดเขต",
+    "subheadline": "ฟรีเน็ต 3GB นาน 30 วัน",
+    "hero_value": "9 ต.ค.",
+    "hero_unit": "หมดเขตรับสิทธิ์",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "499 บ./เดือน (ไม่รวม VAT)",
+    "price_sub": "แพ็กเกจ 5G Fixxy",
+    "benefit_main": "เน็ต 5G เต็มสปีด 15GB",
+    "benefit_sub": "จากนั้น 20Mbps 70GB ต่อด้วย 2Mbps ไม่อั้น",
+    "footer": "เริ่มใช้งานพร้อมกันรอบบิลถัดไป",
+    "cta": "กด *788*7601#"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Hurry, reach out and take your 5G",
+    "subheadline": "3GB FREE data for 30 days",
+    "hero_value": "9 Oct",
+    "hero_unit": "offer ends",
+    "badge": "No SIM change needed",
+    "price_main": "THB 499/month (excl. VAT)",
+    "price_sub": "5G Fixxy plan",
+    "benefit_main": "15GB at 5G max speed",
+    "benefit_sub": "then 70GB at 20Mbps, then unlimited at 2Mbps",
+    "footer": "Starts next billing cycle",
+    "cta": "Dial *788*7601#"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "MMS_5G_Fixxy_499B_20GB UL AIS24hrs SWifi_CVM_V5",
+   "concept": "studio_reach",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg2-fixxy499-MMS-S5-V6",
+   "brief_id": "postpaid-seg2-fixxy499",
+   "message_id": "MMS-S5",
+   "channel": "MMS",
+   "variant": 6,
+   "template": "lifestyle",
+   "theme": "sky",
+   "copy_th": {
+    "language": "th",
+    "headline": "พร้อมสัมผัสความต่างของ 5G หรือยัง?",
+    "subheadline": "ฟรี เน็ตความเร็วสูง",
+    "hero_value": "3GB",
+    "hero_unit": "30 วัน",
+    "badge": "เหลืออีกไม่กี่วัน",
+    "price_main": "499 บ./เดือน (ไม่รวม VAT)",
+    "price_sub": "อัปเป็นแพ็กเกจ 5G Fixxy",
+    "benefit_main": "เน็ต 5G เต็มสปีด 15GB",
+    "benefit_sub": "โทรทุกเครือข่าย 200 นาที",
+    "footer": "รีบเลย รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กด *788*7601#"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Ready to feel the difference with 5G?",
+    "subheadline": "FREE high-speed data",
+    "hero_value": "3GB",
+    "hero_unit": "30 days",
+    "badge": "Only a few days left",
+    "price_main": "THB 499/month (excl. VAT)",
+    "price_sub": "Move up to 5G Fixxy",
+    "benefit_main": "15GB at 5G max speed",
+    "benefit_sub": "plus 200 mins for all networks",
+    "footer": "Hurry, offer ends 9 Oct 2026",
+    "cta": "Dial *788*7601#"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "MMS_5G_Fixxy_499B_20GB UL AIS24hrs SWifi_CVM_V6",
+   "concept": "bluesky_bubbles_selfie",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg2-fixxy499-MMS-S6-V7",
+   "brief_id": "postpaid-seg2-fixxy499",
+   "message_id": "MMS-S6",
+   "channel": "MMS",
+   "variant": 7,
+   "template": "hero_stat",
+   "theme": "pastel",
+   "copy_th": {
+    "language": "th",
+    "headline": "โอกาสสุดท้าย! จับตาวันหมดเขต",
+    "subheadline": "ฟรีเน็ตความเร็วสูง 3GB",
+    "hero_value": "9 ต.ค.",
+    "hero_unit": "หมดเขตรับสิทธิ์",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "499 บ./เดือน (ไม่รวม VAT)",
+    "price_sub": "เมื่ออัปเป็นแพ็กเกจ 5G Fixxy",
+    "benefit_main": "เน็ต 5G เต็มสปีด 15GB",
+    "benefit_sub": "จากนั้น 20Mbps 70GB และไม่อั้นที่ 2Mbps",
+    "footer": "ขอบคุณที่ไว้วางใจ AIS",
+    "cta": "กด *788*7601#"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Last chance! Eyes on the deadline",
+    "subheadline": "3GB of FREE high-speed data",
+    "hero_value": "9 Oct",
+    "hero_unit": "offer ends",
+    "badge": "No SIM change needed",
+    "price_main": "THB 499/month (excl. VAT)",
+    "price_sub": "when you move up to 5G Fixxy",
+    "benefit_main": "15GB at 5G max speed",
+    "benefit_sub": "then 70GB at 20Mbps, then unlimited at 2Mbps",
+    "footer": "Thank you for being with AIS",
+    "cta": "Dial *788*7601#"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "MMS_5G_Fixxy_499B_20GB UL AIS24hrs SWifi_CVM_V7",
+   "concept": "final_day_magnifier",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg2-fixxy499-MMS-S6-V8",
+   "brief_id": "postpaid-seg2-fixxy499",
+   "message_id": "MMS-S6",
+   "channel": "MMS",
+   "variant": 8,
+   "template": "lifestyle",
+   "theme": "sky",
+   "copy_th": {
+    "language": "th",
+    "headline": "อย่าปล่อยให้ 5G หลุดมือ!",
+    "subheadline": "รับฟรีเน็ตความเร็วสูง",
+    "hero_value": "3GB",
+    "hero_unit": "30 วัน",
+    "badge": "โอกาสสุดท้าย",
+    "price_main": "499 บ./เดือน (ไม่รวม VAT)",
+    "price_sub": "แพ็กเกจ 5G Fixxy",
+    "benefit_main": "เน็ต 5G เต็มสปีด 15GB",
+    "benefit_sub": "โทรทุกเครือข่าย 200 นาที",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กด *788*7601#"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Don't let your 5G float away!",
+    "subheadline": "FREE high-speed data",
+    "hero_value": "3GB",
+    "hero_unit": "30 days",
+    "badge": "Last chance",
+    "price_main": "THB 499/month (excl. VAT)",
+    "price_sub": "with 5G Fixxy",
+    "benefit_main": "15GB at 5G max speed",
+    "benefit_sub": "plus 200 mins for all networks",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "Dial *788*7601#"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "MMS_5G_Fixxy_499B_20GB UL AIS24hrs SWifi_CVM_V8",
+   "concept": "balloon_release",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg2-fixxy499-PNS-S1-V1",
+   "brief_id": "postpaid-seg2-fixxy499",
+   "message_id": "PNS-S1",
+   "channel": "PNS",
+   "variant": 1,
+   "template": "hero_stat",
+   "theme": "cyber",
+   "copy_th": {
+    "language": "th",
+    "headline": "อัปเกรดสู่โลก 5G ขั้นกว่า",
+    "subheadline": "ฟรี เน็ตความเร็วสูง",
+    "hero_value": "3GB",
+    "hero_unit": "30 วัน",
+    "badge": "สิทธิ์พิเศษเฉพาะคุณ",
+    "price_main": "5G Fixxy 499 บ./เดือน",
+    "price_sub": "(ไม่รวม VAT) ไม่ต้องเปลี่ยนซิม",
+    "benefit_main": "เน็ต 5G เต็มสปีด 15GB",
+    "benefit_sub": "จากนั้น 20Mbps 70GB โทรทุกเครือข่าย 200 นาที",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Power up to the 5G era",
+    "subheadline": "FREE high-speed data",
+    "hero_value": "3GB",
+    "hero_unit": "30 days",
+    "badge": "Exclusively for you",
+    "price_main": "5G Fixxy at THB 499/month",
+    "price_sub": "(excl. VAT) No SIM change needed",
+    "benefit_main": "15GB at 5G max speed",
+    "benefit_sub": "then 70GB at 20Mbps, plus 200 mins for all networks",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G_Fixxy_499B_20GB UL AIS24hrs SWifi_CVM_V1",
+   "concept": "cyber_cubes",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg2-fixxy499-PNS-S1-V2",
+   "brief_id": "postpaid-seg2-fixxy499",
+   "message_id": "PNS-S1",
+   "channel": "PNS",
+   "variant": 2,
+   "template": "gift_card",
+   "theme": "neon",
+   "copy_th": {
+    "language": "th",
+    "headline": "ฟรี! เน็ตความเร็วสูง",
+    "subheadline": "เมื่ออัปเป็น 5G Fixxy",
+    "hero_value": "15GB",
+    "hero_unit": "5G เต็มสปีด",
+    "badge": "เมื่ออัปแพ็กเกจหลัก",
+    "price_main": "499 บ./เดือน (ไม่รวม VAT)",
+    "price_sub": "ไม่ต้องเปลี่ยนซิม",
+    "benefit_main": "รับฟรี 3GB นาน 30 วัน",
+    "benefit_sub": "จากนั้น 20Mbps 70GB และไม่อั้นที่ 2Mbps",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "FREE! high-speed data",
+    "subheadline": "When you move up to 5G Fixxy",
+    "hero_value": "15GB",
+    "hero_unit": "at 5G max speed",
+    "badge": "Exclusively for you",
+    "price_main": "THB 499/month (excl. VAT)",
+    "price_sub": "No SIM change needed",
+    "benefit_main": "Get 3GB FREE for 30 days",
+    "benefit_sub": "then 70GB at 20Mbps, then unlimited at 2Mbps",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G_Fixxy_499B_20GB UL AIS24hrs SWifi_CVM_V2",
+   "concept": "neon_gift_box",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg2-fixxy499-PNS-S2-V3",
+   "brief_id": "postpaid-seg2-fixxy499",
+   "message_id": "PNS-S2",
+   "channel": "PNS",
+   "variant": 3,
+   "template": "hero_stat",
+   "theme": "studio",
+   "copy_th": {
+    "language": "th",
+    "headline": "เอื้อมมือมารับสิทธิ์ 5G เลย!",
+    "subheadline": "แตะเดียว ไม่ต้องเปลี่ยนซิม",
+    "hero_value": "15GB",
+    "hero_unit": "5G เต็มสปีด",
+    "badge": "ฟรีเน็ต 3GB นาน 30 วัน",
+    "price_main": "5G Fixxy 499 บ./เดือน",
+    "price_sub": "(ไม่รวม VAT)",
+    "benefit_main": "จากนั้น 20Mbps 70GB",
+    "benefit_sub": "ต่อด้วยไม่อั้นที่ 2Mbps โทรทุกเครือข่าย 200 นาที",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Reach out and claim your 5G",
+    "subheadline": "One tap, no SIM change",
+    "hero_value": "15GB",
+    "hero_unit": "at 5G max speed",
+    "badge": "3GB FREE for 30 days",
+    "price_main": "5G Fixxy at THB 499/month",
+    "price_sub": "(excl. VAT)",
+    "benefit_main": "then 70GB at 20Mbps",
+    "benefit_sub": "then unlimited at 2Mbps, plus 200 mins for all networks",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G_Fixxy_499B_20GB UL AIS24hrs SWifi_CVM_V3",
+   "concept": "studio_reach",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg2-fixxy499-PNS-S2-V4",
+   "brief_id": "postpaid-seg2-fixxy499",
+   "message_id": "PNS-S2",
+   "channel": "PNS",
+   "variant": 4,
+   "template": "phone_hero",
+   "theme": "urban",
+   "copy_th": {
+    "language": "th",
+    "headline": "แตะเดียว 5G ก็พร้อมโยกแล้ว!",
+    "subheadline": "ฟรีเน็ตความเร็วสูง",
+    "hero_value": "3GB",
+    "hero_unit": "30 วัน",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "5G Fixxy 499 บ./เดือน",
+    "price_sub": "(ไม่รวม VAT)",
+    "benefit_main": "เน็ต 5G เต็มสปีด 15GB",
+    "benefit_sub": "จากนั้น 20Mbps 70GB และไม่อั้นที่ 2Mbps",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "One tap and your 5G starts moving",
+    "subheadline": "FREE high-speed data",
+    "hero_value": "3GB",
+    "hero_unit": "30 days",
+    "badge": "No SIM change needed",
+    "price_main": "5G Fixxy at THB 499/month",
+    "price_sub": "(excl. VAT)",
+    "benefit_main": "15GB at 5G max speed",
+    "benefit_sub": "then 70GB at 20Mbps, then unlimited at 2Mbps",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G_Fixxy_499B_20GB UL AIS24hrs SWifi_CVM_V4",
+   "concept": "urban_fisheye_dancer",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg2-fixxy499-PNS-S3-V5",
+   "brief_id": "postpaid-seg2-fixxy499",
+   "message_id": "PNS-S3",
+   "channel": "PNS",
+   "variant": 5,
+   "template": "hero_stat",
+   "theme": "cyber",
+   "copy_th": {
+    "language": "th",
+    "headline": "ก้าวสู่โลก 5G อีกขั้น",
+    "subheadline": "ฟรี เน็ตความเร็วสูง",
+    "hero_value": "3GB",
+    "hero_unit": "30 วัน",
+    "badge": "เมื่ออัปแพ็กเกจหลัก",
+    "price_main": "เพิ่มเพียง 100 บ. (ไม่รวม VAT)",
+    "price_sub": "เป็น 499 บ./เดือน (ไม่รวม VAT)",
+    "benefit_main": "เน็ต 5G เต็มสปีด 15GB",
+    "benefit_sub": "จากนั้น 20Mbps 70GB โทรทุกเครือข่าย 200 นาที",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Step into next-level 5G",
+    "subheadline": "FREE high-speed data",
+    "hero_value": "3GB",
+    "hero_unit": "30 days",
+    "badge": "When you move up",
+    "price_main": "Just THB 100 more (excl. VAT)",
+    "price_sub": "to THB 499/month (excl. VAT)",
+    "benefit_main": "15GB at 5G max speed",
+    "benefit_sub": "then 70GB at 20Mbps, plus 200 mins",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G_Fixxy_499B_20GB UL AIS24hrs SWifi_CVM_V5",
+   "concept": "cyber_cubes",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg2-fixxy499-PNS-S3-V6",
+   "brief_id": "postpaid-seg2-fixxy499",
+   "message_id": "PNS-S3",
+   "channel": "PNS",
+   "variant": 6,
+   "template": "gift_card",
+   "theme": "neon",
+   "copy_th": {
+    "language": "th",
+    "headline": "ฟรี! แกะของขวัญเน็ต 3GB",
+    "subheadline": "ใช้ได้นาน 30 วัน",
+    "hero_value": "100 บ.",
+    "hero_unit": "เพิ่มเพียงเท่านี้ (ไม่รวม VAT)",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "499 บ./เดือน (ไม่รวม VAT)",
+    "price_sub": "จาก 399 บ./เดือน (ไม่รวม VAT)",
+    "benefit_main": "เน็ต 5G เต็มสปีด 15GB",
+    "benefit_sub": "จากนั้น 20Mbps 70GB และไม่อั้นที่ 2Mbps",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "FREE! Unwrap 3GB of data",
+    "subheadline": "Yours for 30 days",
+    "hero_value": "THB 100",
+    "hero_unit": "more (excl. VAT)",
+    "badge": "No SIM change needed",
+    "price_main": "THB 499/month (excl. VAT)",
+    "price_sub": "from THB 399/month (excl. VAT)",
+    "benefit_main": "15GB at 5G max speed",
+    "benefit_sub": "then 70GB at 20Mbps, then unlimited at 2Mbps",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G_Fixxy_499B_20GB UL AIS24hrs SWifi_CVM_V6",
+   "concept": "neon_gift_box",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg2-fixxy499-PNS-S4-V7",
+   "brief_id": "postpaid-seg2-fixxy499",
+   "message_id": "PNS-S4",
+   "channel": "PNS",
+   "variant": 7,
+   "template": "lifestyle",
+   "theme": "pastel",
+   "copy_th": {
+    "language": "th",
+    "headline": "5G พร้อม ซีรีส์พร้อม!",
+    "subheadline": "ตอนต่อไปเล่นทันที",
+    "hero_value": "15GB",
+    "hero_unit": "5G เต็มสปีด",
+    "badge": "ฟรีเน็ต 3GB นาน 30 วัน",
+    "price_main": "เพิ่มเพียง 100 บ. (ไม่รวม VAT)",
+    "price_sub": "เป็น 499 บ./เดือน (ไม่รวม VAT)",
+    "benefit_main": "จากนั้น 20Mbps 70GB",
+    "benefit_sub": "ต่อด้วยไม่อั้นที่ 2Mbps โทรทุกเครือข่าย 200 นาที",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "5G ready. Series ready.",
+    "subheadline": "Next episode, no wait",
+    "hero_value": "15GB",
+    "hero_unit": "at 5G max speed",
+    "badge": "3GB FREE for 30 days",
+    "price_main": "just THB 100 more (excl. VAT)",
+    "price_sub": "to THB 499/month (excl. VAT)",
+    "benefit_main": "then 70GB at 20Mbps",
+    "benefit_sub": "then unlimited at 2Mbps, plus 200 mins for all networks",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G_Fixxy_499B_20GB UL AIS24hrs SWifi_CVM_V7",
+   "concept": "pastel_glam_rollers",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg2-fixxy499-PNS-S4-V8",
+   "brief_id": "postpaid-seg2-fixxy499",
+   "message_id": "PNS-S4",
+   "channel": "PNS",
+   "variant": 8,
+   "template": "hero_stat",
+   "theme": "urban",
+   "copy_th": {
+    "language": "th",
+    "headline": "ปลดล็อกพลัง 5G แล้วออกลีลาเลย!",
+    "subheadline": "รับฟรีเน็ต 3GB นาน 30 วัน",
+    "hero_value": "100 บ.",
+    "hero_unit": "เพิ่มเพียงเท่านี้ (ไม่รวม VAT)",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "5G Fixxy 499 บ./เดือน (ไม่รวม VAT)",
+    "price_sub": "จากแพ็กเกจปัจจุบัน 399 บ./เดือน (ไม่รวม VAT)",
+    "benefit_main": "เน็ต 5G เต็มสปีด 15GB",
+    "benefit_sub": "จากนั้น 20Mbps 70GB และเล่นต่อไม่อั้นที่ 2Mbps",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Unlock 5G and move to the beat",
+    "subheadline": "3GB FREE data for 30 days",
+    "hero_value": "THB 100",
+    "hero_unit": "more (excl. VAT)",
+    "badge": "No SIM change needed",
+    "price_main": "5G Fixxy at THB 499/month (excl. VAT)",
+    "price_sub": "from your current THB 399/month (excl. VAT)",
+    "benefit_main": "15GB at 5G max speed",
+    "benefit_sub": "then 70GB at 20Mbps, then unlimited at 2Mbps",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G_Fixxy_499B_20GB UL AIS24hrs SWifi_CVM_V8",
+   "concept": "urban_fisheye_dancer",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg2-fixxy499-PNS-S5-V9",
+   "brief_id": "postpaid-seg2-fixxy499",
+   "message_id": "PNS-S5",
+   "channel": "PNS",
+   "variant": 9,
+   "template": "hero_stat",
+   "theme": "studio",
+   "copy_th": {
+    "language": "th",
+    "headline": "รีบรับสิทธิ์เลย ก่อนหมดเขต",
+    "subheadline": "ฟรีเน็ตความเร็วสูง 3GB",
+    "hero_value": "9 ต.ค.",
+    "hero_unit": "หมดเขตรับสิทธิ์",
+    "badge": "อย่าพลาด เหลืออีกไม่กี่วัน",
+    "price_main": "499 บ./เดือน (ไม่รวม VAT)",
+    "price_sub": "แพ็กเกจ 5G Fixxy",
+    "benefit_main": "เน็ต 5G เต็มสปีด 15GB",
+    "benefit_sub": "จากนั้น 20Mbps 70GB และไม่อั้นที่ 2Mbps",
+    "footer": "เริ่มใช้งานพร้อมกันรอบบิลถัดไป",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Claim it now, before it's gone",
+    "subheadline": "3GB of FREE high-speed data",
+    "hero_value": "9 Oct",
+    "hero_unit": "offer ends",
+    "badge": "Hurry, days left",
+    "price_main": "THB 499/month (excl. VAT)",
+    "price_sub": "5G Fixxy plan",
+    "benefit_main": "15GB at 5G max speed",
+    "benefit_sub": "then 70GB at 20Mbps, then unlimited at 2Mbps",
+    "footer": "Free data and new plan start next billing cycle",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G_Fixxy_499B_20GB UL AIS24hrs SWifi_CVM_V9",
+   "concept": "studio_reach",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg2-fixxy499-PNS-S5-V10",
+   "brief_id": "postpaid-seg2-fixxy499",
+   "message_id": "PNS-S5",
+   "channel": "PNS",
+   "variant": 10,
+   "template": "lifestyle",
+   "theme": "sky",
+   "copy_th": {
+    "language": "th",
+    "headline": "อย่าพลาด! สัมผัสความต่างของ 5G",
+    "subheadline": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "hero_value": "3GB",
+    "hero_unit": "30 วัน",
+    "badge": "ฟรีเน็ตความเร็วสูง",
+    "price_main": "499 บ./เดือน (ไม่รวม VAT)",
+    "price_sub": "แพ็กเกจ 5G Fixxy",
+    "benefit_main": "เน็ต 5G เต็มสปีด 15GB",
+    "benefit_sub": "โทรทุกเครือข่าย 200 นาที",
+    "footer": "ไม่ต้องเปลี่ยนซิม",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Don't miss out on the 5G difference",
+    "subheadline": "Offer ends 9 Oct 2026",
+    "hero_value": "3GB",
+    "hero_unit": "30 days",
+    "badge": "FREE high-speed data",
+    "price_main": "THB 499/month (excl. VAT)",
+    "price_sub": "5G Fixxy plan",
+    "benefit_main": "15GB at 5G max speed",
+    "benefit_sub": "plus 200 mins for all networks",
+    "footer": "No SIM change needed",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G_Fixxy_499B_20GB UL AIS24hrs SWifi_CVM_V10",
+   "concept": "bluesky_bubbles_selfie",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg2-fixxy499-PNS-S6-V11",
+   "brief_id": "postpaid-seg2-fixxy499",
+   "message_id": "PNS-S6",
+   "channel": "PNS",
+   "variant": 11,
+   "template": "hero_stat",
+   "theme": "pastel",
+   "copy_th": {
+    "language": "th",
+    "headline": "โอกาสสุดท้าย! อย่าพลาดวันนี้",
+    "subheadline": "ฟรีเน็ตความเร็วสูง 3GB",
+    "hero_value": "9 ต.ค.",
+    "hero_unit": "หมดเขตรับสิทธิ์",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "5G Fixxy 499 บ./เดือน",
+    "price_sub": "(ไม่รวม VAT)",
+    "benefit_main": "เน็ต 5G เต็มสปีด 15GB",
+    "benefit_sub": "จากนั้น 20Mbps 70GB โทรทุกเครือข่าย 200 นาที",
+    "footer": "ขอบคุณที่ไว้วางใจ AIS",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Last chance! Look closer",
+    "subheadline": "3GB of FREE high-speed data",
+    "hero_value": "9 Oct",
+    "hero_unit": "offer ends",
+    "badge": "No SIM change needed",
+    "price_main": "5G Fixxy at THB 499/month",
+    "price_sub": "(excl. VAT)",
+    "benefit_main": "15GB at 5G max speed",
+    "benefit_sub": "then 70GB at 20Mbps, plus 200 mins for all networks",
+    "footer": "Thank you for being with AIS",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G_Fixxy_499B_20GB UL AIS24hrs SWifi_CVM_V11",
+   "concept": "final_day_magnifier",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "postpaid-seg2-fixxy499-PNS-S6-V12",
+   "brief_id": "postpaid-seg2-fixxy499",
+   "message_id": "PNS-S6",
+   "channel": "PNS",
+   "variant": 12,
+   "template": "lifestyle",
+   "theme": "sky",
+   "copy_th": {
+    "language": "th",
+    "headline": "คว้า 5G ไว้ ก่อนลอยหายไป!",
+    "subheadline": "ฟรีเน็ตความเร็วสูง",
+    "hero_value": "3GB",
+    "hero_unit": "30 วัน",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "5G Fixxy 499 บ./เดือน",
+    "price_sub": "(ไม่รวม VAT)",
+    "benefit_main": "เน็ต 5G เต็มสปีด 15GB",
+    "benefit_sub": "จากนั้น 20Mbps 70GB และไม่อั้นที่ 2Mbps",
+    "footer": "รับสิทธิ์ภายใน 9 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Grab your 5G before it floats off!",
+    "subheadline": "FREE high-speed data",
+    "hero_value": "3GB",
+    "hero_unit": "30 days",
+    "badge": "No SIM change needed",
+    "price_main": "5G Fixxy at THB 499/month",
+    "price_sub": "(excl. VAT)",
+    "benefit_main": "15GB at 5G max speed",
+    "benefit_sub": "then 70GB at 20Mbps, then unlimited at 2Mbps",
+    "footer": "Offer ends 9 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G_Fixxy_499B_20GB UL AIS24hrs SWifi_CVM_V12",
+   "concept": "balloon_release",
+   "audience_variant": "core"
+  }
+ ],
+ "model": "databricks-claude-opus-5-5",
+ "generated_at": "2026-11-19T19:51:32.318000Z",
+ "usage": {
+  "calls": 25,
+  "prompt_tokens": 168383,
+  "completion_tokens": 31857
+ }
+}

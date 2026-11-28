@@ -1,0 +1,1909 @@
+{
+ "brief_id": "prepaid-seg1-220",
+ "messages": [
+  {
+   "message_id": "MMS-S1",
+   "channel": "MMS",
+   "stage_key": "S1",
+   "send_offset": "D0",
+   "tone": "Free Trial",
+   "header_th": "AIS มอบสิทธิพิเศษเฉพาะคุณ เน็ต 5G ฟรี",
+   "body_th": "ของขวัญชิ้นนี้ตั้งใจมอบให้คุณ AIS มอบฟรีเน็ต 5G เต็มสปีด 3GB ใช้งานได้นาน 24 ชม. ให้คุณแล้ว เปิดเน็ตมือถือแล้วสนุกกับความเร็ว 5G ได้เลยตอนนี้",
+   "header_en": "AIS is giving you FREE 5G at full speed",
+   "body_en": "A gift picked just for you: AIS has given you 3GB of FREE 5G at full speed, valid for 24 hours. Just switch on your mobile data and enjoy 5G speed right now."
+  },
+  {
+   "message_id": "SMS-S2",
+   "channel": "SMS",
+   "stage_key": "S2",
+   "send_offset": "D1",
+   "tone": "Continuity-led",
+   "header_th": null,
+   "body_th": "ไปต่อกับ 5G ให้สนุกแบบยาวๆ รับสิทธิพิเศษสำหรับคุณ ฟรี ReelShort 3 เดือนแรก เดือนที่ 4 ค่าบริการ 39 บ./เดือน ยกเลิกได้ภายหลัง เมื่อสมัครแพ็กเกจ 5G 220 บ. (รวม VAT) เน็ต 5G เต็มสปีด 5GB จากนั้น 15Mbps 50GB และเล่นเน็ตต่อเนื่องไม่อั้นที่ 1Mbps โทรทุกเครือข่ายสูงสุด 15 นาที/ครั้ง ส่วนเกิน 0.99 บ./นาที ไม่ต้องเปลี่ยนซิม สมัครเลย กด *788*8520# รับสิทธิ์ภายใน 17 ต.ค. 2569",
+   "header_en": null,
+   "body_en": "Loving the 5G experience? Keep the fun going with an offer just for you: FREE ReelShort for the first 3 months, then THB 39/month from month 4; you can cancel later. Move up to 5G at THB 220 (incl. VAT): 5GB at 5G max speed, then 50GB at 15Mbps, then unlimited at 1Mbps, plus calls to all networks up to 15min/call, excess usage is THB 0.99/min. No SIM change needed. Sign up today: Dial *788*8520#. Offer ends 17 Oct 2026."
+  },
+  {
+   "message_id": "PNS-S2",
+   "channel": "PNS",
+   "stage_key": "S2",
+   "send_offset": "D1",
+   "tone": "Continuity-led",
+   "header_th": "ติดใจความเร็ว 5G แล้วใช่ไหม?",
+   "body_th": "สิทธิพิเศษเฉพาะคุณ ไปต่อกับ 5G ได้ยาวๆ พร้อมรับโบนัส ฟรี ReelShort 3 เดือนแรก เดือนที่ 4 ค่าบริการ 39 บ./เดือน ยกเลิกได้ภายหลัง กับแพ็กเกจ 5G 220 บ. (รวม VAT) เน็ต 5G เต็มสปีด 5GB จากนั้น 15Mbps 50GB และเล่นเน็ตต่อเนื่องไม่อั้นที่ 1Mbps โทรทุกเครือข่ายสูงสุด 15 นาที/ครั้ง ส่วนเกิน 0.99 บ./นาที ไม่ต้องเปลี่ยนซิม รับสิทธิ์ภายใน 17 ต.ค. 2569 สมัครเลย กดเพื่อรับสิทธิ์",
+   "header_en": "Hooked on 5G speed already?",
+   "body_en": "Keep it going with an offer just for you, plus a bonus: FREE ReelShort for the first 3 months, then THB 39/month from month 4; you can cancel later. Get 5G at THB 220 (incl. VAT): 5GB at 5G max speed, then 50GB at 15Mbps, then unlimited at 1Mbps, with calls to all networks up to 15min/call, excess usage is THB 0.99/min. No SIM change needed. Offer ends 17 Oct 2026. Sign up today. Tap to claim."
+  },
+  {
+   "message_id": "MMS-S3",
+   "channel": "MMS",
+   "stage_key": "S3",
+   "send_offset": "D1+5",
+   "tone": "Playful prompt",
+   "header_th": "แค่กดเดียว ก็ไป 5G ได้เลย",
+   "body_th": "สิทธิพิเศษสำหรับคุณ ง่ายแค่นี้จริงๆ ไม่ต้องเปลี่ยนซิม แถมฟรี ReelShort 3 เดือนแรก เดือนที่ 4 ค่าบริการ 39 บ./เดือน ยกเลิกได้ภายหลัง กับแพ็กเกจ 5G 220 บ. (รวม VAT) เน็ต 5G เต็มสปีด 5GB จากนั้น 15Mbps 50GB และเล่นเน็ตต่อเนื่องไม่อั้นที่ 1Mbps โทรทุกเครือข่ายสูงสุด 15 นาที/ครั้ง ส่วนเกิน 0.99 บ./นาที สมัครเลย กด *788*8520# รับสิทธิ์ภายใน 17 ต.ค. 2569",
+   "header_en": "One dial. That is the whole story.",
+   "body_en": "Your exclusive 5G move is this easy, with no SIM change needed. Plus FREE ReelShort for the first 3 months, then THB 39/month from month 4; you can cancel later. Get 5G at THB 220 (incl. VAT): 5GB at 5G max speed, then 50GB at 15Mbps, then unlimited at 1Mbps, with calls to all networks up to 15min/call, excess usage is THB 0.99/min. Sign up today: Dial *788*8520#. Offer ends 17 Oct 2026."
+  },
+  {
+   "message_id": "PNS-S3",
+   "channel": "PNS",
+   "stage_key": "S3",
+   "send_offset": "D1+5",
+   "tone": "Playful prompt",
+   "header_th": "เปลี่ยนเป็น 5G ง่ายนิดเดียว",
+   "body_th": "แตะเดียวก็ได้แพ็กเกจที่คัดมาเพื่อคุณ ไม่ต้องเปลี่ยนซิม ง่ายแค่นี้จริงๆ แถมฟรี ReelShort 3 เดือนแรก เดือนที่ 4 ค่าบริการ 39 บ./เดือน ยกเลิกได้ภายหลัง แพ็กเกจ 5G 220 บ. (รวม VAT) เน็ต 5G เต็มสปีด 5GB จากนั้น 15Mbps 50GB และเล่นเน็ตต่อเนื่องไม่อั้นที่ 1Mbps โทรทุกเครือข่ายสูงสุด 15 นาที/ครั้ง ส่วนเกิน 0.99 บ./นาที รับสิทธิ์ภายใน 17 ต.ค. 2569 กดเพื่อรับสิทธิ์",
+   "header_en": "Your 5G plan is one tap away.",
+   "body_en": "Yes, it really is that easy, and this offer was picked just for you. No SIM change needed. Bonus: FREE ReelShort for the first 3 months, then THB 39/month from month 4; you can cancel later. Get 5G at THB 220 (incl. VAT): 5GB at 5G max speed, then 50GB at 15Mbps, then unlimited at 1Mbps, plus calls to all networks up to 15min/call, excess usage is THB 0.99/min. Offer ends 17 Oct 2026. Tap to claim."
+  },
+  {
+   "message_id": "SMS-S4",
+   "channel": "SMS",
+   "stage_key": "S4",
+   "send_offset": "D1+10",
+   "tone": "Gift-led value",
+   "header_th": null,
+   "body_th": "สิทธิพิเศษสำหรับคุณ ฟรี ReelShort 3 เดือนแรก เดือนที่ 4 ค่าบริการ 39 บ./เดือน ยกเลิกได้ภายหลัง เพิ่มเพียง 70 บ. (รวม VAT) รับความเร็ว 5G ที่เหนือกว่า ดูวิดีโอลื่นไหล ดาวน์โหลดไวขึ้น กับแพ็กเกจ 5G 220 บ. (รวม VAT) เน็ต 5G เต็มสปีด 5GB จากนั้น 15Mbps 50GB และเล่นเน็ตต่อเนื่องไม่อั้นที่ 1Mbps โทรทุกเครือข่ายสูงสุด 15 นาที/ครั้ง ส่วนเกิน 0.99 บ./นาที รับสิทธิ์ภายใน 17 ต.ค. 2569 กด *788*8520#",
+   "header_en": null,
+   "body_en": "Your exclusive perk: FREE ReelShort for the first 3 months, then THB 39/month from month 4; you can cancel later. For just THB 70 more (incl. VAT), get a faster 5G experience, smoother streaming and quicker downloads with 5G at THB 220 (incl. VAT): 5GB at 5G max speed, then 50GB at 15Mbps, then unlimited at 1Mbps, plus calls to all networks up to 15min/call, excess usage is THB 0.99/min. Offer ends 17 Oct 2026. Dial *788*8520#"
+  },
+  {
+   "message_id": "PNS-S4",
+   "channel": "PNS",
+   "stage_key": "S4",
+   "send_offset": "D1+10",
+   "tone": "Gift-led value",
+   "header_th": "ดูให้สุด! ReelShort ฟรี 3 เดือน",
+   "body_th": "สิทธิพิเศษเฉพาะคุณ ฟรี ReelShort 3 เดือนแรก เดือนที่ 4 ค่าบริการ 39 บ./เดือน ยกเลิกได้ภายหลัง จากแพ็กเกจปัจจุบัน 150 บ. (รวม VAT) เพิ่มเพียง 70 บ. (รวม VAT) อัปเกรดเป็นแพ็กเกจ 5G 220 บ. (รวม VAT) เน็ต 5G เต็มสปีด 5GB จากนั้น 15Mbps 50GB และเล่นเน็ตต่อเนื่องไม่อั้นที่ 1Mbps โทรทุกเครือข่ายสูงสุด 15 นาที/ครั้ง ส่วนเกิน 0.99 บ./นาที รับสิทธิ์ภายใน 17 ต.ค. 2569 กดเพื่อรับสิทธิ์",
+   "header_en": "Binge ReelShort FREE for 3 months!",
+   "body_en": "A treat reserved for you: FREE ReelShort for the first 3 months, then THB 39/month from month 4; you can cancel later. From your current THB 150 (incl. VAT), it's just THB 70 more (incl. VAT) to move up to 5G at THB 220 (incl. VAT): 5GB at 5G max speed, then 50GB at 15Mbps, then unlimited at 1Mbps, plus calls to all networks up to 15min/call, excess usage is THB 0.99/min. Offer ends 17 Oct 2026. Tap to claim."
+  },
+  {
+   "message_id": "MMS-S5",
+   "channel": "MMS",
+   "stage_key": "S5",
+   "send_offset": "D1+15",
+   "tone": "Playful imagery",
+   "header_th": "ดาวน์โหลดเสร็จเร็วแค่พริบตากับ 5G",
+   "body_th": "กะพริบตาครั้งเดียว ไฟล์ก็มาครบ ตอนต่อไปก็พร้อมเล่น นี่คือชีวิตบนแพ็กเกจ 5G ที่เราเลือกมาให้คุณ รับฟรี ReelShort 3 เดือนแรก เดือนที่ 4 ค่าบริการ 39 บ./เดือน ยกเลิกได้ภายหลัง แพ็กเกจ 5G 220 บ. (รวม VAT) เพิ่มเพียง 70 บ. (รวม VAT) เน็ต 5G เต็มสปีด 5GB จากนั้น 15Mbps 50GB และเล่นเน็ตต่อเนื่องไม่อั้นที่ 1Mbps โทรทุกเครือข่ายสูงสุด 15 นาที/ครั้ง ส่วนเกิน 0.99 บ./นาที กด *788*8520# รับสิทธิ์ภายใน 17 ต.ค. 2569",
+   "header_en": "Blink and your download is done.",
+   "body_en": "One blink, the file is in and your next episode is already playing. That is life on the 5G plan picked for you. Enjoy FREE ReelShort for the first 3 months, then THB 39/month from month 4; you can cancel later. 5G at THB 220 (incl. VAT), just THB 70 more (incl. VAT): 5GB at 5G max speed, then 50GB at 15Mbps, then unlimited at 1Mbps, plus calls to all networks up to 15min/call, excess usage is THB 0.99/min. Dial *788*8520#. Offer ends 17 Oct 2026."
+  },
+  {
+   "message_id": "PNS-S5",
+   "channel": "PNS",
+   "stage_key": "S5",
+   "send_offset": "D1+15",
+   "tone": "Playful imagery",
+   "header_th": "5G พร้อม ซีรีส์พร้อม!",
+   "body_th": "ตอนต่อไปเล่นต่อลื่นๆ ไม่ต้องรอโหลด นี่แหละชีวิตบน 5G ที่เราเตรียมไว้ให้คุณ รับฟรี ReelShort 3 เดือนแรก เดือนที่ 4 ค่าบริการ 39 บ./เดือน ยกเลิกได้ภายหลัง เพิ่มเพียง 70 บ. (รวม VAT) เป็นแพ็กเกจ 5G 220 บ. (รวม VAT) เน็ต 5G เต็มสปีด 5GB จากนั้น 15Mbps 50GB และเล่นเน็ตต่อเนื่องไม่อั้นที่ 1Mbps โทรทุกเครือข่ายสูงสุด 15 นาที/ครั้ง ส่วนเกิน 0.99 บ./นาที รับสิทธิ์ภายใน 17 ต.ค. 2569 กดเพื่อรับสิทธิ์",
+   "header_en": "5G ready. Your next binge is too!",
+   "body_en": "The next episode rolls on smoothly with no waiting. That is life on the 5G plan picked for you. Enjoy FREE ReelShort for the first 3 months, then THB 39/month from month 4; you can cancel later. For just THB 70 more (incl. VAT), get 5G at THB 220 (incl. VAT): 5GB at 5G max speed, then 50GB at 15Mbps, then unlimited at 1Mbps, plus calls to all networks up to 15min/call, excess usage is THB 0.99/min. Offer ends 17 Oct 2026. Tap to claim."
+  },
+  {
+   "message_id": "SMS-S6",
+   "channel": "SMS",
+   "stage_key": "S6",
+   "send_offset": "D1+20",
+   "tone": "Urgency - days left",
+   "header_th": null,
+   "body_th": "เหลือเวลาอีกไม่กี่วัน สิทธิ์ 5G ของคุณหมดเขต 17 ต.ค. 2569 อย่าปล่อยให้หลุดมือ! ฟรี ReelShort 3 เดือนแรก ยังรออยู่ เดือนที่ 4 ค่าบริการ 39 บ./เดือน ยกเลิกได้ภายหลัง กับแพ็กเกจ 5G 220 บ. (รวม VAT) เน็ต 5G เต็มสปีด 5GB จากนั้น 15Mbps 50GB และเล่นเน็ตต่อเนื่องไม่อั้นที่ 1Mbps โทรทุกเครือข่ายสูงสุด 15 นาที/ครั้ง ส่วนเกิน 0.99 บ./นาที ไม่ต้องเปลี่ยนซิม รีบสมัครก่อนหมดเขต กด *788*8520#",
+   "header_en": null,
+   "body_en": "Only days left: your exclusive 5G offer ends 17 Oct 2026, so don't let it slip away! FREE ReelShort for the first 3 months is still waiting, then THB 39/month from month 4; you can cancel later. Get 5G at THB 220 (incl. VAT): 5GB at 5G max speed, then 50GB at 15Mbps, then unlimited at 1Mbps, plus calls to all networks up to 15min/call, excess usage is THB 0.99/min. No SIM change needed. Hurry, dial *788*8520#"
+  },
+  {
+   "message_id": "PNS-S6",
+   "channel": "PNS",
+   "stage_key": "S6",
+   "send_offset": "D1+20",
+   "tone": "Urgency - days left",
+   "header_th": "รีบรับสิทธิ์ 5G ก่อนหมดเขต 17 ต.ค. 2569",
+   "body_th": "พร้อมสัมผัสความต่างของ 5G หรือยัง? สิทธิพิเศษของคุณใกล้หมดเวลา ฟรี ReelShort 3 เดือนแรก ยังรออยู่ เดือนที่ 4 ค่าบริการ 39 บ./เดือน ยกเลิกได้ภายหลัง แพ็กเกจ 5G 220 บ. (รวม VAT) เน็ต 5G เต็มสปีด 5GB จากนั้น 15Mbps 50GB และเล่นเน็ตต่อเนื่องไม่อั้นที่ 1Mbps โทรทุกเครือข่ายสูงสุด 15 นาที/ครั้ง ส่วนเกิน 0.99 บ./นาที อย่าพลาด กดเพื่อรับสิทธิ์",
+   "header_en": "Hurry, your 5G offer ends 17 Oct 2026",
+   "body_en": "Ready to feel the difference with 5G? Your exclusive offer is running out of time. FREE ReelShort for the first 3 months is still waiting, then THB 39/month from month 4; you can cancel later. Get 5G at THB 220 (incl. VAT): 5GB at 5G max speed, then 50GB at 15Mbps, then unlimited at 1Mbps, plus calls to all networks up to 15min/call, excess usage is THB 0.99/min. Don't miss out. Tap to claim."
+  },
+  {
+   "message_id": "MMS-S7",
+   "channel": "MMS",
+   "stage_key": "S7",
+   "send_offset": "D1+25",
+   "tone": "Urgency - final call",
+   "header_th": "แจ้งเตือนครั้งสุดท้าย สิทธิพิเศษ 5G",
+   "body_th": "นี่คือการแจ้งเตือนครั้งสุดท้ายก่อนสิทธิพิเศษ 5G ของคุณสิ้นสุด 17 ต.ค. 2569 แพ็กเกจ 5G 220 บ. (รวม VAT) เน็ต 5G เต็มสปีด 5GB จากนั้น 15Mbps 50GB และเล่นเน็ตต่อเนื่องไม่อั้นที่ 1Mbps โทรทุกเครือข่ายสูงสุด 15 นาที/ครั้ง ส่วนเกิน 0.99 บ./นาที พร้อมฟรี ReelShort 3 เดือนแรก เดือนที่ 4 ค่าบริการ 39 บ./เดือน ยกเลิกได้ภายหลัง โอกาสสุดท้าย! กด *788*8520# ขอบคุณที่ไว้วางใจ AIS",
+   "header_en": "Last reminder: your 5G offer",
+   "body_en": "This is the last reminder before your exclusive 5G offer ends on 17 Oct 2026. 5G at THB 220 (incl. VAT): 5GB at 5G max speed, then 50GB at 15Mbps, then unlimited at 1Mbps, calls to all networks up to 15min/call, excess usage is THB 0.99/min, plus FREE ReelShort for the first 3 months, then THB 39/month from month 4; you can cancel later. Last chance! Dial *788*8520#. Thank you for being with AIS."
+  },
+  {
+   "message_id": "PNS-S7",
+   "channel": "PNS",
+   "stage_key": "S7",
+   "send_offset": "D1+25",
+   "tone": "Urgency - final call",
+   "header_th": "ยังทันนะ! สิทธิพิเศษ 5G ใกล้ปิดแล้ว",
+   "body_th": "โอกาสสุดท้ายสำหรับข้อเสนอที่เลือกมาให้คุณ แพ็กเกจ 5G 220 บ. (รวม VAT) เน็ต 5G เต็มสปีด 5GB จากนั้น 15Mbps 50GB และเล่นเน็ตต่อเนื่องไม่อั้นที่ 1Mbps โทรทุกเครือข่ายสูงสุด 15 นาที/ครั้ง ส่วนเกิน 0.99 บ./นาที พร้อมฟรี ReelShort 3 เดือนแรก เดือนที่ 4 ค่าบริการ 39 บ./เดือน ยกเลิกได้ภายหลัง กดเพื่อรับสิทธิ์เลย ขอบคุณที่ไว้วางใจ AIS",
+   "header_en": "Still time! Your 5G offer closes soon.",
+   "body_en": "This is your final reminder for the offer picked just for you. Get 5G at THB 220 (incl. VAT): 5GB at 5G max speed, then 50GB at 15Mbps, then unlimited at 1Mbps, calls to all networks up to 15min/call, excess usage is THB 0.99/min, plus FREE ReelShort for the first 3 months, then THB 39/month from month 4; you can cancel later. Last chance! Tap to claim. Thank you for being with AIS."
+  }
+ ],
+ "reports": {
+  "PNS-S5": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '39 บ.' (after_price) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '0.99 บ.' (excess_rate) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "warning",
+     "rule": "R1",
+     "message": "Open with a personalised/exclusive hook such as 'พิเศษเฉพาะคุณ' near the start.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 39' (after_price) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 0.99' (excess_rate) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "warning",
+     "rule": "R1",
+     "message": "Open with a personalised/exclusive hook such as 'Exclusively for you' near the start.",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.1,
+   "judge_notes": ""
+  },
+  "SMS-S6": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '39 บ.' (after_price) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '0.99 บ.' (excess_rate) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "warning",
+     "rule": "R1",
+     "message": "Open with a personalised/exclusive hook such as 'พิเศษเฉพาะคุณ' near the start.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('เพิ่มเพียง 70 บ.'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "SMS",
+     "message": "381 chars, UCS-2, 6 segment(s) (70/67 per segment).",
+     "field": "body",
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 39' (after_price) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 0.99' (excess_rate) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('just THB 70 more'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "SMS",
+     "message": "412 chars, GSM-7, 3 segment(s) (160/153 per segment).",
+     "field": "body",
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.0,
+   "judge_notes": ""
+  },
+  "PNS-S6": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '39 บ.' (after_price) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '0.99 บ.' (excess_rate) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('เพิ่มเพียง 70 บ.'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 39' (after_price) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 0.99' (excess_rate) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('just THB 70 more'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.4,
+   "judge_notes": "Strong urgency and native phrasing across both Thai and English. Meets PNS lock-screen hooks cleanly."
+  },
+  "MMS-S7": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '0.99 บ.' (excess_rate) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '39 บ.' (after_price) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "warning",
+     "rule": "R2",
+     "message": "State the freebie before the paid upgrade price.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('เพิ่มเพียง 70 บ.'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 0.99' (excess_rate) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 39' (after_price) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "warning",
+     "rule": "R2",
+     "message": "State the freebie before the paid upgrade price.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('just THB 70 more'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.0,
+   "judge_notes": ""
+  },
+  "PNS-S3": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '39 บ.' (after_price) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '0.99 บ.' (excess_rate) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "warning",
+     "rule": "R1",
+     "message": "Open with a personalised/exclusive hook such as 'พิเศษเฉพาะคุณ' near the start.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('เพิ่มเพียง 70 บ.'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 39' (after_price) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 0.99' (excess_rate) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('just THB 70 more'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.0,
+   "judge_notes": ""
+  },
+  "SMS-S4": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '39 บ.' (after_price) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '0.99 บ.' (excess_rate) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "SMS",
+     "message": "390 chars, UCS-2, 6 segment(s) (70/67 per segment).",
+     "field": "body",
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 39' (after_price) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 0.99' (excess_rate) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "SMS",
+     "message": "430 chars, GSM-7, 3 segment(s) (160/153 per segment).",
+     "field": "body",
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.2,
+   "judge_notes": ""
+  },
+  "PNS-S4": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '39 บ.' (after_price) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '0.99 บ.' (excess_rate) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 39' (after_price) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 0.99' (excess_rate) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.1,
+   "judge_notes": ""
+  },
+  "MMS-S5": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '39 บ.' (after_price) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '0.99 บ.' (excess_rate) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "warning",
+     "rule": "R1",
+     "message": "Open with a personalised/exclusive hook such as 'พิเศษเฉพาะคุณ' near the start.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 39' (after_price) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 0.99' (excess_rate) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "warning",
+     "rule": "R1",
+     "message": "Open with a personalised/exclusive hook such as 'Exclusively for you' near the start.",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.0,
+   "judge_notes": ""
+  },
+  "MMS-S1": {
+   "passed": true,
+   "issues": [],
+   "judge_score": 9.2,
+   "judge_notes": ""
+  },
+  "SMS-S2": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '39 บ.' (after_price) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '0.99 บ.' (excess_rate) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('เพิ่มเพียง 70 บ.'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "SMS",
+     "message": "367 chars, UCS-2, 6 segment(s) (70/67 per segment).",
+     "field": "body",
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 39' (after_price) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 0.99' (excess_rate) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('just THB 70 more'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "SMS",
+     "message": "423 chars, GSM-7, 3 segment(s) (160/153 per segment).",
+     "field": "body",
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.1,
+   "judge_notes": ""
+  },
+  "PNS-S2": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '39 บ.' (after_price) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '0.99 บ.' (excess_rate) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('เพิ่มเพียง 70 บ.'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 39' (after_price) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 0.99' (excess_rate) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('just THB 70 more'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.0,
+   "judge_notes": ""
+  },
+  "MMS-S3": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '39 บ.' (after_price) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '0.99 บ.' (excess_rate) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('เพิ่มเพียง 70 บ.'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 39' (after_price) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 0.99' (excess_rate) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('just THB 70 more'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.2,
+   "judge_notes": "Header EN 'That is the whole story' sounds slightly unnatural for telco copy; consider 'That's all it takes' to match the playful Thai tone."
+  },
+  "PNS-S7": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '0.99 บ.' (excess_rate) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '39 บ.' (after_price) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "warning",
+     "rule": "R2",
+     "message": "State the freebie before the paid upgrade price.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('เพิ่มเพียง 70 บ.'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 0.99' (excess_rate) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 39' (after_price) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "warning",
+     "rule": "R2",
+     "message": "State the freebie before the paid upgrade price.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "info",
+     "rule": "R4",
+     "message": "No price-delta framing in this message ('just THB 70 more'); the plan needs it in at least 2 stages (checked by validate_plan).",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": 9.5,
+   "judge_notes": "Warm, natural final reminder with excellent AIS brand tone and clear CTA parity."
+  },
+  "prepaid-seg1-220-MMS-S1-V1": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "prepaid-seg1-220-MMS-S1-V2": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "prepaid-seg1-220-PNS-S2-V1": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "prepaid-seg1-220-PNS-S2-V2": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '39 บ.' (after_price) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 39' (after_price) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "prepaid-seg1-220-PNS-S5-V7": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "prepaid-seg1-220-PNS-S5-V8": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "prepaid-seg1-220-PNS-S7-V11": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "prepaid-seg1-220-PNS-S7-V12": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '39 บ.' (after_price) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "warning",
+     "rule": "R7",
+     "message": "No offer end date on the creative; add '17 ต.ค. 2569' in the footer.",
+     "field": "footer",
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 39' (after_price) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    },
+    {
+     "severity": "warning",
+     "rule": "R7",
+     "message": "No offer end date on the creative; add '17 Oct 2026' in the footer.",
+     "field": "footer",
+     "language": "en"
+    }
+   ],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "PLAN": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "prepaid-seg1-220-MMS-S5-V5": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "prepaid-seg1-220-MMS-S5-V6": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "prepaid-seg1-220-PNS-S6-V9": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "prepaid-seg1-220-PNS-S6-V10": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '39 บ.' (after_price) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 39' (after_price) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "prepaid-seg1-220-MMS-S7-V7": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "prepaid-seg1-220-MMS-S7-V8": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '39 บ.' (after_price) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 39' (after_price) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "prepaid-seg1-220-PNS-S3-V3": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "prepaid-seg1-220-PNS-S3-V4": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '39 บ.' (after_price) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 39' (after_price) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "prepaid-seg1-220-MMS-S3-V3": {
+   "passed": true,
+   "issues": [],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "prepaid-seg1-220-MMS-S3-V4": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '39 บ.' (after_price) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 39' (after_price) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "prepaid-seg1-220-PNS-S4-V5": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '39 บ.' (after_price) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 39' (after_price) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": null,
+   "judge_notes": null
+  },
+  "prepaid-seg1-220-PNS-S4-V6": {
+   "passed": true,
+   "issues": [
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price '39 บ.' (after_price) has no VAT phrase beside it. Optional for this price; add (รวม VAT) if space allows.",
+     "field": null,
+     "language": "th"
+    },
+    {
+     "severity": "info",
+     "rule": "R5",
+     "message": "Price 'THB 39' (after_price) has no VAT phrase beside it. Optional for this price; add (incl. VAT) if space allows.",
+     "field": null,
+     "language": "en"
+    }
+   ],
+   "judge_score": null,
+   "judge_notes": null
+  }
+ },
+ "creatives": [
+  {
+   "creative_id": "prepaid-seg1-220-MMS-S1-V1",
+   "brief_id": "prepaid-seg1-220",
+   "message_id": "MMS-S1",
+   "channel": "MMS",
+   "variant": 1,
+   "template": "hero_stat",
+   "theme": "cyber",
+   "copy_th": {
+    "language": "th",
+    "headline": "ยกระดับสู่ 5G เต็มสปีด",
+    "subheadline": "เน็ตฟรีพร้อมใช้แล้ววันนี้",
+    "hero_value": "3GB",
+    "hero_unit": "24 ชม.",
+    "badge": "ใช้งานได้ทันที",
+    "price_main": "แพ็กเกจ 5G 220 บ. (รวม VAT)",
+    "price_sub": "ไม่ต้องเปลี่ยนซิม",
+    "benefit_main": "เน็ต 5G เต็มสปีด 5GB",
+    "benefit_sub": "จากนั้น 15Mbps 50GB และไม่อั้นที่ 1Mbps",
+    "footer": "รับสิทธิ์ภายใน 17 ต.ค. 2569",
+    "cta": "กด *788*8520#"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Level up to 5G",
+    "subheadline": "Your free data is ready",
+    "hero_value": "3GB",
+    "hero_unit": "24 hours",
+    "badge": "Active now",
+    "price_main": "5G at THB 220 (incl. VAT)",
+    "price_sub": "No SIM change needed",
+    "benefit_main": "5GB at 5G max speed",
+    "benefit_sub": "then 50GB at 15Mbps, then unlimited at 1Mbps",
+    "footer": "Offer ends 17 Oct 2026",
+    "cta": "Dial *788*8520#"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "MMS_5G 220B 5GB 15M50GB UL ALL SWifi Mly_PE_V1",
+   "concept": "cyber_cubes",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "prepaid-seg1-220-MMS-S1-V2",
+   "brief_id": "prepaid-seg1-220",
+   "message_id": "MMS-S1",
+   "channel": "MMS",
+   "variant": 2,
+   "template": "gift_card",
+   "theme": "neon",
+   "copy_th": {
+    "language": "th",
+    "headline": "ฟรี! เน็ต 5G เต็มสปีด",
+    "subheadline": "ของขวัญจาก AIS ใช้ได้เลย",
+    "hero_value": "3GB",
+    "hero_unit": "24 ชม.",
+    "badge": "ของขวัญพร้อมใช้",
+    "price_main": "แพ็กเกจ 5G 220 บ. (รวม VAT)",
+    "price_sub": "ไม่ต้องเปลี่ยนซิม",
+    "benefit_main": "เน็ต 5G เต็มสปีด 5GB",
+    "benefit_sub": "จากนั้น 15Mbps 50GB และไม่อั้นที่ 1Mbps",
+    "footer": "รับสิทธิ์ภายใน 17 ต.ค. 2569",
+    "cta": "กด *788*8520#"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "FREE! 5G at full speed",
+    "subheadline": "A gift from AIS, ready now",
+    "hero_value": "3GB",
+    "hero_unit": "24 hours",
+    "badge": "Your gift is live",
+    "price_main": "5G at THB 220 (incl. VAT)",
+    "price_sub": "No SIM change needed",
+    "benefit_main": "5GB at 5G max speed",
+    "benefit_sub": "then 50GB at 15Mbps, then unlimited at 1Mbps",
+    "footer": "Offer ends 17 Oct 2026",
+    "cta": "Dial *788*8520#"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "MMS_5G 220B 5GB 15M50GB UL ALL SWifi Mly_PE_V2",
+   "concept": "neon_gift_box",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "prepaid-seg1-220-MMS-S3-V3",
+   "brief_id": "prepaid-seg1-220",
+   "message_id": "MMS-S3",
+   "channel": "MMS",
+   "variant": 3,
+   "template": "lifestyle",
+   "theme": "urban",
+   "copy_th": {
+    "language": "th",
+    "headline": "ซีรีส์ลื่นทุกสถานี",
+    "subheadline": "แค่กดเดียว ไม่ต้องเปลี่ยนซิม",
+    "hero_value": "5GB",
+    "hero_unit": "5G เต็มสปีด",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "220 บ. (รวม VAT)",
+    "price_sub": "แพ็กเกจ 5G 220 บ. (รวม VAT)",
+    "benefit_main": "จากนั้น 15Mbps 50GB",
+    "benefit_sub": "แล้วเล่นต่อไม่อั้นที่ 1Mbps",
+    "footer": "รับสิทธิ์ภายใน 17 ต.ค. 2569",
+    "cta": "กด *788*8520#"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Every stop, zero buffering",
+    "subheadline": "One dial. No SIM change.",
+    "hero_value": "5GB",
+    "hero_unit": "at 5G max speed",
+    "badge": "No SIM change needed",
+    "price_main": "THB 220 (incl. VAT)",
+    "price_sub": "5G plan at THB 220 (incl. VAT)",
+    "benefit_main": "Then 50GB at 15Mbps",
+    "benefit_sub": "then unlimited at 1Mbps",
+    "footer": "Offer ends 17 Oct 2026",
+    "cta": "Dial *788*8520#"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "MMS_5G 220B 5GB 15M50GB UL ALL SWifi Mly_PE_V3",
+   "concept": "bts_commuter_series",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "prepaid-seg1-220-MMS-S3-V4",
+   "brief_id": "prepaid-seg1-220",
+   "message_id": "MMS-S3",
+   "channel": "MMS",
+   "variant": 4,
+   "template": "phone_hero",
+   "theme": "pastel",
+   "copy_th": {
+    "language": "th",
+    "headline": "5G พร้อม ซีรีส์พร้อม!",
+    "subheadline": "อัปง่าย แค่กดเดียว",
+    "hero_value": "3",
+    "hero_unit": "เดือน ดู ReelShort ฟรี",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "220 บ. (รวม VAT)",
+    "price_sub": "แพ็กเกจ 5G 220 บ. (รวม VAT)",
+    "benefit_main": "เน็ต 5G เต็มสปีด 5GB",
+    "benefit_sub": "เดือนที่ 4 ค่าบริการ 39 บ./เดือน ยกเลิกได้ภายหลัง",
+    "footer": "รับสิทธิ์ภายใน 17 ต.ค. 2569",
+    "cta": "กด *788*8520#"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "5G ready. Series ready.",
+    "subheadline": "One dial and you're set",
+    "hero_value": "3",
+    "hero_unit": "months of FREE ReelShort",
+    "badge": "No SIM change needed",
+    "price_main": "THB 220 (incl. VAT)",
+    "price_sub": "5G plan at THB 220 (incl. VAT)",
+    "benefit_main": "5GB at 5G max speed",
+    "benefit_sub": "Then THB 39/month from month 4; you can cancel later",
+    "footer": "Offer ends 17 Oct 2026",
+    "cta": "Dial *788*8520#"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "MMS_5G 220B 5GB 15M50GB UL ALL SWifi Mly_PE_V4",
+   "concept": "pastel_glam_rollers",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "prepaid-seg1-220-MMS-S5-V5",
+   "brief_id": "prepaid-seg1-220",
+   "message_id": "MMS-S5",
+   "channel": "MMS",
+   "variant": 5,
+   "template": "lifestyle",
+   "theme": "pastel",
+   "copy_th": {
+    "language": "th",
+    "headline": "ม้วนผมเสร็จ ตอนใหม่ก็มาแล้ว",
+    "subheadline": "ฟรีเน็ต 5G เต็มสปีด 3GB",
+    "hero_value": "5GB",
+    "hero_unit": "5G เต็มสปีด",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "เพิ่มเพียง 70 บ. (รวม VAT)",
+    "price_sub": "แพ็กเกจ 5G 220 บ. (รวม VAT)",
+    "benefit_main": "จากนั้น 15Mbps 50GB",
+    "benefit_sub": "และเล่นเน็ตต่อเนื่องไม่อั้นที่ 1Mbps",
+    "footer": "รับสิทธิ์ภายใน 17 ต.ค. 2569",
+    "cta": "กด *788*8520#"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Curls set, next episode playing",
+    "subheadline": "3GB of FREE 5G for 24 hours",
+    "hero_value": "5GB",
+    "hero_unit": "at 5G max speed",
+    "badge": "No SIM change needed",
+    "price_main": "Just THB 70 more (incl. VAT)",
+    "price_sub": "5G at THB 220 (incl. VAT)",
+    "benefit_main": "Then 50GB at 15Mbps",
+    "benefit_sub": "then unlimited at 1Mbps",
+    "footer": "Offer ends 17 Oct 2026",
+    "cta": "Dial *788*8520#"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "MMS_5G 220B 5GB 15M50GB UL ALL SWifi Mly_PE_V5",
+   "concept": "pastel_glam_rollers",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "prepaid-seg1-220-MMS-S5-V6",
+   "brief_id": "prepaid-seg1-220",
+   "message_id": "MMS-S5",
+   "channel": "MMS",
+   "variant": 6,
+   "template": "phone_hero",
+   "theme": "urban",
+   "copy_th": {
+    "language": "th",
+    "headline": "ยังไม่ถึงสถานี ตอนใหม่ก็โหลดเสร็จ",
+    "subheadline": "ฟรีเน็ต 5G เต็มสปีด 3GB",
+    "hero_value": "70 บ.",
+    "hero_unit": "เพิ่มเพียงเท่านี้ (รวม VAT)",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "แพ็กเกจ 5G 220 บ. (รวม VAT)",
+    "price_sub": "จากแพ็กเกจปัจจุบัน 150 บ. (รวม VAT)",
+    "benefit_main": "เน็ต 5G เต็มสปีด 5GB",
+    "benefit_sub": "จากนั้น 15Mbps 50GB และไม่อั้นที่ 1Mbps",
+    "footer": "รับสิทธิ์ภายใน 17 ต.ค. 2569",
+    "cta": "กด *788*8520#"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Next episode loaded before your stop",
+    "subheadline": "3GB of FREE 5G for 24 hours",
+    "hero_value": "THB 70",
+    "hero_unit": "more (incl. VAT)",
+    "badge": "No SIM change needed",
+    "price_main": "5G at THB 220 (incl. VAT)",
+    "price_sub": "from your current THB 150 (incl. VAT)",
+    "benefit_main": "5GB at 5G max speed",
+    "benefit_sub": "then 50GB at 15Mbps, then unlimited at 1Mbps",
+    "footer": "Offer ends 17 Oct 2026",
+    "cta": "Dial *788*8520#"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "MMS_5G 220B 5GB 15M50GB UL ALL SWifi Mly_PE_V6",
+   "concept": "bts_commuter_series",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "prepaid-seg1-220-MMS-S7-V7",
+   "brief_id": "prepaid-seg1-220",
+   "message_id": "MMS-S7",
+   "channel": "MMS",
+   "variant": 7,
+   "template": "hero_stat",
+   "theme": "pastel",
+   "copy_th": {
+    "language": "th",
+    "headline": "โอกาสสุดท้าย! อย่าพลาดสิทธิ์นี้",
+    "subheadline": "ฟรีเน็ต 5G เต็มสปีด 3GB",
+    "hero_value": "17 ต.ค.",
+    "hero_unit": "หมดเขตรับสิทธิ์",
+    "badge": "ใช้งานได้นาน 24 ชม.",
+    "price_main": "แพ็กเกจ 5G 220 บ. (รวม VAT)",
+    "price_sub": "ไม่ต้องเปลี่ยนซิม",
+    "benefit_main": "เน็ต 5G เต็มสปีด 5GB",
+    "benefit_sub": "จากนั้น 15Mbps 50GB และไม่อั้นที่ 1Mbps",
+    "footer": "รับสิทธิ์ภายใน 17 ต.ค. 2569 ขอบคุณที่ไว้วางใจ AIS",
+    "cta": "กด *788*8520#"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Last chance! Grab it before it ends",
+    "subheadline": "3GB of FREE 5G at full speed",
+    "hero_value": "17 Oct",
+    "hero_unit": "offer ends",
+    "badge": "valid for 24 hours",
+    "price_main": "5G at THB 220 (incl. VAT)",
+    "price_sub": "No SIM change needed",
+    "benefit_main": "5GB at 5G max speed",
+    "benefit_sub": "then 50GB at 15Mbps, then unlimited at 1Mbps",
+    "footer": "Offer ends 17 Oct 2026. Thank you for being with AIS",
+    "cta": "Dial *788*8520#"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "MMS_5G 220B 5GB 15M50GB UL ALL SWifi Mly_PE_V7",
+   "concept": "final_day_magnifier",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "prepaid-seg1-220-MMS-S7-V8",
+   "brief_id": "prepaid-seg1-220",
+   "message_id": "MMS-S7",
+   "channel": "MMS",
+   "variant": 8,
+   "template": "lifestyle",
+   "theme": "sky",
+   "copy_th": {
+    "language": "th",
+    "headline": "อย่าปล่อยให้ 5G หลุดมือ!",
+    "subheadline": "ฟรีเน็ต 5G เต็มสปีด 3GB",
+    "hero_value": "3",
+    "hero_unit": "เดือน ดู ReelShort ฟรี",
+    "badge": "เน็ตฟรีนาน 24 ชม.",
+    "price_main": "แพ็กเกจ 5G 220 บ. (รวม VAT)",
+    "price_sub": "ไม่ต้องเปลี่ยนซิม",
+    "benefit_main": "เน็ต 5G เต็มสปีด 5GB จากนั้น 15Mbps 50GB",
+    "benefit_sub": "ReelShort เดือนที่ 4 ค่าบริการ 39 บ./เดือน ยกเลิกได้ภายหลัง",
+    "footer": "รับสิทธิ์ภายใน 17 ต.ค. 2569 ขอบคุณที่ไว้วางใจ AIS",
+    "cta": "กด *788*8520#"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Don't let your 5G float away!",
+    "subheadline": "3GB of FREE 5G at full speed",
+    "hero_value": "3",
+    "hero_unit": "months of FREE ReelShort",
+    "badge": "FREE data for 24 hours",
+    "price_main": "5G at THB 220 (incl. VAT)",
+    "price_sub": "No SIM change needed",
+    "benefit_main": "5GB at 5G max speed, then 50GB at 15Mbps",
+    "benefit_sub": "ReelShort is THB 39/month from month 4; you can cancel later",
+    "footer": "Offer ends 17 Oct 2026. Thank you for being with AIS",
+    "cta": "Dial *788*8520#"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "MMS_5G 220B 5GB 15M50GB UL ALL SWifi Mly_PE_V8",
+   "concept": "balloon_release",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "prepaid-seg1-220-PNS-S2-V1",
+   "brief_id": "prepaid-seg1-220",
+   "message_id": "PNS-S2",
+   "channel": "PNS",
+   "variant": 1,
+   "template": "hero_stat",
+   "theme": "urban",
+   "copy_th": {
+    "language": "th",
+    "headline": "ปลดล็อกพลัง 5G ให้เครื่องคุณ",
+    "subheadline": "ชอบไหม? ใช้ต่อได้เลย",
+    "hero_value": "5GB",
+    "hero_unit": "5G เต็มสปีด",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "220 บ. (รวม VAT)",
+    "price_sub": "แพ็กเกจ 5G รายเดือน",
+    "benefit_main": "จากนั้น 15Mbps 50GB",
+    "benefit_sub": "และเล่นต่อเนื่องไม่อั้นที่ 1Mbps",
+    "footer": "รับสิทธิ์ภายใน 17 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Unlock your phone's 5G power",
+    "subheadline": "Liked it? Keep it going",
+    "hero_value": "5GB",
+    "hero_unit": "at 5G max speed",
+    "badge": "No SIM change needed",
+    "price_main": "THB 220 (incl. VAT)",
+    "price_sub": "5G monthly plan",
+    "benefit_main": "then 50GB at 15Mbps",
+    "benefit_sub": "then unlimited at 1Mbps",
+    "footer": "Offer ends 17 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G 220B 5GB 15M50GB UL ALL SWifi Mly_PE_V1",
+   "concept": "urban_fisheye_dancer",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "prepaid-seg1-220-PNS-S2-V2",
+   "brief_id": "prepaid-seg1-220",
+   "message_id": "PNS-S2",
+   "channel": "PNS",
+   "variant": 2,
+   "template": "phone_hero",
+   "theme": "urban",
+   "copy_th": {
+    "language": "th",
+    "headline": "5G เต็มสปีด ไปได้ทุกที่",
+    "subheadline": "ความแรงที่ลองแล้ว ใช้ต่อได้",
+    "hero_value": "3",
+    "hero_unit": "เดือน ดู ReelShort ฟรี",
+    "badge": "โบนัสเมื่ออัปแพ็กเกจ",
+    "price_main": "220 บ. (รวม VAT)",
+    "price_sub": "เน็ต 5G เต็มสปีด 5GB",
+    "benefit_main": "จากนั้น 15Mbps 50GB ต่อด้วย 1Mbps ไม่อั้น",
+    "benefit_sub": "เดือนที่ 4 ค่าบริการ 39 บ./เดือน ยกเลิกได้ภายหลัง",
+    "footer": "รับสิทธิ์ภายใน 17 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Full-speed 5G, wherever you ride",
+    "subheadline": "Keep the 5G you tried",
+    "hero_value": "3",
+    "hero_unit": "months of FREE ReelShort",
+    "badge": "Bonus with your upgrade",
+    "price_main": "THB 220 (incl. VAT)",
+    "price_sub": "5GB at 5G max speed",
+    "benefit_main": "then 50GB at 15Mbps, then unlimited at 1Mbps",
+    "benefit_sub": "then THB 39/month from month 4; you can cancel later",
+    "footer": "Offer ends 17 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G 220B 5GB 15M50GB UL ALL SWifi Mly_PE_V2",
+   "concept": "scooter_rider_giant_phone",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "prepaid-seg1-220-PNS-S3-V3",
+   "brief_id": "prepaid-seg1-220",
+   "message_id": "PNS-S3",
+   "channel": "PNS",
+   "variant": 3,
+   "template": "lifestyle",
+   "theme": "urban",
+   "copy_th": {
+    "language": "th",
+    "headline": "ดูซีรีส์ยาวๆ ไม่สะดุดสักสถานี",
+    "subheadline": "แตะเดียว ไม่ต้องเปลี่ยนซิม",
+    "hero_value": "5GB",
+    "hero_unit": "5G เต็มสปีด",
+    "badge": "ฟรีเน็ต 3GB นาน 24 ชม.",
+    "price_main": "แพ็กเกจ 5G 220 บ. (รวม VAT)",
+    "price_sub": "ไม่ต้องเปลี่ยนซิม",
+    "benefit_main": "จากนั้น 15Mbps 50GB",
+    "benefit_sub": "แล้วเล่นต่อไม่อั้นที่ 1Mbps",
+    "footer": "รับสิทธิ์ภายใน 17 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Binge the whole ride, no lag",
+    "subheadline": "One tap. No SIM change.",
+    "hero_value": "5GB",
+    "hero_unit": "at 5G max speed",
+    "badge": "3GB FREE for 24 hours",
+    "price_main": "5G at THB 220 (incl. VAT)",
+    "price_sub": "No SIM change needed",
+    "benefit_main": "then 50GB at 15Mbps",
+    "benefit_sub": "then unlimited at 1Mbps",
+    "footer": "Offer ends 17 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G 220B 5GB 15M50GB UL ALL SWifi Mly_PE_V3",
+   "concept": "bts_commuter_series",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "prepaid-seg1-220-PNS-S3-V4",
+   "brief_id": "prepaid-seg1-220",
+   "message_id": "PNS-S3",
+   "channel": "PNS",
+   "variant": 4,
+   "template": "phone_hero",
+   "theme": "pastel",
+   "copy_th": {
+    "language": "th",
+    "headline": "สวยพร้อม ซีรีส์ก็ต้องพร้อม",
+    "subheadline": "แค่แตะเดียวก็พร้อมใช้",
+    "hero_value": "3",
+    "hero_unit": "เดือน ดู ReelShort ฟรี",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "แพ็กเกจ 5G 220 บ. (รวม VAT)",
+    "price_sub": "เน็ต 5G เต็มสปีด 5GB",
+    "benefit_main": "จากนั้น 15Mbps 50GB",
+    "benefit_sub": "เดือนที่ 4 ค่าบริการ 39 บ./เดือน ยกเลิกได้ภายหลัง",
+    "footer": "รับสิทธิ์ภายใน 17 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Glam on. Series on.",
+    "subheadline": "Just one tap away from ready",
+    "hero_value": "3",
+    "hero_unit": "months of FREE ReelShort",
+    "badge": "No SIM change needed",
+    "price_main": "5G at THB 220 (incl. VAT)",
+    "price_sub": "5GB at 5G max speed",
+    "benefit_main": "then 50GB at 15Mbps",
+    "benefit_sub": "Then THB 39/month from month 4; you can cancel later",
+    "footer": "Offer ends 17 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G 220B 5GB 15M50GB UL ALL SWifi Mly_PE_V4",
+   "concept": "pastel_glam_rollers",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "prepaid-seg1-220-PNS-S4-V5",
+   "brief_id": "prepaid-seg1-220",
+   "message_id": "PNS-S4",
+   "channel": "PNS",
+   "variant": 5,
+   "template": "hero_stat",
+   "theme": "cyber",
+   "copy_th": {
+    "language": "th",
+    "headline": "ก้าวสู่โลก 5G อีกระดับ",
+    "subheadline": "ฟรีเน็ต 5G เต็มสปีด 3GB",
+    "hero_value": "3",
+    "hero_unit": "เดือน ดู ReelShort ฟรี",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "เพิ่มเพียง 70 บ. (รวม VAT)",
+    "price_sub": "แพ็กเกจ 5G 220 บ. (รวม VAT)",
+    "benefit_main": "เน็ต 5G เต็มสปีด 5GB",
+    "benefit_sub": "เดือนที่ 4 ค่าบริการ 39 บ./เดือน ยกเลิกได้ภายหลัง",
+    "footer": "รับสิทธิ์ภายใน 17 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Step into next-level 5G",
+    "subheadline": "Plus 3GB of FREE 5G",
+    "hero_value": "3",
+    "hero_unit": "months of FREE ReelShort",
+    "badge": "No SIM change needed",
+    "price_main": "just THB 70 more (incl. VAT)",
+    "price_sub": "5G at THB 220 (incl. VAT)",
+    "benefit_main": "5GB at 5G max speed",
+    "benefit_sub": "then THB 39/month from month 4; cancel later",
+    "footer": "Offer ends 17 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G 220B 5GB 15M50GB UL ALL SWifi Mly_PE_V5",
+   "concept": "cyber_cubes",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "prepaid-seg1-220-PNS-S4-V6",
+   "brief_id": "prepaid-seg1-220",
+   "message_id": "PNS-S4",
+   "channel": "PNS",
+   "variant": 6,
+   "template": "lifestyle",
+   "theme": "pastel",
+   "copy_th": {
+    "language": "th",
+    "headline": "ลุคพร้อม เน็ต 5G ก็พร้อมฟิน",
+    "subheadline": "ฟรี ReelShort 3 เดือนแรก",
+    "hero_value": "70 บ.",
+    "hero_unit": "เพิ่มเพียงเท่านี้ (รวม VAT)",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "แพ็กเกจ 5G 220 บ. (รวม VAT)",
+    "price_sub": "จากแพ็กเกจปัจจุบัน 150 บ. (รวม VAT)",
+    "benefit_main": "ฟรีเน็ต 5G เต็มสปีด 3GB นาน 24 ชม.",
+    "benefit_sub": "ReelShort เดือนที่ 4 ค่าบริการ 39 บ./เดือน ยกเลิกได้ภายหลัง",
+    "footer": "รับสิทธิ์ภายใน 17 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Glam up your screen with 5G",
+    "subheadline": "FREE ReelShort for 3 months",
+    "hero_value": "THB 70",
+    "hero_unit": "more (incl. VAT)",
+    "badge": "No SIM change needed",
+    "price_main": "5G at THB 220 (incl. VAT)",
+    "price_sub": "from your current THB 150 (incl. VAT)",
+    "benefit_main": "3GB of FREE 5G for 24 hours",
+    "benefit_sub": "ReelShort then THB 39/month from month 4; cancel later",
+    "footer": "Offer ends 17 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G 220B 5GB 15M50GB UL ALL SWifi Mly_PE_V6",
+   "concept": "pastel_glam_rollers",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "prepaid-seg1-220-PNS-S5-V7",
+   "brief_id": "prepaid-seg1-220",
+   "message_id": "PNS-S5",
+   "channel": "PNS",
+   "variant": 7,
+   "template": "lifestyle",
+   "theme": "pastel",
+   "copy_th": {
+    "language": "th",
+    "headline": "ลุคปัง เน็ตแรง ซีรีส์ไม่สะดุด",
+    "subheadline": "ฟรีเน็ต 5G เต็มสปีด 3GB",
+    "hero_value": "5GB",
+    "hero_unit": "5G เต็มสปีด",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "เพิ่มเพียง 70 บ. (รวม VAT)",
+    "price_sub": "เป็นแพ็กเกจ 5G 220 บ. (รวม VAT)",
+    "benefit_main": "จากนั้น 15Mbps 50GB",
+    "benefit_sub": "ต่อด้วยเน็ตไม่อั้นที่ 1Mbps",
+    "footer": "รับสิทธิ์ภายใน 17 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Glam on, episodes on",
+    "subheadline": "3GB of FREE 5G for 24 hours",
+    "hero_value": "5GB",
+    "hero_unit": "at 5G max speed",
+    "badge": "No SIM change needed",
+    "price_main": "Just THB 70 more (incl. VAT)",
+    "price_sub": "5G at THB 220 (incl. VAT)",
+    "benefit_main": "Then 50GB at 15Mbps",
+    "benefit_sub": "then unlimited at 1Mbps",
+    "footer": "Offer ends 17 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G 220B 5GB 15M50GB UL ALL SWifi Mly_PE_V7",
+   "concept": "pastel_glam_rollers",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "prepaid-seg1-220-PNS-S5-V8",
+   "brief_id": "prepaid-seg1-220",
+   "message_id": "PNS-S5",
+   "channel": "PNS",
+   "variant": 8,
+   "template": "phone_hero",
+   "theme": "urban",
+   "copy_th": {
+    "language": "th",
+    "headline": "นั่งรถไฟฟ้า ดูซีรีส์ยาวไม่มีสะดุด",
+    "subheadline": "ฟรีเน็ต 5G เต็มสปีด 3GB",
+    "hero_value": "70 บ.",
+    "hero_unit": "เพิ่มเพียงเท่านี้ (รวม VAT)",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "แพ็กเกจ 5G 220 บ. (รวม VAT)",
+    "price_sub": "จากแพ็กเกจปัจจุบัน 150 บ. (รวม VAT)",
+    "benefit_main": "เน็ต 5G เต็มสปีด 5GB",
+    "benefit_sub": "จากนั้น 15Mbps 50GB และ 1Mbps ไม่อั้น",
+    "footer": "รับสิทธิ์ภายใน 17 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Your commute, now showing",
+    "subheadline": "3GB of FREE 5G for 24 hours",
+    "hero_value": "THB 70",
+    "hero_unit": "more (incl. VAT)",
+    "badge": "No SIM change needed",
+    "price_main": "5G at THB 220 (incl. VAT)",
+    "price_sub": "from your current THB 150 (incl. VAT)",
+    "benefit_main": "5GB at 5G max speed",
+    "benefit_sub": "then 50GB at 15Mbps, then unlimited at 1Mbps",
+    "footer": "Offer ends 17 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G 220B 5GB 15M50GB UL ALL SWifi Mly_PE_V8",
+   "concept": "bts_commuter_series",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "prepaid-seg1-220-PNS-S6-V9",
+   "brief_id": "prepaid-seg1-220",
+   "message_id": "PNS-S6",
+   "channel": "PNS",
+   "variant": 9,
+   "template": "hero_stat",
+   "theme": "studio",
+   "copy_th": {
+    "language": "th",
+    "headline": "รับสิทธิ์เลยตอนนี้ ก่อนหมดเขต",
+    "subheadline": "อย่าพลาด เหลืออีกไม่กี่วัน",
+    "hero_value": "17 ต.ค.",
+    "hero_unit": "หมดเขตรับสิทธิ์",
+    "badge": "ฟรีเน็ต 5G 3GB นาน 24 ชม.",
+    "price_main": "แพ็กเกจ 5G 220 บ. (รวม VAT)",
+    "price_sub": "ไม่ต้องเปลี่ยนซิม",
+    "benefit_main": "เน็ต 5G เต็มสปีด 5GB",
+    "benefit_sub": "จากนั้น 15Mbps 50GB และไม่อั้นที่ 1Mbps",
+    "footer": "รับสิทธิ์ภายใน 17 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Claim it now, before it's gone",
+    "subheadline": "Hurry, only days left",
+    "hero_value": "17 Oct",
+    "hero_unit": "offer ends",
+    "badge": "3GB FREE 5G for 24 hours",
+    "price_main": "5G at THB 220 (incl. VAT)",
+    "price_sub": "No SIM change needed",
+    "benefit_main": "5GB at 5G max speed",
+    "benefit_sub": "then 50GB at 15Mbps, then unlimited at 1Mbps",
+    "footer": "Offer ends 17 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G 220B 5GB 15M50GB UL ALL SWifi Mly_PE_V9",
+   "concept": "studio_reach",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "prepaid-seg1-220-PNS-S6-V10",
+   "brief_id": "prepaid-seg1-220",
+   "message_id": "PNS-S6",
+   "channel": "PNS",
+   "variant": 10,
+   "template": "lifestyle",
+   "theme": "sky",
+   "copy_th": {
+    "language": "th",
+    "headline": "พร้อมสัมผัสความต่างของ 5G หรือยัง?",
+    "subheadline": "รีบเลย ใกล้หมดเขตแล้ว",
+    "hero_value": "3",
+    "hero_unit": "เดือน ดู ReelShort ฟรี",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "แพ็กเกจ 5G 220 บ. (รวม VAT)",
+    "price_sub": "เน็ต 5G เต็มสปีด 5GB",
+    "benefit_main": "จากนั้น 15Mbps 50GB",
+    "benefit_sub": "เดือนที่ 4 ค่าบริการ 39 บ./เดือน ยกเลิกได้ภายหลัง",
+    "footer": "รับสิทธิ์ภายใน 17 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Ready to feel the difference with 5G?",
+    "subheadline": "Don't miss out, ending soon",
+    "hero_value": "3",
+    "hero_unit": "months of FREE ReelShort",
+    "badge": "No SIM change needed",
+    "price_main": "5G at THB 220 (incl. VAT)",
+    "price_sub": "5GB at 5G max speed",
+    "benefit_main": "then 50GB at 15Mbps",
+    "benefit_sub": "then THB 39/month from month 4; you can cancel later",
+    "footer": "Offer ends 17 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G 220B 5GB 15M50GB UL ALL SWifi Mly_PE_V10",
+   "concept": "bluesky_bubbles_selfie",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "prepaid-seg1-220-PNS-S7-V11",
+   "brief_id": "prepaid-seg1-220",
+   "message_id": "PNS-S7",
+   "channel": "PNS",
+   "variant": 11,
+   "template": "hero_stat",
+   "theme": "pastel",
+   "copy_th": {
+    "language": "th",
+    "headline": "โอกาสสุดท้าย! เช็กวันให้ดี",
+    "subheadline": "ฟรีเน็ต 5G เต็มสปีด 3GB",
+    "hero_value": "17 ต.ค.",
+    "hero_unit": "หมดเขตรับสิทธิ์",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "แพ็กเกจ 5G 220 บ. (รวม VAT)",
+    "price_sub": "ขอบคุณที่ไว้วางใจ AIS",
+    "benefit_main": "เน็ต 5G เต็มสปีด 5GB",
+    "benefit_sub": "จากนั้น 15Mbps 50GB และไม่อั้นที่ 1Mbps",
+    "footer": "รับสิทธิ์ภายใน 17 ต.ค. 2569",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Last chance! Mark the date",
+    "subheadline": "3GB of FREE 5G for 24 hours",
+    "hero_value": "17 Oct",
+    "hero_unit": "offer ends",
+    "badge": "No SIM change needed",
+    "price_main": "5G at THB 220 (incl. VAT)",
+    "price_sub": "Thank you for being with AIS",
+    "benefit_main": "5GB at 5G max speed",
+    "benefit_sub": "then 50GB at 15Mbps, then unlimited at 1Mbps",
+    "footer": "Offer ends 17 Oct 2026",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G 220B 5GB 15M50GB UL ALL SWifi Mly_PE_V11",
+   "concept": "final_day_magnifier",
+   "audience_variant": "core"
+  },
+  {
+   "creative_id": "prepaid-seg1-220-PNS-S7-V12",
+   "brief_id": "prepaid-seg1-220",
+   "message_id": "PNS-S7",
+   "channel": "PNS",
+   "variant": 12,
+   "template": "lifestyle",
+   "theme": "sky",
+   "copy_th": {
+    "language": "th",
+    "headline": "คว้า 5G ไว้ก่อนลอยหายไป!",
+    "subheadline": "ฟรีเน็ต 5G เต็มสปีด 3GB",
+    "hero_value": "3",
+    "hero_unit": "เดือน ดู ReelShort ฟรี",
+    "badge": "ไม่ต้องเปลี่ยนซิม",
+    "price_main": "แพ็กเกจ 5G 220 บ. (รวม VAT)",
+    "price_sub": "เน็ต 5G เต็มสปีด 5GB จากนั้น 15Mbps 50GB",
+    "benefit_main": "เล่นเน็ตต่อเนื่องไม่อั้นที่ 1Mbps",
+    "benefit_sub": "เดือนที่ 4 ค่าบริการ 39 บ./เดือน ยกเลิกได้ภายหลัง",
+    "footer": "ขอบคุณที่ไว้วางใจ AIS",
+    "cta": "กดเลย"
+   },
+   "copy_en": {
+    "language": "en",
+    "headline": "Catch your 5G before it drifts off!",
+    "subheadline": "3GB of FREE 5G for 24 hours",
+    "hero_value": "3",
+    "hero_unit": "months of FREE ReelShort",
+    "badge": "No SIM change needed",
+    "price_main": "5G at THB 220 (incl. VAT)",
+    "price_sub": "5GB at 5G max speed, then 50GB at 15Mbps",
+    "benefit_main": "then unlimited at 1Mbps",
+    "benefit_sub": "THB 39/month from month 4; you can cancel later",
+    "footer": "Thank you for being with AIS",
+    "cta": "TAP NOW"
+   },
+   "background_path": null,
+   "scene_prompt": "",
+   "file_stem": "PNS_5G 220B 5GB 15M50GB UL ALL SWifi Mly_PE_V12",
+   "concept": "balloon_release",
+   "audience_variant": "core"
+  }
+ ],
+ "model": "databricks-claude-opus-5-5",
+ "generated_at": "2026-11-19T19:49:53.881000Z",
+ "usage": {
+  "calls": 20,
+  "prompt_tokens": 132489,
+  "completion_tokens": 25386
+ }
+}

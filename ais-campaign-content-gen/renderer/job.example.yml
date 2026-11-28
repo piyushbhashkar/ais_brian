@@ -1,0 +1,30 @@
+# Merge into resources/job.yml (ais_campaign_batch_generation) to finish every weekly re-run with final PNGs.
+# 1. Add playwright to the existing serverless environment:
+      environments:
+        - environment_key: default
+          spec:
+            environment_version: "3"
+            dependencies:
+              - playwright==1.65.2
+              # ...the existing dependencies stay as they are
+# 2. Add a task after generate_campaigns. An empty brief_id renders every brief that has a saved plan.
+      tasks:
+        - task_key: render_creatives
+          depends_on:
+            - task_key: generate_campaigns
+          environment_key: default
+          spark_python_task:
+            python_file: ../renderer/job_task.py
+            parameters:
+              - --app_dir
+              - ${workspace.file_path}/app
+              - --brief_id
+              - "{{job.parameters.brief_id}}"
+              - --languages
+              - th,en
+              - --warehouse_id
+              - ${var.warehouse_id}
+              - --catalog
+              - ${var.catalog}
+              - --schema
+              - ${var.schema}

@@ -1,0 +1,9 @@
+@@ -321,7 +321,7 @@
+ 
+     api.app._plans.clear()
+     saved = api.client.get("/api/briefs/nbo-off-0005-abc123")
+-    assert saved.status_code == 200 and saved.json()["status"] == "draft"
++    assert saved.status_code == 200 and saved.json()["status"] == "needs_facts"
+     assert "nbo-off-0005-abc123" in {b["brief_id"] for b in api.client.get("/api/briefs").json()}
+ 
+ 

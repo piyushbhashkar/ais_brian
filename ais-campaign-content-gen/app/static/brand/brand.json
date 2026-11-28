@@ -1,0 +1,8 @@
+{
+  "logo": "ais-logo.png",
+  "logo_ui": "ais-logo-ui.png",
+  "logo_aspect": 2.743,
+  "clear_space_ratio": 0.25,
+  "logo_anchors": ["top_right", "top_left", "bottom_right", "bottom_left"],
+  "default_logo_anchor": "top_right"
+}

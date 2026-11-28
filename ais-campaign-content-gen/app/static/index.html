@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AIS Campaign Studio</title>
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="/static/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script>document.documentElement.dataset.theme = localStorage.getItem("theme") === "dark" ? "dark" : "light";</script>
+  <script type="module" src="/static/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#view">Skip to content</a>
+  <header class="nav">
+    <div class="shell nav-row">
+      <a class="brand" href="#/" aria-label="AIS Campaign Studio home">
+        <span class="brand-mark" aria-hidden="true">AIS</span>
+        <span class="brand-name">Campaign Studio</span>
+      </a>
+      <span class="nav-sep" aria-hidden="true">/</span>
+      <span class="workspace" title="Workspace"><span class="ws-dot" aria-hidden="true"></span><span id="workspace">AIS NBO</span></span>
+      <div class="nav-spacer"></div>
+      <span class="ws-chip trace-chip" id="trace-chip" role="status" hidden></span>
+      <button class="search-btn" id="palette-open" type="button" aria-label="Search or run a command" aria-keyshortcuts="Meta+K Control+K">
+        <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10.5 10.5L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <span>Search…</span><kbd id="palette-kbd">Ctrl K</kbd>
+      </button>
+      <button class="icon-btn" id="theme" type="button" aria-label="Switch to dark theme" aria-pressed="false" aria-keyshortcuts="Shift+T" title="Theme (Shift T)">
+        <svg class="sun" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 1v1.5M8 13.5V15M1 8h1.5M13.5 8H15M3 3l1 1M12 12l1 1M3 13l1-1M12 4l1-1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        <svg class="moon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 9.5A5.5 5.5 0 0 1 6.5 3a5.5 5.5 0 1 0 6.5 6.5z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+    <nav class="shell tabs" id="tabs" aria-label="Main"></nav>
+  </header>
+  <nav class="stepper" id="stepper" aria-label="Campaign steps" hidden></nav>
+  <main id="view" class="view shell" tabindex="-1"></main>
+  <aside class="activity" id="activity" aria-label="Campaign activity" hidden></aside>
+  <footer class="action" id="action" hidden></footer>
+</body>
+</html>

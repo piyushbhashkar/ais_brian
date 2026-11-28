@@ -1,0 +1,110 @@
+resources:
+  jobs:
+    campaign_run:
+      name: ais_campaign_run_${var.name_suffix}
+      description: >-
+        One campaign run (docs/PRODUCTION_ARCHITECTURE.md, Execution): generate -> paint -> render -> qa -> publish for
+        the run record keyed by run_key. Started by the app with run_now(idempotency_token=run_key). Each task does
+        only the work still missing, so a task retry or a re-queued run converges.
+      max_concurrent_runs: 20
+      queue:
+        enabled: true
+      timeout_seconds: 7200
+      # Dev runs as the deploying user. A production target should set a service principal here instead.
+      run_as:
+        user_name: ${workspace.current_user.userName}
+      parameters:
+        - name: run_key
+          default: ""
+        - name: brief_id
+          default: ""
+      environments:
+        - environment_key: default
+          spec:
+            environment_version: "3"
+            dependencies:
+              - databricks-sdk>=0.60
+              - openai>=1.40
+              - pydantic>=2.7
+              - pillow>=10.0
+              - httpx>=0.27
+              - psycopg[binary]>=3.2
+              - psycopg-pool>=3.2
+              - playwright==1.65.2
+              # Serverless environment 3 ships mlflow-skinny 2.21.3; mlflow-tracing on top of it breaks `import mlflow`.
+              - mlflow-skinny>=3.18
+      tasks:
+        - task_key: generate
+          environment_key: default
+          max_retries: 2
+          min_retry_interval_millis: 60000
+          spark_python_task:
+            python_file: ../jobs/campaign_run.py
+            parameters: [--task, generate, --run_key, "{{job.parameters.run_key}}", --brief_id, "{{job.parameters.brief_id}}",
+                         --job_run_id, "{{job.run_id}}", --app_dir, "${workspace.file_path}/app",
+                         --warehouse_id, "${var.warehouse_id}", --catalog, "${var.catalog}", --schema, "${var.schema}",
+                         --experiment_id, "${var.experiment_id}",
+                         --storage, lakebase, --lakebase_schema, "${var.lakebase_schema}",
+                         --lakebase_endpoint, "projects/${var.lakebase_project}/branches/${var.lakebase_branch}/endpoints/${var.lakebase_endpoint}",
+                         --copy_model, "${var.copy_model}", --judge_model, "${var.judge_model}",
+                         --image_model, "${var.image_model}", --image_model_fast, "${var.image_model_fast}"]
+        - task_key: paint
+          depends_on: [{task_key: generate}]
+          environment_key: default
+          max_retries: 2
+          min_retry_interval_millis: 60000
+          spark_python_task:
+            python_file: ../jobs/campaign_run.py
+            parameters: [--task, paint, --run_key, "{{job.parameters.run_key}}", --brief_id, "{{job.parameters.brief_id}}",
+                         --job_run_id, "{{job.run_id}}", --app_dir, "${workspace.file_path}/app",
+                         --warehouse_id, "${var.warehouse_id}", --catalog, "${var.catalog}", --schema, "${var.schema}",
+                         --experiment_id, "${var.experiment_id}",
+                         --storage, lakebase, --lakebase_schema, "${var.lakebase_schema}",
+                         --lakebase_endpoint, "projects/${var.lakebase_project}/branches/${var.lakebase_branch}/endpoints/${var.lakebase_endpoint}",
+                         --copy_model, "${var.copy_model}", --judge_model, "${var.judge_model}",
+                         --image_model, "${var.image_model}", --image_model_fast, "${var.image_model_fast}"]
+        - task_key: render
+          depends_on: [{task_key: paint}]
+          environment_key: default
+          max_retries: 2
+          min_retry_interval_millis: 30000
+          spark_python_task:
+            python_file: ../jobs/campaign_run.py
+            parameters: [--task, render, --run_key, "{{job.parameters.run_key}}", --brief_id, "{{job.parameters.brief_id}}",
+                         --job_run_id, "{{job.run_id}}", --app_dir, "${workspace.file_path}/app",
+                         --warehouse_id, "${var.warehouse_id}", --catalog, "${var.catalog}", --schema, "${var.schema}",
+                         --experiment_id, "${var.experiment_id}",
+                         --storage, lakebase, --lakebase_schema, "${var.lakebase_schema}",
+                         --lakebase_endpoint, "projects/${var.lakebase_project}/branches/${var.lakebase_branch}/endpoints/${var.lakebase_endpoint}",
+                         --copy_model, "${var.copy_model}", --judge_model, "${var.judge_model}",
+                         --image_model, "${var.image_model}", --image_model_fast, "${var.image_model_fast}"]
+        - task_key: qa
+          depends_on: [{task_key: render}]
+          environment_key: default
+          max_retries: 2
+          min_retry_interval_millis: 60000
+          spark_python_task:
+            python_file: ../jobs/campaign_run.py
+            parameters: [--task, qa, --run_key, "{{job.parameters.run_key}}", --brief_id, "{{job.parameters.brief_id}}",
+                         --job_run_id, "{{job.run_id}}", --app_dir, "${workspace.file_path}/app",
+                         --warehouse_id, "${var.warehouse_id}", --catalog, "${var.catalog}", --schema, "${var.schema}",
+                         --experiment_id, "${var.experiment_id}",
+                         --storage, lakebase, --lakebase_schema, "${var.lakebase_schema}",
+                         --lakebase_endpoint, "projects/${var.lakebase_project}/branches/${var.lakebase_branch}/endpoints/${var.lakebase_endpoint}",
+                         --copy_model, "${var.copy_model}", --judge_model, "${var.judge_model}",
+                         --image_model, "${var.image_model}", --image_model_fast, "${var.image_model_fast}"]
+        - task_key: publish
+          depends_on: [{task_key: qa}]
+          environment_key: default
+          max_retries: 2
+          min_retry_interval_millis: 15000
+          spark_python_task:
+            python_file: ../jobs/campaign_run.py
+            parameters: [--task, publish, --run_key, "{{job.parameters.run_key}}", --brief_id, "{{job.parameters.brief_id}}",
+                         --job_run_id, "{{job.run_id}}", --app_dir, "${workspace.file_path}/app",
+                         --warehouse_id, "${var.warehouse_id}", --catalog, "${var.catalog}", --schema, "${var.schema}",
+                         --experiment_id, "${var.experiment_id}",
+                         --storage, lakebase, --lakebase_schema, "${var.lakebase_schema}",
+                         --lakebase_endpoint, "projects/${var.lakebase_project}/branches/${var.lakebase_branch}/endpoints/${var.lakebase_endpoint}",
+                         --copy_model, "${var.copy_model}", --judge_model, "${var.judge_model}",
+                         --image_model, "${var.image_model}", --image_model_fast, "${var.image_model_fast}"]

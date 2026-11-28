@@ -1,0 +1,13 @@
+{
+  "safe_margin_ratio": 0.02,
+  "placements": [
+    {"id": "ais_app_banner", "label": "AIS App banner", "width": 1080, "height": 540, "channel": "AIS App", "size_confirmed": false},
+    {"id": "line_broadcast", "label": "LINE OA broadcast", "width": 1040, "height": 1040, "channel": "LINE OA", "size_confirmed": true},
+    {"id": "line_rich_message", "label": "LINE OA rich message", "width": 1040, "height": 1040, "channel": "LINE OA", "size_confirmed": true},
+    {"id": "line_rich_menu", "label": "LINE OA rich menu", "width": 2500, "height": 1686, "channel": "LINE OA", "size_confirmed": true},
+    {"id": "mobile_banner", "label": "Mobile banner", "width": 1200, "height": 628, "channel": "Display", "size_confirmed": true},
+    {"id": "desktop_banner", "label": "Desktop banner", "width": 1920, "height": 600, "channel": "Display", "size_confirmed": true},
+    {"id": "mms", "label": "MMS", "width": 1040, "height": 1040, "channel": "MMS", "size_confirmed": true},
+    {"id": "pns", "label": "PNS", "width": 1040, "height": 1040, "channel": "PNS", "size_confirmed": true}
+  ]
+}

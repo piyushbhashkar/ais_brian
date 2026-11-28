@@ -1,0 +1,19 @@
+# The production copy in workspace fevm-nbo: apps ais-campaign-studio-prod and ais-campaign-agent-prod.
+# The target is named dev because the deployed bundle state and workspace paths live under .bundle/.../dev.
+targets:
+  dev:
+    default: true
+    mode: development
+    workspace:
+      host: https://fevm-ais-nbo-demo.cloud.databricks.com
+    variables:
+      catalog: ais_nbo_demo_catalog
+      schema: campaign_studio_prod
+      warehouse_id: cd0a61e991771eba
+      app_name: ais-campaign-studio-prod
+      agent_app_name: ais-campaign-agent-prod
+      lakebase_project: ais-campaign-studio-db
+      name_suffix: prod
+      experiment_id: "2352140888716625"
+      history_schema: campaign_studio_lb
+      uc_function_schema: ai
